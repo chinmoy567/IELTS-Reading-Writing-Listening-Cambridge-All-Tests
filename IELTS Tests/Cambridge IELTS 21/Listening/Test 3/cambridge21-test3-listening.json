@@ -1,0 +1,219 @@
+{
+  "title": "Cambridge IELTS 21 Academic Listening Test 3",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Ferry to Shetland Islands",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Ferry to Shetland Islands",
+          "text": "<b>Ferry to Shetland Islands</b><br>• Name of ferry company: {1} Ferries<br>• Ferries depart seven times per {2} in summer<br>• Cost for four people with car: a little less than {3} £<br>• Cancellation policy: receive a {4} (if cancelled a month in advance)<br><br><b>Advice</b><br>• Cabins:<br>  – book one with a {5}<br>  – luxury cabins have a TV<br>• Bring snacks and {6} for the children<br>• A {7} is required for the dog kennels<br>• Try to see {8} in the morning<br>• If time, visit {9} Castle<br>• The {10} restaurant in a nearby village is recommended",
+          "answers": {
+            "1": "Northern",
+            "2": "week",
+            "3": "250|two hundred and fifty",
+            "4": "voucher",
+            "5": "window",
+            "6": "books",
+            "7": "blanket",
+            "8": "dolphins",
+            "9": "Drum",
+            "10": "Italian"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 11,
+          "to": 12,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> explanations for the popularity of street food are given?",
+          "options": {
+            "A": "low price",
+            "B": "locally sourced",
+            "C": "freshly made",
+            "D": "convenience",
+            "E": "unusual food"
+          },
+          "answers": ["C", "E"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 13,
+          "to": 14,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> places are recommended for new street food businesses?",
+          "options": {
+            "A": "music festivals",
+            "B": "food markets",
+            "C": "weddings",
+            "D": "parties",
+            "E": "parks"
+          },
+          "answers": ["B", "E"]
+        },
+        {
+          "type": "mc",
+          "from": 15,
+          "to": 16,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 15,
+              "text": "What does the speaker say about getting equipment for a street food business?",
+              "options": {
+                "A": "High quality equipment is a good investment.",
+                "B": "It's best to buy second-hand equipment.",
+                "C": "Renting equipment can be cheap."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 16,
+              "text": "What advice is given about creating a product for a street food business?",
+              "options": {
+                "A": "Provide information about the ingredients.",
+                "B": "It is important to have an original product.",
+                "C": "The presentation is an important factor."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 17,
+          "to": 20,
+          "instructions": "What problem did the owners of each of the following street food businesses experience?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to Questions 17–20.",
+          "title": "Street food businesses",
+          "list": {
+            "A": "Some ingredients were too expensive.",
+            "B": "The meals took a long time to prepare.",
+            "C": "They had no money for marketing.",
+            "D": "It was difficult to get a permit to sell food.",
+            "E": "A competitor was selling similar food in their area.",
+            "F": "They worked very long hours."
+          },
+          "items": [
+            { "n": 17, "label": "Thai Basil" },
+            { "n": 18, "label": "Basque" },
+            { "n": 19, "label": "Lou's kitchen" },
+            { "n": 20, "label": "Chip Chop" }
+          ],
+          "answers": {
+            "17": "F",
+            "18": "A",
+            "19": "B",
+            "20": "D"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> points do the speakers make about the terms 'ethical' and 'sustainable' fashion?",
+          "options": {
+            "A": "Their definitions keep changing.",
+            "B": "People think they mean the same thing.",
+            "C": "The term 'eco-friendly' is preferable.",
+            "D": "They are often used imprecisely.",
+            "E": "Companies should avoid using them on clothing labels."
+          },
+          "answers": ["B", "D"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> claims about wool production do the speakers disagree with?",
+          "options": {
+            "A": "Sheep are generally well-treated.",
+            "B": "Wool is easy to recycle.",
+            "C": "Wool is a long-lasting fabric.",
+            "D": "Wool production involves few chemicals.",
+            "E": "Sheep do less environmental damage than other livestock."
+          },
+          "answers": ["D", "E"]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What comment do the speakers make about each of the following semi-synthetic fabrics?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Semi-synthetic fabrics",
+          "list": {
+            "A": "The production process is fuel efficient.",
+            "B": "It is the least sustainable of alternative fabrics.",
+            "C": "Production costs are high.",
+            "D": "It provides additional health benefits.",
+            "E": "It is not durable in the long-term.",
+            "F": "It needs to be produced in a certain way to be sustainable.",
+            "G": "Chemicals required for production can be reused.",
+            "H": "This is from a wholly sustainable source."
+          },
+          "items": [
+            { "n": 25, "label": "Lyocell" },
+            { "n": 26, "label": "Cupro" },
+            { "n": 27, "label": "Bamboo" },
+            { "n": 28, "label": "EcoVero" },
+            { "n": 29, "label": "Cork" },
+            { "n": 30, "label": "Hemp" }
+          ],
+          "answers": {
+            "25": "G",
+            "26": "B",
+            "27": "F",
+            "28": "A",
+            "29": "H",
+            "30": "D"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Invasive species",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Invasive species",
+          "text": "<b>Definition:</b> an animal or plant that causes harm to an environment after being introduced by humans<br><br><b>An invasive species can be a problem when it:</b><br>• eats native species.<br>• introduces a new {31}.<br>• takes food from native species.<br>• threatens an entire {32}.<br><br><b>How invasive species spread</b><br>• accidentally e.g. via people returning from their {33} or on cargo ships<br>• intentionally e.g. for pest control, or as {34}<br><br><b>Examples of invasive species</b><br>• <i>Rhinella marina</i> (toads)<br>  – were introduced to Australia from Hawaii in 1935 to eat a type of insect that was damaging the {35} plantations.<br>  – failed to solve the problem and became widespread in the north of Australia.<br>  – are poisonous for any species that eats them and reduce the food available for native frogs.<br>• Japanese knotweed plants were popular among 19th-century gardeners in the UK.<br>• Rhododendron plants prevent {36} from reaching native plants.<br>• Grey squirrels from N. America reduce sources of food for the UK's native red squirrels and spread a {37} that kills red squirrels.<br><br><b>Tackling invasive species</b><br>• Monitoring helps us to understand the {38} of invasive species and the impact they have.<br>• Setting up a national {39} makes it easier to track them.<br>• Asking the public to {40} and report them helps with monitoring.",
+          "answers": {
+            "31": "disease",
+            "32": "ecosystem",
+            "33": "holiday(s)|holiday|holidays",
+            "34": "pets",
+            "35": "sugar",
+            "36": "light",
+            "37": "virus",
+            "38": "behaviour|behavior",
+            "39": "database",
+            "40": "photograph"
+          }
+        }
+      ]
+    }
+  ]
+}
