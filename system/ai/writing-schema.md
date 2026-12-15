@@ -25,7 +25,7 @@
 - `tasks` has 1 or 2 entries. Normal test: Task 1 (`minWords` 150, `suggestedMinutes` 20) and Task 2 (`minWords` 250, `suggestedMinutes` 40).
 - `prompt` is copied word for word from the book, including the "You should spend about…" line and the "Write at least N words." line. Never paraphrase.
 - Academic Task 1 needs an `image` (chart, graph, table, map, process diagram). General Training Task 1 is a letter prompt and has `image: null`. Task 2 has `image: null`.
-- `image` must be a PNG or JPEG file that exists next to the JSON (for book tests: `IELTS Tests/Cambridge IELTS NN/Writing/Test N/images/task1.png`). Writing images ARE committed (the exam needs them). Private screenshots in `images/` are never committed.
+- `image` must be a PNG or JPEG file that exists next to the JSON (for book tests: `IELTS Tests/Cambridge IELTS NN/Writing/Test N/images/task1.png`). Writing images ARE committed (the exam needs them).
 - The build inlines the image as a base64 data URI, so the exam HTML is one self-contained file.
 
 ## Allowed HTML

@@ -1,3 +1,5 @@
+> Update: screenshot-to-test was removed. The product is Cambridge IELTS practice only, built from Cambridge book PDFs/audio. Sections below mentioning screenshots are historical.
+
 # PRD: IELTS Screenshot-to-Exam (Computer-Based Reading)
 
 Status: v2 | Date: 2026-12-04

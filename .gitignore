@@ -1,5 +1,2 @@
-# Private screenshots: never push them
-images/*
-!images/README.md
-archive/images/
-
+# Private local files
+images/

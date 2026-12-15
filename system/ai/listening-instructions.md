@@ -1,6 +1,6 @@
 # Listening test workflow
 
-## From screenshots or PDF pages
+## From the book PDF pages
 
 1. Read the Listening question pages (Parts 1–4, Questions 1–40).
 2. Read the answer key page(s) for the Listening section.

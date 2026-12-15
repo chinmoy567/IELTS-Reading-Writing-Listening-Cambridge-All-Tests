@@ -1,6 +1,6 @@
 ---
 name: ielts-book-verifier
-description: Independently checks a built IELTS Reading test (JSON + exam HTML) against the source book PDF: passages, paragraph letters, every question, options, instructions, numbering and the answer key. Reports only; never edits. Use after building any test from a book or screenshots.
+description: Independently checks a built IELTS Reading test (JSON + exam HTML) against the source book PDF: passages, paragraph letters, every question, options, instructions, numbering and the answer key. Reports only; never edits. Use after building any test from a book.
 tools: Read, Bash, Glob, Grep
 ---
 

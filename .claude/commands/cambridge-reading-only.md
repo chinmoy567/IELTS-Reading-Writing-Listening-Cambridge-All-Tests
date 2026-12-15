@@ -6,7 +6,7 @@ argument-hint: <book number, e.g. 18>
 Build the READING tests only for Cambridge IELTS book $ARGUMENTS
 (PDF: `books/Cambridge IELTS $ARGUMENTS Academic.pdf`; below, NN = $ARGUMENTS).
 Do not build listening or writing (for Reading + Writing together use `/cambridge-reading-writing NN`). Do not touch other books, existing files in
-`IELTS Tests/` or `archive/`, or `system/player/player.html`. Never commit anything
+`IELTS Tests/`, or `system/player/player.html`. Never commit anything
 under `images/`. Do not rewrite git history or rename/move/delete the PDFs.
 Work on this one book only.
 

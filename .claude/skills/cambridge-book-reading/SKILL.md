@@ -10,7 +10,6 @@ Follow `AGENTS.md` (all MANDATORY sections) and `system/ai/instructions.md` + `s
 
 ## Output layout
 `IELTS Tests/<Book name>/Reading/Test N/<book>-testN-reading.json` + `.html` (one folder per test). The PDF may be committed to GitHub.
-Before building, move any older test in `tests/` and `exams/` into `archive/` (archive rule).
 
 ## Steps
 1. **OCR the book once** (free, local, ~1.5 min for 140 pages; resumable):

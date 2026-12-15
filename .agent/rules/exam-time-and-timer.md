@@ -2,20 +2,4 @@
 trigger: always_on
 ---
 
-## MANDATORY: exam time and timer (Reading and Writing)
-The exam time is typed by the USER on the exam page itself: when the HTML opens, a start screen asks "How long should the exam go on?" and the user types the minutes, then the timer starts. Never ask the user for the time in chat and never block building on it. `durationMinutes` in the test file is optional and only a suggested default shown in that box (the minutes the user gave, if they gave any; else 60 for a full 3-part test, 20 for one part). The exam must show a working countdown timer at the top. Use the user's answer screenshots as the official key; if the user sends no answers, work out the right answers from the passage yourself (mark the key unofficial), then take the test and report the score. Full rules: `system/ai/exam-time-rules.md`.
-
-## MANDATORY: VS Code theme
-The exam website must look like the default VS Code dark theme (gray `#1e1e1e` background, `#d4d4d4` text). Never change it. Full rules: `system/ai/exam-time-rules.md`.
-
-## MANDATORY: archive finished tests
-When a test is finished (taken and scored, or the user says done), `git mv` its `tests/<name>.json` and `exams/<name>.html` into `archive/`, then commit and push. Also, before building a NEW test, move every older test and exam in `tests/` and `exams/` into `archive/` so only the newest stays. Never delete. Full rules: `system/ai/archive-rules.md`.
-
-## MANDATORY: images folder
-Read the user's screenshots (passage, questions, answers) from the `images/` folder. They are private and git-ignored: never commit or push them. Full rules: `system/ai/instructions.md`.
-
-## MANDATORY: no mistakes
-The user must never see a mistake. Be exact, never guess or invent, re-check everything (transcription, answers, files you edited, build, timer, theme, push) before reporting, and report honestly. Full rules: `system/ai/quality-rules.md`.
-
-## MANDATORY: take the test locally
-The browser tool cannot open `file://` URLs. Serve `exams/` with `python -m http.server <port>` (background), take the test at `http://localhost:<port>/<name>.html`, then stop that server by its own process ID only. Never kill all python processes. Full rules: `system/ai/exam-time-rules.md`.
+Follow every `## MANDATORY` section in `AGENTS.md`: Cambridge-only content (no screenshot-to-test), exam time typed on the start screen, working countdown timer, VS Code dark theme, take the test locally, no mistakes. Details: `system/ai/exam-time-rules.md`.

@@ -18,4 +18,4 @@ A one-line fix, a typo, a renamed file, a new test: each one is committed and pu
 - If a push fails (rejected, conflict, no login), do NOT force it. Stop and tell the user exactly what failed.
 - If nothing changed, do not make an empty commit.
 - Repository: `origin` on branch `main`. Do not switch branches or change the remote unless the user asks.
-- Writing: add only the specific files you changed, for example `writing-tests/`, `writing-exams/`, `IELTS Tests/<Book>/Writing/Test N/` (JSON, HTML and its `images/`). Writing images are committed; private `images/` screenshots never are.
+- Writing: add only the specific files you changed, for example `IELTS Tests/<Book>/Writing/Test N/` (JSON, HTML and its `images/`). Writing images are committed.

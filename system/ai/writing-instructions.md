@@ -2,19 +2,12 @@
 
 Writing is a sibling of Reading. A fixed player (`system/player/writing-player.html`) shows Task 1 (with its chart image) and Task 2, a text box per task, a live word count and the countdown timer. **Never rewrite the player to make one test.** Only write data.
 
-**Also follow every `## MANDATORY` section in `AGENTS.md`**: commit and push after every change, exam time and timer (typed on the exam's start screen, never asked in chat), VS Code dark theme, archive finished tests, take the test locally, no mistakes. Read `system/ai/exam-time-rules.md`, `system/ai/writing-schema.md` and `system/ai/writing-quality-rules.md`.
+**Also follow every `## MANDATORY` section in `AGENTS.md`**: commit and push after every change, exam time and timer (typed on the exam's start screen, never asked in chat), VS Code dark theme, take the test locally, no mistakes. Read `system/ai/exam-time-rules.md`, `system/ai/writing-schema.md` and `system/ai/writing-quality-rules.md`.
 
 ## Where things are
 - `system/ai/writing-schema.md`: the JSON format. `system/player/writing-player.html`: the fixed player.
 - `system/tools/validate-writing.js`, `build-writing.js`, `verify-writing.js`, `crop-image.js`, `book-writing-pages.js`.
 - Book tests: `IELTS Tests/Cambridge IELTS NN/Writing/Test N/cambridgeNN-testN-writing.{json,html}` plus `images/task1.png` beside them. Committed.
-- Screenshot/manual tests: `writing-tests/<name>.json` (images in `writing-tests/images/<name>/`) → `writing-exams/<name>.html`.
-
-## Steps (screenshots)
-1. Read the user's screenshots from `images/` (private, never committed). Transcribe each prompt word for word. Unreadable → stop and say which image.
-2. Crop the Task 1 figure into `writing-tests/images/<name>/task1.png` (`node system/tools/crop-image.js <in> <out> <x> <y> <w> <h>`). The image is committed.
-3. Write `writing-tests/<name>.json`, then `node system/tools/validate-writing.js <json>`, then `node system/tools/build-writing.js <json>`.
-4. Take the exam locally (rules in `system/ai/exam-time-rules.md`), then commit and push.
 
 ## Steps (Cambridge book PDF)
 1. OCR once into the scratchpad: `node system/tools/book-ocr.js "books/Cambridge IELTS NN Academic.pdf" "<scratchpad>/bookNN"` (never read the whole PDF as images).
