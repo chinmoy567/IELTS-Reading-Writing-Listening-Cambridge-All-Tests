@@ -1,6 +1,6 @@
-# IELTS Reading Exam Maker
+# IELTS Exam Maker
 
-Turn screenshots of IELTS Reading material into a computer-based IELTS Reading test you take in your browser.
+Turn screenshots of IELTS material into computer-based IELTS Reading, Writing and Listening tests you take in your browser.
 
 ## Use it
 1. Open this folder in your AI tool (Claude Code, GitHub Copilot, Antigravity).
@@ -14,7 +14,7 @@ Turn screenshots of IELTS Reading material into a computer-based IELTS Reading t
 exams/        your ready exams: double-click one              ← you use this
 tests/        the test data, one file per test                ← the AI writes this
 books/        source book PDFs (committed to GitHub)
-IELTS Tests/  every Cambridge book's reading tests, one folder per book
+IELTS Tests/  every Cambridge book's tests (Reading, Writing, Listening), one folder per book
 archive/      finished tests (single tests you are done with)
 system/       everything that makes it work                   ← you can ignore it
   ai/           the instructions the AI follows (one master copy)
@@ -43,4 +43,11 @@ Same idea for IELTS Writing: say "make me a writing test" (or give a Cambridge b
 ```
 node system/tools/validate-writing.js <writing.json>
 node system/tools/build-writing.js    <writing.json>
+```
+
+## Listening (audio + 4 parts)
+Same idea for IELTS Listening: provide the audio MP3 and question pages (or a Cambridge book PDF). Book tests go to `IELTS Tests/<Book>/Listening/Test N/` (HTML + JSON + `audio/test1.mp3`). The exam plays the audio, shows all 40 questions, starts a countdown timer, and scores automatically on submit. Rules: `system/ai/listening-instructions.md`.
+```
+node system/tools/validate-listening.js <listening.json>
+node system/tools/build-listening.js    <listening.json>
 ```
