@@ -1,0 +1,241 @@
+{
+  "title": "Cambridge IELTS 18 Academic Listening Test 3",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Wayside Camera Club",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "instructions": "Complete the form below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Wayside Camera Club membership form",
+          "text": "<table><tr><td><b>Name:</b></td><td>Dan Green</td></tr><tr><td><b>Email address:</b></td><td>dan1068@market.com</td></tr><tr><td><b>Home address:</b></td><td>52 {1} Street, Peacetown</td></tr><tr><td><b>Heard about us:</b></td><td>from a {2}</td></tr><tr><td><b>Reasons for joining:</b></td><td>to enter competitions<br>to {3}</td></tr><tr><td><b>Type of membership:</b></td><td>{4} membership (£30)</td></tr></table>",
+          "answers": {
+            "1": "Marrowfield",
+            "2": "relative",
+            "3": "socialise|socialize",
+            "4": "full"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 5,
+          "to": 10,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Photography competitions",
+          "text": "<table><tr><th>Title of competition</th><th>Instructions</th><th>Feedback to Dan</th></tr><tr><td>‘{5}’</td><td>A scene in the home</td><td>The picture’s composition was not good.</td></tr><tr><td>‘Beautiful Sunsets’</td><td>Scene must show some {6}</td><td>The {7} was wrong.</td></tr><tr><td>‘{8}’</td><td>Scene must show {9}</td><td>The photograph was too {10}.</td></tr></table>",
+          "answers": {
+            "5": "Domestic Life",
+            "6": "clouds",
+            "7": "timing",
+            "8": "Animal Magic",
+            "9": "(animal) movement|animal movement|movement",
+            "10": "dark"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 11,
+          "to": 12,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> warnings does Dan give about picking mushrooms?",
+          "options": {
+            "A": "Don’t pick more than one variety of mushroom at a time.",
+            "B": "Don’t pick mushrooms near busy roads.",
+            "C": "Don’t eat mushrooms given to you.",
+            "D": "Don’t eat mushrooms while picking them.",
+            "E": "Don’t pick old mushrooms."
+          },
+          "answers": ["B", "C"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 13,
+          "to": 14,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> ideas about wild mushrooms does Dan say are correct?",
+          "options": {
+            "A": "Mushrooms should always be peeled before eating.",
+            "B": "Mushrooms eaten by animals may be unsafe.",
+            "C": "Cooking destroys toxins in mushrooms.",
+            "D": "Brightly coloured mushrooms can be edible.",
+            "E": "All poisonous mushrooms have a bad smell."
+          },
+          "answers": ["B", "D"]
+        },
+        {
+          "type": "mc",
+          "from": 15,
+          "to": 20,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 15,
+              "text": "What advice does Dan give about picking mushrooms in parks?",
+              "options": {
+                "A": "Choose wooded areas.",
+                "B": "Don’t disturb wildlife.",
+                "C": "Get there early."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 16,
+              "text": "Dan says it is a good idea for beginners to",
+              "options": {
+                "A": "use a mushroom app.",
+                "B": "join a group.",
+                "C": "take a reference book."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 17,
+              "text": "What does Dan say is important for conservation?",
+              "options": {
+                "A": "selecting only fully grown mushrooms",
+                "B": "picking a limited amount of mushrooms",
+                "C": "avoiding areas where rare mushroom species grow"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 18,
+              "text": "According to Dan, some varieties of wild mushrooms are in decline because there is",
+              "options": {
+                "A": "a huge demand for them from restaurants.",
+                "B": "a lack of rain in this part of the country.",
+                "C": "a rise in building developments locally."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 19,
+              "text": "Dan says that when storing mushrooms, people should",
+              "options": {
+                "A": "keep them in the fridge for no more than two days.",
+                "B": "keep them in a brown bag in a dark room.",
+                "C": "leave them for a period after washing them."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 20,
+              "text": "What does Dan say about trying new varieties of mushrooms?",
+              "options": {
+                "A": "Experiment with different recipes.",
+                "B": "Expect some to have a strong taste.",
+                "C": "Cook them for a long time."
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> opinions about the Luddites do the students express?",
+          "options": {
+            "A": "Their actions were ineffective.",
+            "B": "They are still influential today.",
+            "C": "They have received unfair criticism.",
+            "D": "They were proved right.",
+            "E": "Their attitude is understandable."
+          },
+          "answers": ["A", "E"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> predictions about the future of work are the students doubtful about?",
+          "options": {
+            "A": "Work will be more rewarding.",
+            "B": "Unemployment will fall.",
+            "C": "People will want to delay retiring.",
+            "D": "Working hours will be shorter.",
+            "E": "People will change jobs more frequently."
+          },
+          "answers": ["B", "D"]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What comment do the students make about each of the following jobs?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 25–30.",
+          "title": "Comments",
+          "list": {
+            "A": "These jobs are likely to be at risk.",
+            "B": "Their role has become more interesting in recent years.",
+            "C": "The number of people working in this sector has fallen dramatically.",
+            "D": "This job will require more qualifications.",
+            "E": "Higher disposable income has led to a huge increase in jobs.",
+            "F": "There is likely to be a significant rise in demand for this service.",
+            "G": "Both employment and productivity have risen."
+          },
+          "items": [
+            {"n": 25, "label": "Accountants"},
+            {"n": 26, "label": "Hairdressers"},
+            {"n": 27, "label": "Administrative staff"},
+            {"n": 28, "label": "Agricultural workers"},
+            {"n": 29, "label": "Care workers"},
+            {"n": 30, "label": "Bank clerks"}
+          ],
+          "answers": {
+            "25": "G",
+            "26": "E",
+            "27": "B",
+            "28": "C",
+            "29": "F",
+            "30": "A"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Space Traffic Management",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Space Traffic Management",
+          "text": "<b>A Space Traffic Management system</b><br><br>• is a concept similar to Air Traffic Control, but for satellites rather than planes.<br>• would aim to set up legal and {31} ways of improving safety.<br>• does not actually exist at present.<br><br><b>Problems in developing effective Space Traffic Management</b><br><br>• Satellites are now quite {32} and therefore more widespread (e.g. there are constellations made up of {33} of satellites).<br>• At present, satellites are not required to transmit information to help with their {34}.<br>• There are few systems for {35} satellites.<br>• Small pieces of debris may be difficult to identify.<br>• Operators may be unwilling to share details of satellites used for {36} or commercial reasons.<br>• It may be hard to collect details of the object’s {37} at a given time.<br>• Scientists can only make a {38} about where the satellite will go.<br><br><b>Solutions</b><br><br>• Common standards should be agreed on for the presentation of information.<br>• The information should be combined in one {39}.<br>• A coordinated system must be designed to create {40} in its users.",
+          "answers": {
+            "31": "technical",
+            "32": "cheap",
+            "33": "thousands",
+            "34": "identification",
+            "35": "tracking",
+            "36": "military",
+            "37": "location",
+            "38": "prediction",
+            "39": "database",
+            "40": "trust"
+          }
+        }
+      ]
+    }
+  ]
+}
