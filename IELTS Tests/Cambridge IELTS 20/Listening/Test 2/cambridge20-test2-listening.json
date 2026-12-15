@@ -1,0 +1,243 @@
+{
+  "title": "Cambridge IELTS 20 Academic Listening Test 2",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test2.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Support for carers of elderly people",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Support for carers of elderly people",
+          "text": "Local councils can arrange practical support to help those caring for elderly people at home.<br><br>This can give the carer:<br>• time for other responsibilities<br>• a {1}<br><br><b>Assessment of mother’s needs</b><br>This may include discussion of:<br>• how much {2} the caring involves<br>• what types of tasks are involved, e.g.<br>&nbsp;&nbsp;- help with dressing<br>&nbsp;&nbsp;- helping her have a {3}<br>&nbsp;&nbsp;- shopping<br>&nbsp;&nbsp;- helping with meals<br>&nbsp;&nbsp;- dealing with {4}<br>• any aspects of caring that are especially difficult, e.g.<br>&nbsp;&nbsp;- loss of {5}<br>&nbsp;&nbsp;- {6} her<br>&nbsp;&nbsp;- preventing a {7}<br><br><b>Types of support that may be offered to carers</b><br>• transport costs, e.g. cost of a {8}<br>• car-related costs, e.g. fuel and {9}<br>• help with housework<br>• help to reduce {10}",
+          "answers": {
+            "1": "break",
+            "2": "time",
+            "3": "shower",
+            "4": "money",
+            "5": "memory",
+            "6": "lifting",
+            "7": "fall",
+            "8": "taxi",
+            "9": "insurance",
+            "10": "stress"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Volunteering",
+      "groups": [
+        {
+          "type": "dnd",
+          "from": 11,
+          "to": 16,
+          "instructions": "What is the role of the volunteers in each of the following activities?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–I</b>, next to Questions 11–16.",
+          "title": "Role of volunteers",
+          "list": {
+            "A": "providing entertainment",
+            "B": "providing publicity about a council service",
+            "C": "contacting local businesses",
+            "D": "giving advice to visitors",
+            "E": "collecting feedback on events",
+            "F": "selling tickets",
+            "G": "introducing guest speakers at an event",
+            "H": "encouraging cooperation between local organisations",
+            "I": "helping people find their seats"
+          },
+          "items": [
+            { "n": 11, "label": "walking around the town centre" },
+            { "n": 12, "label": "helping at concerts" },
+            { "n": 13, "label": "getting involved with community groups" },
+            { "n": 14, "label": "helping with a magazine" },
+            { "n": 15, "label": "participating at lunches for retired people" },
+            { "n": 16, "label": "helping with the website" }
+          ],
+          "answers": {
+            "11": "D",
+            "12": "I",
+            "13": "H",
+            "14": "E",
+            "15": "A",
+            "16": "B"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 17,
+          "to": 20,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 17,
+              "text": "Which event requires the largest number of volunteers?",
+              "options": {
+                "A": "the music festival",
+                "B": "the science festival",
+                "C": "the book festival"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 18,
+              "text": "What is the most important requirement for volunteers at the festivals?",
+              "options": {
+                "A": "interpersonal skills",
+                "B": "personal interest in the event",
+                "C": "flexibility"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 19,
+              "text": "New volunteers will start working in the week beginning",
+              "options": {
+                "A": "2 September.",
+                "B": "9 September.",
+                "C": "23 September."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 20,
+              "text": "What is the next annual event for volunteers?",
+              "options": {
+                "A": "a boat trip",
+                "B": "a barbecue",
+                "C": "a party"
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Human geography",
+      "groups": [
+        {
+          "type": "dnd",
+          "from": 21,
+          "to": 25,
+          "instructions": "What is Rosie and Colin’s opinion about each of the following aspects of human geography?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 21–25.",
+          "title": "Aspects of human geography",
+          "list": {
+            "A": "The information given about this was too vague.",
+            "B": "This may not be relevant to their course.",
+            "C": "This will involve only a small number of statistics.",
+            "D": "It will be easy to find facts about this.",
+            "E": "The facts about this may not be reliable.",
+            "F": "No useful research has been done on this.",
+            "G": "The information provided about this was interesting."
+          },
+          "items": [
+            { "n": 21, "label": "Population" },
+            { "n": 22, "label": "Health" },
+            { "n": 23, "label": "Economies" },
+            { "n": 24, "label": "Culture" },
+            { "n": 25, "label": "Poverty" }
+          ],
+          "answers": {
+            "21": "D",
+            "22": "G",
+            "23": "B",
+            "24": "A",
+            "25": "E"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 26,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 26,
+              "text": "Rosie says that in her own city the main problem is",
+              "options": {
+                "A": "crime.",
+                "B": "housing.",
+                "C": "unemployment."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 27,
+              "text": "What recent additions to the outskirts of their cities are both students happy about?",
+              "options": {
+                "A": "conference centres",
+                "B": "sports centres",
+                "C": "retail centres"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 28,
+              "text": "The students agree that developing disused industrial sites may",
+              "options": {
+                "A": "have unexpected costs.",
+                "B": "damage the urban environment.",
+                "C": "destroy valuable historical buildings."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 29,
+              "text": "The students will mention Masdar City as an example of an attempt to achieve",
+              "options": {
+                "A": "daily collections for waste recycling.",
+                "B": "sustainable energy use.",
+                "C": "free transport for everyone."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 30,
+              "text": "When discussing the ecotown of Greenhill Abbots, Colin is uncertain about",
+              "options": {
+                "A": "what its objectives were.",
+                "B": "why there was opposition to it.",
+                "C": "how much of it has actually been built."
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Developing food trends",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Developing food trends",
+          "text": "• The growth in interest in food fashions started with {31} of food being shared on social media.<br>• The UK food industry is constantly developing products which are new or different.<br>• Influencers on social media become ‘ambassadors’ for a brand.<br>&nbsp;&nbsp;- Sales of {32} food brands have grown rapidly this way.<br>• Supermarkets track demand for ingredients on social media.<br>&nbsp;&nbsp;- Famous {33} are influential.<br><br><b>Marketing campaigns</b><br>• The avocado:<br>&nbsp;&nbsp;- {34} were invited to visit growers in South Africa.<br>&nbsp;&nbsp;- Advertising focused on its {35} benefits.<br>• Oat milk:<br>&nbsp;&nbsp;- A Swedish brand’s media campaign received publicity by upsetting competitors.<br>&nbsp;&nbsp;- Promotion in the USA through {36} shops reduced the need for advertising.<br>&nbsp;&nbsp;- It appealed to consumers who are concerned about the {37}.<br>• Norwegian skrei:<br>&nbsp;&nbsp;- has helped strengthen the {38} of Norwegian seafood.<br><br><b>Ethical concerns</b><br>• Quinoa:<br>&nbsp;&nbsp;- Its success led to an increase in its {39}.<br>&nbsp;&nbsp;- Overuse of resources resulted in poor quality {40}.",
+          "answers": {
+            "31": "photos|photographs|pictures",
+            "32": "vegan",
+            "33": "chefs|cooks",
+            "34": "journalists|reporters",
+            "35": "health",
+            "36": "coffee",
+            "37": "environment",
+            "38": "reputation",
+            "39": "price|cost",
+            "40": "soil"
+          }
+        }
+      ]
+    }
+  ]
+}
