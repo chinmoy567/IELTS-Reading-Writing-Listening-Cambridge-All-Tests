@@ -4,7 +4,7 @@ argument-hint: <book number, e.g. 19>
 ---
 
 Build the READING and the WRITING tests for Cambridge IELTS book $ARGUMENTS
-(PDF: `books/Cambridge IELTS $ARGUMENTS Academic.pdf`; below, NN = $ARGUMENTS).
+(PDF: `books/Cambridge IELTS $ARGUMENTS/Cambridge IELTS $ARGUMENTS Academic.pdf`; below, NN = $ARGUMENTS).
 Do not build listening or speaking. Do not touch other books, 
 `system/player/player.html` or `system/player/writing-player.html`. Never commit anything
 under `images/`. Do not rewrite git history or rename/move/delete the PDFs.

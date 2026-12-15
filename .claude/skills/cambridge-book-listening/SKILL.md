@@ -13,7 +13,7 @@ The user provides:
 - **Audio files**: 4 MP3 files (one per test), either as a folder path or individual file paths.
 - **Book number** (e.g. 21): determines the PDF path and output folder.
 
-The book PDF is at `books/Cambridge IELTS <NN> Academic.pdf`.
+The book PDF is at `books/Cambridge IELTS <NN>/Cambridge IELTS <NN> Academic.pdf`.
 
 ## Output layout
 

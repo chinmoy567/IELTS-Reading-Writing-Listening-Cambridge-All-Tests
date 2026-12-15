@@ -8,16 +8,15 @@ Open a test from `IELTS Tests/Cambridge IELTS NN/<Reading|Writing|Listening>/Tes
 ## Coverage
 | Book | Reading | Writing | Listening |
 |---|---|---|---|
-| Cambridge IELTS 1-17 | built | built | audio ready in `audio/`, exams not built yet |
+| Cambridge IELTS 1-17 | built | built | audio ready in `books/`, exams not built yet |
 | Cambridge IELTS 18-21 | built | built | built |
 | Cambridge IELTS Trainer 2 Academic, The Official Cambridge Guide to IELTS | built | built | - |
 
 ## Folders
 ```
 IELTS Tests/  every Cambridge book's tests, one folder per book
-books/        source book PDFs
-audio/        source listening MP3s: audio/Cambridge N/Test T/Section S.mp3
-              (Cambridge 21: one full file per test, audio/Cambridge 21/Test T.mp3)
+books/        one folder per book: books/Cambridge IELTS NN/ holds the book PDF
+              and audio/Test T/Section S.mp3 (Cambridge 21: audio/Test T.mp3, one file per test)
 system/       players, tools, instructions (ai/), PRD (docs/)
 ```
 

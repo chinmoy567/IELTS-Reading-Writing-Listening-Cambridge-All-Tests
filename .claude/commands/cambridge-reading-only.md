@@ -4,7 +4,7 @@ argument-hint: <book number, e.g. 18>
 ---
 
 Build the READING tests only for Cambridge IELTS book $ARGUMENTS
-(PDF: `books/Cambridge IELTS $ARGUMENTS Academic.pdf`; below, NN = $ARGUMENTS).
+(PDF: `books/Cambridge IELTS $ARGUMENTS/Cambridge IELTS $ARGUMENTS Academic.pdf`; below, NN = $ARGUMENTS).
 Do not build listening or writing (for Reading + Writing together use `/cambridge-reading-writing NN`). Do not touch other books, existing files in
 `IELTS Tests/`, or `system/player/player.html`. Never commit anything
 under `images/`. Do not rewrite git history or rename/move/delete the PDFs.
@@ -31,7 +31,7 @@ Output per test N (confirm how many tests the OCR finds, normally 4):
 
 ## Steps for each test
 1. OCR the book once into the scratchpad:
-   `node system/tools/book-ocr.js "books/Cambridge IELTS NN Academic.pdf" "<scratchpad>/bookNN"`
+   `node system/tools/book-ocr.js "books/Cambridge IELTS NN/Cambridge IELTS NN Academic.pdf" "<scratchpad>/bookNN"`
    Check readingStart / readingEnd / keyPage for every test. If a test is not detected,
    find its pages by grepping `p-*.txt` for "READING PASSAGE 1" and patch
    `<scratchpad>/bookNN/index.json` by hand (readingStart, readingEnd, keyPage).

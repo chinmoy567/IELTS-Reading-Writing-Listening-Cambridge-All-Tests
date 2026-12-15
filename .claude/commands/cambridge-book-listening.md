@@ -7,7 +7,7 @@ Build the LISTENING tests for Cambridge IELTS book $ARGUMENTS.
 
 Parse the arguments: the first word is the book number (NN), the rest is the path to the folder
 containing the audio MP3 files (e.g. `test 1.mp3`, `test 2.mp3`, `test 3.mp3`, `test 4.mp3`).
-The book PDF is at `books/Cambridge IELTS NN Academic.pdf`.
+The book PDF is at `books/Cambridge IELTS NN/Cambridge IELTS NN Academic.pdf`.
 
 Run the skill `.claude/skills/cambridge-book-listening/SKILL.md` for every test (normally 4).
 Do not build reading, writing or speaking. Do not touch other books.

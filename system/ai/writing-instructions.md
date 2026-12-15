@@ -10,7 +10,7 @@ Writing is a sibling of Reading. A fixed player (`system/player/writing-player.h
 - Book tests: `IELTS Tests/Cambridge IELTS NN/Writing/Test N/cambridgeNN-testN-writing.{json,html}` plus `images/task1.png` beside them. Committed.
 
 ## Steps (Cambridge book PDF)
-1. OCR once into the scratchpad: `node system/tools/book-ocr.js "books/Cambridge IELTS NN Academic.pdf" "<scratchpad>/bookNN"` (never read the whole PDF as images).
+1. OCR once into the scratchpad: `node system/tools/book-ocr.js "books/Cambridge IELTS NN/Cambridge IELTS NN Academic.pdf" "<scratchpad>/bookNN"` (never read the whole PDF as images).
 2. `node system/tools/book-writing-pages.js "<scratchpad>/bookNN"` lists each test's Writing pages. If a book is odd (Book 20 is a re-typed copy), find the pages by hand by grepping the OCR text for "WRITING TASK 1".
 3. Read the OCR text of those pages. LOOK at the Task 1 page image; crop the figure so no axis, label, legend or title is cut off.
 4. Write the JSON, validate, build, then `node system/tools/verify-writing.js <json> "<scratchpad>/bookNN" N`. Fix every FAIL and every CHANGED / MISSING / EXTRA against the page image.
