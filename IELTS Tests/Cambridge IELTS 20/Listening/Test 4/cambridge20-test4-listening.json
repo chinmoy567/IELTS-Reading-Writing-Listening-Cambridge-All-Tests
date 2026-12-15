@@ -1,0 +1,235 @@
+{
+  "title": "Cambridge IELTS 20 Academic Listening Test 4",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test4.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Advice on family visit",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Advice on family visit",
+          "text": "<b>Accommodation</b><br>• {1} Hotel on George Street<br>• cost of family room per night: 2 £{2} (approx.)<br><br><b>Recommended trips</b><br>• a {3} tour of the city centre (starts in Carlton Square)<br>• a trip by {4} to the old fort<br><br><b>Science Museum</b><br>• best day to visit: {5}<br>• see the exhibition about {6}, which opens soon<br><br><b>Food</b><br>• Clacton Market:<br>&nbsp;&nbsp;- good for {7} food<br>&nbsp;&nbsp;- need to have lunch before {8} p.m.<br><br><b>Theatre tickets</b><br>• save up to {9}% on ticket prices at bargaintickets.com<br><br><b>Free activities</b><br>• Blakewell Gardens:<br>&nbsp;&nbsp;- Roots Music Festival<br>&nbsp;&nbsp;- climb Telegraph Hill to see a view of the {10}",
+          "answers": {
+            "1": "Kings|King's",
+            "2": "125|one hundred and twenty-five|one hundred twenty-five",
+            "3": "walking",
+            "4": "boat",
+            "5": "Tuesday",
+            "6": "space",
+            "7": "vegetarian",
+            "8": "2.30|two thirty",
+            "9": "75|seventy-five",
+            "10": "port"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Football stadium visit",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 11,
+          "to": 12,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things does the speaker say about visiting the football stadium with children?",
+          "options": {
+            "A": "Children can get their photo taken with a football player.",
+            "B": "There is a competition for children today.",
+            "C": "Parents must stay with their children at all times.",
+            "D": "Children will need sunhats and drinks.",
+            "E": "The café has a special offer on meals for children."
+          },
+          "answers": ["B", "C"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 13,
+          "to": 14,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> features of the stadium tour are new this year?",
+          "options": {
+            "A": "VIP tour",
+            "B": "360 cinema experience",
+            "C": "audio guide",
+            "D": "dressing room tour",
+            "E": "tours in other languages"
+          },
+          "answers": ["A", "C"]
+        },
+        {
+          "type": "dnd",
+          "from": 15,
+          "to": 20,
+          "instructions": "Which event in the history of football in the UK took place in each of the following years?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 15–20.",
+          "title": "Events in the history of football",
+          "list": {
+            "A": "the introduction of pay for the players",
+            "B": "a change to the design of the goal",
+            "C": "the first use of lights for matches",
+            "D": "the introduction of goalkeepers",
+            "E": "the first international match",
+            "F": "two changes to the rules of the game",
+            "G": "the introduction of a fee for spectators",
+            "H": "an agreement on the length of a game"
+          },
+          "items": [
+            { "n": 15, "label": "1870" },
+            { "n": 16, "label": "1874" },
+            { "n": 17, "label": "1875" },
+            { "n": 18, "label": "1877" },
+            { "n": 19, "label": "1878" },
+            { "n": 20, "label": "1880" }
+          ],
+          "answers": {
+            "15": "D",
+            "16": "F",
+            "17": "B",
+            "18": "H",
+            "19": "C",
+            "20": "G"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Teaching handwriting",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> benefits for children of learning to write did both students find surprising?",
+          "options": {
+            "A": "improved fine motor skills",
+            "B": "improved memory",
+            "C": "improved concentration",
+            "D": "improved imagination",
+            "E": "improved spatial awareness"
+          },
+          "answers": ["C", "E"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "For children with dyspraxia, which <b>TWO</b> problems with handwriting do the students think are easiest to correct?",
+          "options": {
+            "A": "not spacing letters correctly",
+            "B": "not writing in a straight line",
+            "C": "applying too much pressure when writing",
+            "D": "confusing letter shapes",
+            "E": "writing very slowly"
+          },
+          "answers": ["A", "C"]
+        },
+        {
+          "type": "mc",
+          "from": 25,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "title": "Teaching handwriting",
+          "questions": [
+            {
+              "n": 25,
+              "text": "What does the woman say about using laptops to teach writing to children with dyslexia?",
+              "options": {
+                "A": "Children often lack motivation to learn that way.",
+                "B": "Children become fluent relatively quickly.",
+                "C": "Children react more positively if they make a mistake."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 26,
+              "text": "When discussing whether to teach cursive or print writing, the woman thinks that",
+              "options": {
+                "A": "cursive writing disadvantages a certain group of children.",
+                "B": "print writing is associated with lower academic performance.",
+                "C": "most teachers in the UK prefer a traditional approach to handwriting."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 27,
+              "text": "According to the students, what impact does poor handwriting have on exam performance?",
+              "options": {
+                "A": "There is evidence to suggest grades are affected by poor handwriting.",
+                "B": "Neat handwriting is less important now than it used to be.",
+                "C": "Candidates write more slowly and produce shorter answers."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 28,
+              "text": "What prediction does the man make about the future of handwriting?",
+              "options": {
+                "A": "Touch typing will be taught before writing by hand.",
+                "B": "Children will continue to learn to write by hand.",
+                "C": "People will dislike handwriting on digital devices."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 29,
+              "text": "The woman is concerned that relying on digital devices has made it difficult for her to",
+              "options": {
+                "A": "take detailed notes.",
+                "B": "spell and punctuate.",
+                "C": "read old documents."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 30,
+              "text": "How do the students feel about their own handwriting?",
+              "options": {
+                "A": "concerned they are unable to write quickly",
+                "B": "embarrassed by comments made about it",
+                "C": "regretful that they have lost the habit"
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Research in the area around the Chembe Bird Sanctuary",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Research in the area around the Chembe Bird Sanctuary",
+          "text": "<b>The importance of birds of prey to the local communities</b><br>• They destroy {31} and other rodents.<br>• They help to prevent farmers from being bitten by {32}.<br>• They have been an important part of the local culture for many years.<br>• They now support the economy by encouraging {33} in the area.<br><br><b>Falling numbers of birds of prey</b><br>• The birds may be accidentally killed<br>&nbsp;&nbsp;- by {34} when they are hunting or sleeping<br>&nbsp;&nbsp;- by electrocution from contact with power lines, especially at times when there is a lot of {35}.<br>• Local farmers may illegally shoot them or {36} them.<br><br><b>Ways of protecting chickens from birds of prey</b><br>• clearing away vegetation from the area (unhelpful)<br>• providing a {37} for chickens (expensive)<br>• frightening birds of prey by<br>&nbsp;&nbsp;- keeping a {38}<br>&nbsp;&nbsp;- making a {39} – e.g. with metal objects<br>• A {40} of methods is usually most effective.",
+          "answers": {
+            "31": "rats",
+            "32": "snakes",
+            "33": "tourism",
+            "34": "traffic",
+            "35": "rain",
+            "36": "poison",
+            "37": "building",
+            "38": "dog",
+            "39": "noise",
+            "40": "combination"
+          }
+        }
+      ]
+    }
+  ]
+}
