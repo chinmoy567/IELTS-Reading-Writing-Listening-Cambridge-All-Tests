@@ -1,0 +1,265 @@
+{
+  "title": "Cambridge IELTS 20 Academic Listening Test 1",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test1.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Restaurant recommendations",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Restaurant recommendations",
+          "text": "<table><tr><th>Name of restaurant</th><th>Location</th><th>Reason for recommendation</th><th>Other comments</th></tr><tr><td>The Junction</td><td>Greyson Street, near the station</td><td>Good for people who are especially keen on {1}</td><td>Quite expensive<br>The {2} is a good place for a drink</td></tr><tr><td>Paloma</td><td>In Bow Street, next to the cinema</td><td>{3} food, good for sharing</td><td>Staff are very friendly<br>Need to pay £50 deposit<br>A limited selection of {4} food on the menu</td></tr><tr><td>The {5}</td><td>At the top of a {6}</td><td>A famous chef<br>All the {7} are very good<br>Only uses {8} ingredients</td><td>Set lunch costs: £{9} per person<br>Portions probably of {10} size</td></tr></table>",
+          "answers": {
+            "1": "fish",
+            "2": "roof",
+            "3": "Spanish",
+            "4": "vegetarian",
+            "5": "Audley",
+            "6": "hotel",
+            "7": "reviews",
+            "8": "local",
+            "9": "30|thirty",
+            "10": "average"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Edelman Pottery",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 16,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "Heather says pottery differs from other art forms because",
+              "options": {
+                "A": "it lasts longer in the ground.",
+                "B": "it is practised by more people.",
+                "C": "it can be repaired more easily."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 12,
+              "text": "Archaeologists sometimes identify the use of ancient pottery from",
+              "options": {
+                "A": "the clay it was made with.",
+                "B": "the marks that are on it.",
+                "C": "the basic shape of it."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 13,
+              "text": "Some people join Heather’s pottery class because they want to",
+              "options": {
+                "A": "create an item that looks very old.",
+                "B": "find something that they are good at.",
+                "C": "make something that will outlive them."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 14,
+              "text": "What does Heather value most about being a potter?",
+              "options": {
+                "A": "its calming effect",
+                "B": "its messy nature",
+                "C": "its physical benefits"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 15,
+              "text": "Most of the visitors to Edelman Pottery",
+              "options": {
+                "A": "bring friends to join courses.",
+                "B": "have never made a pot before.",
+                "C": "try to learn techniques too quickly."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 16,
+              "text": "Heather reminds her visitors that they should",
+              "options": {
+                "A": "put on their aprons.",
+                "B": "change their clothes.",
+                "C": "take off their jewellery."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 17,
+          "to": 18,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things does Heather explain about kilns?",
+          "options": {
+            "A": "what their function is",
+            "B": "when they were invented",
+            "C": "ways of keeping them safe",
+            "D": "where to put one in your home",
+            "E": "what some people use instead of one"
+          },
+          "answers": ["A", "E"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 19,
+          "to": 20,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> points does Heather make about a potter’s tools?",
+          "options": {
+            "A": "Some are hard to hold.",
+            "B": "Some are worth buying.",
+            "C": "Some are essential items.",
+            "D": "Some have memorable names.",
+            "E": "Some are available for use by participants."
+          },
+          "answers": ["C", "E"]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Loneliness",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things do the students both believe are responsible for the increase in loneliness?",
+          "options": {
+            "A": "social media",
+            "B": "smaller nuclear families",
+            "C": "urban design",
+            "D": "longer lifespans",
+            "E": "a mobile workforce"
+          },
+          "answers": ["C", "E"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> health risks associated with loneliness do the students agree are based on solid evidence?",
+          "options": {
+            "A": "a weakened immune system",
+            "B": "dementia",
+            "C": "cancer",
+            "D": "obesity",
+            "E": "cardiovascular disease"
+          },
+          "answers": ["A", "C"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 25,
+          "to": 26,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> opinions do both the students express about the evolutionary theory of loneliness?",
+          "options": {
+            "A": "It has little practical relevance.",
+            "B": "It needs further investigation.",
+            "C": "It is misleading.",
+            "D": "It should be more widely accepted.",
+            "E": "It is difficult to understand."
+          },
+          "answers": ["A", "B"]
+        },
+        {
+          "type": "mc",
+          "from": 27,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "title": "Loneliness and mental health",
+          "questions": [
+            {
+              "n": 27,
+              "text": "When comparing loneliness to depression, the students",
+              "options": {
+                "A": "doubt that there will ever be a medical cure for loneliness.",
+                "B": "claim that the link between loneliness and mental health is overstated.",
+                "C": "express frustration that loneliness is not taken more seriously."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 28,
+              "text": "Why do the students decide to start their presentation with an example from their own experience?",
+              "options": {
+                "A": "to explain how difficult loneliness can be",
+                "B": "to highlight a situation that most students will recognise",
+                "C": "to emphasise that feeling lonely is more common for men than women"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 29,
+              "text": "The students agree that talking to strangers is a good strategy for dealing with loneliness because",
+              "options": {
+                "A": "it creates a sense of belonging.",
+                "B": "it builds self-confidence.",
+                "C": "it makes people feel more positive."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 30,
+              "text": "The students find it difficult to understand why solitude is considered to be",
+              "options": {
+                "A": "similar to loneliness.",
+                "B": "necessary for mental health.",
+                "C": "an enjoyable experience."
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Reclaiming urban rivers",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Reclaiming urban rivers",
+          "text": "<b>Historical background</b><br>Nearly all major cities were built on a river.<br>Rivers were traditionally used by city dwellers for transport, fishing and recreation.<br>Industrial development and rising populations later led to:<br>• more sewage from houses being discharged into the river<br>• pollution from {31} on the river bank.<br>In 1957, the River Thames in London was declared biologically {32}.<br><br><b>Recent improvements</b><br>Seals and even a {33} have been seen in the River Thames.<br>Riverside warehouses are converted to restaurants and {34}.<br>In Los Angeles, there are plans to:<br>• build a riverside {35}<br>• display {36} projects.<br>In Paris, {37} are created on the sides of the river every summer.<br><br><b>Transport possibilities</b><br>Over 2 billion passengers already travel by {38} in cities round the world.<br>Changes in shopping habits mean the number of deliveries that are made is increasing.<br>Instead of road transport, goods could be transported by large freight barges and electric {39} or, in future, by {40}.",
+          "answers": {
+            "31": "factories",
+            "32": "dead",
+            "33": "whale",
+            "34": "apartments",
+            "35": "park",
+            "36": "art",
+            "37": "beaches",
+            "38": "ferry",
+            "39": "bikes",
+            "40": "drone"
+          }
+        }
+      ]
+    }
+  ]
+}
