@@ -1,0 +1,234 @@
+{
+  "title": "Cambridge IELTS 19 Academic Listening Test 3",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Local food shops",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 6,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Local food shops",
+          "text": "<b>Where to go</b><br>• Kite Place – near the {1} ...............<br><br><b>Fish market</b><br>• cross the {2} ............... and turn right<br>• best to go before {3} ............... pm, earlier than closing time<br><br><b>Organic shop</b><br>• called {4} ‘...............’<br>• below a restaurant in the large, grey building<br>• look for the large {5} ............... outside<br><br><b>Supermarket</b><br>• take a {6} ............... minibus, number 289",
+          "answers": {
+            "1": "harbour|harbor",
+            "2": "bridge",
+            "3": "3.30|three thirty|half 3|three|half three",
+            "4": "Rose|rose",
+            "5": "sign",
+            "6": "purple"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "instructions": "Complete the table below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Shopping",
+          "text": "<table><tr><th></th><th>To buy</th><th>Other ideas</th></tr><tr><td><b>Fish market</b></td><td>a dozen prawns</td><td>a handful of {7} ...............<br>(type of seaweed)</td></tr><tr><td><b>Organic shop</b></td><td>beans and a {8} ...............<br>for dessert</td><td>spices and {9} ...............</td></tr><tr><td><b>Bakery</b></td><td>a brown loaf</td><td>a {10} ............... tart</td></tr></table>",
+          "answers": {
+            "7": "samphire",
+            "8": "melon",
+            "9": "coconut",
+            "10": "strawberry"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "dnd",
+          "from": 11,
+          "to": 16,
+          "instructions": "What information is given about each of the following festival workshops?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 11–16.",
+          "title": "Festival workshops",
+          "list": {
+            "A": "involves painting and drawing",
+            "B": "will be led by a prize-winning author",
+            "C": "is aimed at children with a disability",
+            "D": "involves a drama activity",
+            "E": "focuses on new relationships",
+            "F": "is aimed at a specific age group",
+            "G": "explores an unhappy feeling",
+            "H": "raises awareness of a particular culture"
+          },
+          "items": [
+            {"n": 11, "label": "Superheroes"},
+            {"n": 12, "label": "Just do it"},
+            {"n": 13, "label": "Count on me"},
+            {"n": 14, "label": "Speak up"},
+            {"n": 15, "label": "Jump for joy"},
+            {"n": 16, "label": "Sticks and stones"}
+          ],
+          "answers": {
+            "11": "C",
+            "12": "D",
+            "13": "F",
+            "14": "G",
+            "15": "B",
+            "16": "H"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 17,
+          "to": 18,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> reasons does the speaker give for recommending <i>Alive and Kicking</i>?",
+          "options": {
+            "A": "It will appeal to both boys and girls.",
+            "B": "The author is well known.",
+            "C": "It has colourful illustrations.",
+            "D": "It is funny.",
+            "E": "It deals with an important topic."
+          },
+          "answers": ["D", "E"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 19,
+          "to": 20,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> pieces of advice does the speaker give to parents about reading?",
+          "options": {
+            "A": "Encourage children to write down new vocabulary.",
+            "B": "Allow children to listen to audio books.",
+            "C": "Get recommendations from librarians.",
+            "D": "Give children a choice about what they read.",
+            "E": "Only read aloud to children until they can read independently."
+          },
+          "answers": ["B", "C"]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Science experiment for Year 12 students",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Science experiment for Year 12 students",
+          "questions": [
+            {
+              "n": 21,
+              "text": "How does Clare feel about the students in her Year 12 science class?",
+              "options": {
+                "A": "worried that they are not making progress",
+                "B": "challenged by their poor behaviour in class",
+                "C": "frustrated at their lack of interest in the subject"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 22,
+              "text": "How does Jake react to Clare’s suggestion about an experiment based on children’s diet?",
+              "options": {
+                "A": "He is concerned that the results might not be meaningful.",
+                "B": "He feels some of the data might be difficult to obtain.",
+                "C": "He suspects that the conclusions might be upsetting."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "What problem do they agree may be involved in an experiment involving animals?",
+              "options": {
+                "A": "Any results may not apply to humans.",
+                "B": "It may be complicated to get permission.",
+                "C": "Students may not be happy about animal experiments."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "What question do they decide the experiment should address?",
+              "options": {
+                "A": "Are mice capable of controlling their food intake?",
+                "B": "Does an increase in sugar lead to health problems?",
+                "C": "How much do supplements of different kinds affect health?"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "Clare might also consider doing another experiment involving",
+              "options": {
+                "A": "other types of food supplement.",
+                "B": "different genetic strains of mice.",
+                "C": "varying amounts of exercise."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the flowchart below.<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 26–30.",
+          "list": {
+            "A": "size",
+            "B": "escape",
+            "C": "age",
+            "D": "water",
+            "E": "cereal",
+            "F": "calculations",
+            "G": "changes",
+            "H": "colour"
+          },
+          "items": [
+            {"n": 26, "label": "Choose mice which are all the same {26} ............."},
+            {"n": 27, "label": "Divide the mice into two groups, each with a different {27} ............."},
+            {"n": 28, "label": "Feed group B the same, but also sugar contained in {28} ............."},
+            {"n": 29, "label": "Place them in a weighing chamber to prevent {29} ............."},
+            {"n": 30, "label": "Do all necessary {30} ............."}
+          ],
+          "answers": {
+            "26": "C",
+            "27": "H",
+            "28": "E",
+            "29": "B",
+            "30": "F"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Microplastics",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Microplastics",
+          "text": "<b>Where microplastics come from</b><br>• fibres from some {31} ............... during washing<br>• the breakdown of large pieces of plastic<br>• waste from industry<br>• the action of vehicle tyres on roads<br><br><b>Effects of microplastics</b><br>• They cause injuries to the {32} ............... of wildlife and affect their digestive systems.<br>• They enter the food chain, e.g., in bottled and tap water, {33} ............... and seafood.<br>• They may not affect human health, but they are already banned in skin cleaning products and {34} ............... in some countries.<br>• Microplastics enter the soil through the air, rain and {35} ...............<br><br><b>Microplastics in the soil – a study by Anglia Ruskin University</b><br>• Earthworms are important because they add {36} ............... to the soil.<br>• The study aimed to find whether microplastics in earthworms affect the {37} ............... of plants.<br>• The study found that microplastics caused:<br>&nbsp;&nbsp;– {38} ............... loss in earthworms<br>&nbsp;&nbsp;– fewer seeds to germinate<br>&nbsp;&nbsp;– a rise in the level of {39} ............... in the soil.<br>The study concluded:<br>&nbsp;&nbsp;– soil should be seen as an important natural process.<br>&nbsp;&nbsp;– changes to soil damage both ecosystems and {40} ...............",
+          "answers": {
+            "31": "clothing",
+            "32": "mouths",
+            "33": "salt",
+            "34": "toothpaste",
+            "35": "fertilisers|fertilizers",
+            "36": "nutrients",
+            "37": "growth",
+            "38": "weight",
+            "39": "acid",
+            "40": "society"
+          }
+        }
+      ]
+    }
+  ]
+}
