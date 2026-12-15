@@ -1,0 +1,225 @@
+{
+  "title": "Cambridge IELTS 19 Academic Listening Test 1",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test1.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Hinchingbrooke Country Park",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Hinchingbrooke Country Park",
+          "text": "<b>The park</b><br>Area: {1} ............... hectares<br>Habitats: wetland, grassland and woodland<br>Wetland: lakes, ponds and a {2} ...............<br>Wildlife includes birds, insects and animals<br><br><b>Subjects studied in educational visits include</b><br>Science: Children look at {3} ............... about plants, etc.<br>Geography: includes learning to use a {4} ............... and compass<br>History: changes in land use<br>Leisure and tourism: mostly concentrates on the park’s {5} ...............<br>Music: Children make {6} ............... with natural materials, and experiment with rhythm and speed.<br><br><b>Benefits of outdoor educational visits</b><br>They give children a feeling of {7} ............... that they may not have elsewhere.<br>Children learn new {8} ............... and gain self-confidence.<br><br><b>Practical issues</b><br>Cost per child: £{9}<br>Adults, such as {10} ..............., free",
+          "answers": {
+            "1": "69|sixty-nine",
+            "2": "stream",
+            "3": "data",
+            "4": "map",
+            "5": "visitors",
+            "6": "sounds",
+            "7": "freedom",
+            "8": "skills",
+            "9": "4.95",
+            "10": "leaders"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Stanthorpe Twinning Association",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 15,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Stanthorpe Twinning Association",
+          "questions": [
+            {
+              "n": 11,
+              "text": "During the visit to Malatte, in France, members especially enjoyed",
+              "options": {
+                "A": "going to a theme park.",
+                "B": "experiencing a river trip.",
+                "C": "visiting a cheese factory."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 12,
+              "text": "What will happen in Stanthorpe to mark the 25th anniversary of the Twinning Association?",
+              "options": {
+                "A": "A tree will be planted.",
+                "B": "A garden seat will be bought.",
+                "C": "A footbridge will be built."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 13,
+              "text": "Which event raised most funds this year?",
+              "options": {
+                "A": "the film show",
+                "B": "the pancake evening",
+                "C": "the cookery demonstration"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 14,
+              "text": "For the first evening with the French visitors host families are advised to",
+              "options": {
+                "A": "take them for a walk round the town.",
+                "B": "go to a local restaurant.",
+                "C": "have a meal at home."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 15,
+              "text": "On Saturday evening there will be the chance to",
+              "options": {
+                "A": "listen to a concert.",
+                "B": "watch a match.",
+                "C": "take part in a competition."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 16,
+          "to": 20,
+          "instructions": "Label the map below.<br>Write the correct letter, <b>A–H</b>, next to Questions 16–20.",
+          "title": "Farley House",
+          "list": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E",
+            "F": "F",
+            "G": "G",
+            "H": "H"
+          },
+          "items": [
+            {"n": 16, "label": "Farm shop"},
+            {"n": 17, "label": "Disabled entry"},
+            {"n": 18, "label": "Adventure playground"},
+            {"n": 19, "label": "Kitchen gardens"},
+            {"n": 20, "label": "The Temple of the Four Winds"}
+          ],
+          "answers": {
+            "16": "G",
+            "17": "C",
+            "18": "B",
+            "19": "D",
+            "20": "A"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things did Colin find most satisfying about his bread reuse project?",
+          "options": {
+            "A": "receiving support from local restaurants",
+            "B": "finding a good way to prevent waste",
+            "C": "overcoming problems in a basic process",
+            "D": "experimenting with designs and colours",
+            "E": "learning how to apply 3-D printing"
+          },
+          "answers": ["B", "D"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> ways do the students agree that touch-sensitive sensors for food labels could be developed in future?",
+          "options": {
+            "A": "for use on medical products",
+            "B": "to show that food is no longer fit to eat",
+            "C": "for use with drinks as well as foods",
+            "D": "to provide applications for blind people",
+            "E": "to indicate the weight of certain foods"
+          },
+          "answers": ["A", "E"]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What is the students’ opinion about each of the following food trends?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Food trends",
+          "list": {
+            "A": "This is only relevant to young people.",
+            "B": "This may have disappointing results.",
+            "C": "This already seems to be widespread.",
+            "D": "Retailers should do more to encourage this.",
+            "E": "More financial support is needed for this.",
+            "F": "Most people know little about this.",
+            "G": "There should be stricter regulations about this.",
+            "H": "This could be dangerous."
+          },
+          "items": [
+            {"n": 25, "label": "Use of local products"},
+            {"n": 26, "label": "Reduction in unnecessary packaging"},
+            {"n": 27, "label": "Gluten-free and lactose-free food"},
+            {"n": 28, "label": "Use of branded products related to celebrity chefs"},
+            {"n": 29, "label": "Development of ‘ghost kitchens’ for takeaway food"},
+            {"n": 30, "label": "Use of mushrooms for common health concerns"}
+          ],
+          "answers": {
+            "25": "D",
+            "26": "G",
+            "27": "C",
+            "28": "B",
+            "29": "F",
+            "30": "H"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Céide Fields",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Céide Fields",
+          "text": "• an important Neolithic archaeological site in the northwest of Ireland<br><br><b>Discovery</b><br>• In the 1930s, a local teacher realised that stones beneath the bog surface were once {31} ...............<br>• His {32} ............... became an archaeologist and undertook an investigation of the site:<br>&nbsp;&nbsp;– a traditional method used by local people to dig for {33} ............... was used to identify where stones were located<br>&nbsp;&nbsp;– carbon dating later proved the site was Neolithic.<br>• Items are well preserved in the bog because of a lack of {34} ...............<br><br><b>Neolithic farmers</b><br>• Houses were {35} ............... in shape and had a hole in the roof.<br>• Neolithic innovations include:<br>&nbsp;&nbsp;– cooking indoors<br>&nbsp;&nbsp;– pots used for storage and to make {36} ...............<br>• Each field at Céide was large enough to support a big {37} ...............<br>• The fields were probably used to restrict the grazing of animals – no evidence of structures to house them during {38} ...............<br><br><b>Reasons for the decline in farming</b><br>• a decline in {39} ............... quality<br>• an increase in {40} ...............",
+          "answers": {
+            "31": "walls",
+            "32": "son",
+            "33": "fuel",
+            "34": "oxygen",
+            "35": "rectangular",
+            "36": "lamps",
+            "37": "family",
+            "38": "winter",
+            "39": "soil",
+            "40": "rain"
+          }
+        }
+      ]
+    }
+  ]
+}
