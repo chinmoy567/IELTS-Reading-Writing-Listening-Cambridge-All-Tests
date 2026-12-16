@@ -1,0 +1,279 @@
+{
+ "title": "Cambridge IELTS 10 Academic Listening Test 2",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test2.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Transport Survey",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 10,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "title": "Transport Survey",
+     "text": "<i>Example</i><br><b>Travelled to town today:</b> by <b>bus</b><br><br><b>Name:</b> Luisa {1}<br><b>Address:</b> {2} White Stone Rd<br><b>Area:</b> Bradfield<br><b>Postcode:</b> {3}<br><b>Occupation:</b> {4}<br><b>Reason for visit to town:</b> to go to the {5}<br><br><b>Suggestions for improvement:</b><br>• better {6}<br>• have more footpaths<br>• more frequent {7}<br><br><b>Things that would encourage cycling to work:</b><br>• having {8} parking places for bicycles<br>• being able to use a {9} at work<br>• the opportunity to have cycling {10} on busy roads",
+     "answers": {
+      "1": "Hardie",
+      "2": "19",
+      "3": "GT8 2LC",
+      "4": "hairdresser",
+      "5": "dentist|dentist’s|dentist's",
+      "6": "lighting",
+      "7": "trains",
+      "8": "safe",
+      "9": "shower",
+      "10": "training"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "New city developments",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 11,
+     "to": 14,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "New city developments",
+     "questions": [
+      {
+       "n": 11,
+       "text": "The idea for the two new developments in the city came from",
+       "options": {
+        "A": "local people.",
+        "B": "the City Council.",
+        "C": "the SWRDC."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 12,
+       "text": "What is unusual about Brackenside pool?",
+       "options": {
+        "A": "its architectural style",
+        "B": "its heating system",
+        "C": "its method of water treatment"
+       },
+       "answer": "C"
+      },
+      {
+       "n": 13,
+       "text": "Local newspapers have raised worries about",
+       "options": {
+        "A": "the late opening date.",
+        "B": "the cost of the project.",
+        "C": "the size of the facilities."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 14,
+       "text": "What decision has not yet been made about the pool?",
+       "options": {
+        "A": "whose statue will be at the door",
+        "B": "the exact opening times",
+        "C": "who will open it"
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "dnd",
+     "from": 15,
+     "to": 20,
+     "instructions": "Which feature is related to each of the following areas of the world represented in the playground?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–I</b>, next to questions 15–20.",
+     "title": "Areas of the world",
+     "list": {
+      "A": "ancient forts",
+      "B": "waterways",
+      "C": "ice and snow",
+      "D": "jewels",
+      "E": "local animals",
+      "F": "mountains",
+      "G": "music and film",
+      "H": "space travel",
+      "I": "volcanoes"
+     },
+     "items": [
+      {
+       "n": 15,
+       "label": "Asia"
+      },
+      {
+       "n": 16,
+       "label": "Antarctica"
+      },
+      {
+       "n": 17,
+       "label": "South America"
+      },
+      {
+       "n": 18,
+       "label": "North America"
+      },
+      {
+       "n": 19,
+       "label": "Europe"
+      },
+      {
+       "n": 20,
+       "label": "Africa"
+      }
+     ],
+     "answers": {
+      "15": "E",
+      "16": "F",
+      "17": "D",
+      "18": "H",
+      "19": "A",
+      "20": "B"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Thor Heyerdahl",
+   "groups": [
+    {
+     "type": "mc-multi",
+     "from": 21,
+     "to": 22,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which <b>TWO</b> hobbies was Thor Heyerdahl very interested in as a youth?",
+     "options": {
+      "A": "camping",
+      "B": "climbing",
+      "C": "collecting",
+      "D": "hunting",
+      "E": "reading"
+     },
+     "answers": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "mc-multi",
+     "from": 23,
+     "to": 24,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which do the speakers say are the <b>TWO</b> reasons why Heyerdahl went to live on an island?",
+     "options": {
+      "A": "to examine ancient carvings",
+      "B": "to experience an isolated place",
+      "C": "to formulate a new theory",
+      "D": "to learn survival skills",
+      "E": "to study the impact of an extreme environment"
+     },
+     "answers": [
+      "B",
+      "E"
+     ]
+    },
+    {
+     "type": "mc",
+     "from": 25,
+     "to": 30,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "The later life of Thor Heyerdahl",
+     "questions": [
+      {
+       "n": 25,
+       "text": "According to Victor and Olivia, academics thought that Polynesian migration from the east was impossible due to",
+       "options": {
+        "A": "the fact that Eastern countries were far away.",
+        "B": "the lack of materials for boat building.",
+        "C": "the direction of the winds and currents."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 26,
+       "text": "Which do the speakers agree was the main reason for Heyerdahl’s raft journey?",
+       "options": {
+        "A": "to overcome a research setback",
+        "B": "to demonstrate a personal quality",
+        "C": "to test a new theory"
+       },
+       "answer": "C"
+      },
+      {
+       "n": 27,
+       "text": "What was most important to Heyerdahl about his raft journey?",
+       "options": {
+        "A": "the fact that he was the first person to do it",
+        "B": "the speed of crossing the Pacific",
+        "C": "the use of authentic construction methods"
+       },
+       "answer": "C"
+      },
+      {
+       "n": 28,
+       "text": "Why did Heyerdahl go to Easter Island?",
+       "options": {
+        "A": "to build a stone statue",
+        "B": "to sail a reed boat",
+        "C": "to learn the local language"
+       },
+       "answer": "A"
+      },
+      {
+       "n": 29,
+       "text": "In Olivia’s opinion, Heyerdahl’s greatest influence was on",
+       "options": {
+        "A": "theories about Polynesian origins.",
+        "B": "the development of archaeological methodology.",
+        "C": "establishing archaeology as an academic subject."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 30,
+       "text": "Which criticism do the speakers make of William Oliver’s textbook?",
+       "options": {
+        "A": "Its style is out of date.",
+        "B": "Its content is over-simplified.",
+        "C": "Its methodology is flawed."
+       },
+       "answer": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "The future of management",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "THE FUTURE OF MANAGEMENT",
+     "text": "<b>Business markets</b><br>• greater {31} among companies<br>• increase in power of large {32} companies<br>• rising {33} in certain countries<br><br><b>External influences on businesses</b><br>• more discussion with {34} before making business decisions<br>• environmental concerns which may lead to more {35}<br><br><b>Business structures</b><br>• more teams will be formed to work on a particular {36}<br>• businesses may need to offer hours that are {37} , or the chance to work remotely<br><br><b>Management styles</b><br>• increasing need for managers to provide good {38}<br>• changes influenced by {39} taking senior roles<br><br><b>Changes in the economy</b><br>• service sector continues to be important<br>• increasing value of intellectual property<br>• more and more {40} workers",
+     "answers": {
+      "31": "competition",
+      "32": "global",
+      "33": "demand",
+      "34": "customers",
+      "35": "regulation",
+      "36": "project",
+      "37": "flexible",
+      "38": "leadership",
+      "39": "women",
+      "40": "self-employed|self employed"
+     }
+    }
+   ]
+  }
+ ]
+}
