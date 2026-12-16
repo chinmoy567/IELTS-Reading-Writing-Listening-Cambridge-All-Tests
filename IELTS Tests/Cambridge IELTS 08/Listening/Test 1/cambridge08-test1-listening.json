@@ -1,0 +1,235 @@
+{
+ "title": "Cambridge IELTS 8 Academic Listening Test 1",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test1.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Summer Music Festival Booking",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 1,
+     "to": 2,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.<br><br><i>Example</i><br>In the library George found<br><b>B</b> a brochure.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "In the lobby of the library George saw",
+       "options": {
+        "A": "a group playing music.",
+        "B": "a display of instruments.",
+        "C": "a video about the festival."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 2,
+       "text": "George wants to sit at the back so they can",
+       "options": {
+        "A": "see well.",
+        "B": "hear clearly.",
+        "C": "pay less."
+       },
+       "answer": "B"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 3,
+     "to": 10,
+     "instructions": "Complete the form below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "SUMMER MUSIC FESTIVAL BOOKING FORM",
+     "text": "<table><tr><td><b>NAME:</b></td><td colspan=\"3\">George O’Neill</td></tr><tr><td><b>ADDRESS:</b></td><td colspan=\"3\">{3}, Westsea</td></tr><tr><td><b>POSTCODE:</b></td><td colspan=\"3\">{4}</td></tr><tr><td><b>TELEPHONE:</b></td><td colspan=\"3\">{5}</td></tr><tr><th>Date</th><th>Event</th><th>Price per ticket</th><th>No. of tickets</th></tr><tr><td>5 June</td><td>Instrumental group – <i>Guitarrini</i></td><td>£7.50</td><td>2</td></tr><tr><td>17 June</td><td>Singer (price includes {6} in the garden)</td><td>£6</td><td>2</td></tr><tr><td>22 June</td><td>{7} (Anna Ventura)</td><td>£7.00</td><td>1</td></tr><tr><td>23 June</td><td>Spanish Dance &amp; Guitar Concert</td><td>{8} £</td><td>{9}</td></tr><tr><td colspan=\"4\"><b>NB</b> Children / Students / Senior Citizens have {10} discount on all tickets.</td></tr></table>",
+     "answers": {
+      "3": "48 North Avenue",
+      "4": "WS6 2YH",
+      "5": "01674 553242",
+      "6": "drink|drinks|free drink|free drinks|refreshment|refreshments|free refreshment|free refreshments",
+      "7": "pianist|piano player|the pianist|a pianist|the piano player|a piano player",
+      "8": "10.50",
+      "9": "4",
+      "10": "50%"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "The Dinosaur Museum",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 11,
+     "to": 15,
+     "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "The Dinosaur Museum",
+     "text": "The museum closes at {11} p.m. on Mondays.<br>The museum is not open on {12}.<br>School groups are met by tour guides in the {13}.<br>The whole visit takes 90 minutes, including {14} minutes for the guided tour.<br>There are {15} behind the museum where students can have lunch.",
+     "answers": {
+      "11": "1.30|1:30|1.30 pm|half past one",
+      "12": "25 December|Christmas Day|December 25|25th December",
+      "13": "car-park|car park|parking lot|carpark",
+      "14": "45|forty-five",
+      "15": "tables|some tables"
+     }
+    },
+    {
+     "type": "mc-multi",
+     "from": 16,
+     "to": 18,
+     "instructions": "Choose <b>THREE</b> letters, <b>A–G</b>.",
+     "text": "Which <b>THREE</b> things can students have with them in the museum?",
+     "options": {
+      "A": "food",
+      "B": "water",
+      "C": "cameras",
+      "D": "books",
+      "E": "bags",
+      "F": "pens",
+      "G": "worksheets"
+     },
+     "answers": [
+      "C",
+      "F",
+      "G"
+     ]
+    },
+    {
+     "type": "mc-multi",
+     "from": 19,
+     "to": 20,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which <b>TWO</b> activities can students do after the tour at present?",
+     "options": {
+      "A": "build model dinosaurs",
+      "B": "watch films",
+      "C": "draw dinosaurs",
+      "D": "find dinosaur eggs",
+      "E": "play computer games"
+     },
+     "answers": [
+      "B",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Field Trip Proposal",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 21,
+     "to": 24,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "Field Trip Proposal",
+     "questions": [
+      {
+       "n": 21,
+       "text": "The tutor thinks that Sandra’s proposal",
+       "options": {
+        "A": "should be re-ordered in some parts.",
+        "B": "needs a contents page.",
+        "C": "ought to include more information."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 22,
+       "text": "The proposal would be easier to follow if Sandra",
+       "options": {
+        "A": "inserted subheadings.",
+        "B": "used more paragraphs.",
+        "C": "shortened her sentences."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 23,
+       "text": "What was the problem with the formatting on Sandra’s proposal?",
+       "options": {
+        "A": "Separate points were not clearly identified.",
+        "B": "The headings were not always clear.",
+        "C": "Page numbering was not used in an appropriate way."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 24,
+       "text": "Sandra became interested in visiting the Navajo National Park through",
+       "options": {
+        "A": "articles she read.",
+        "B": "movies she saw as a child.",
+        "C": "photographs she found on the internet."
+       },
+       "answer": "B"
+      }
+     ]
+    },
+    {
+     "type": "mc-multi",
+     "from": 25,
+     "to": 27,
+     "instructions": "Choose <b>THREE</b> letters, <b>A–G</b>.",
+     "text": "Which <b>THREE</b> topics does Sandra agree to include in the proposal?",
+     "options": {
+      "A": "climate change",
+      "B": "field trip activities",
+      "C": "geographical features",
+      "D": "impact of tourism",
+      "E": "myths and legends",
+      "F": "plant and animal life",
+      "G": "social history"
+     },
+     "answers": [
+      "B",
+      "C",
+      "F"
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 28,
+     "to": 30,
+     "instructions": "Complete the sentences below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "text": "The tribal park covers {28} hectares.<br>Sandra suggests that they share the {29} for transport.<br>She says they could also explore the local {30}.",
+     "answers": {
+      "28": "12,000|12000|twelve thousand",
+      "29": "horses",
+      "30": "caves"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "Geography",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "Geography",
+     "text": "<b>Studying geography helps us to understand:</b><br>• the effects of different processes on the {31} of the Earth<br>• the dynamic between {32} and population<br><br><b>Two main branches of study:</b><br>• physical features<br>• human lifestyles and their {33}<br><br><b>Specific study areas:</b> biophysical, topographic, political, social, economic, historical and {34} geography, and also cartography<br><br><b>Key point:</b> geography helps us to understand our surroundings and the associated {35}<br><br><b>What do geographers do?</b><br>• find data – e.g. conduct censuses, collect information in the form of {36} using computer and satellite technology<br>• analyse data – identify {37}, e.g. cause and effect<br>• publish findings in form of:<br>a) maps<br>– easy to carry<br>– can show physical features of large and small areas<br>– BUT a two-dimensional map will always have some {38}<br>b) aerial photos<br>– can show vegetation problems, {39} density, ocean floor etc.<br>c) Landsat pictures sent to receiving stations<br>– used for monitoring {40} conditions etc.",
+     "answers": {
+      "31": "surface",
+      "32": "environment",
+      "33": "impact|impacts|effect|effects",
+      "34": "urban",
+      "35": "problems",
+      "36": "images",
+      "37": "patterns",
+      "38": "distortion|distortions",
+      "39": "traffic",
+      "40": "weather"
+     }
+    }
+   ]
+  }
+ ]
+}
