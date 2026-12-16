@@ -1,0 +1,324 @@
+{
+  "title": "Cambridge IELTS 4 Academic Listening Test 2",
+  "module": "academic",
+  "answerKey": "official",
+  "audio": "audio/test2.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 1,
+          "to": 5,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.<br><br><i>Example</i><br>How long has Sally been waiting?<br><b>A</b> five minutes<br><b>B</b> twenty minutes<br><b>C</b> thirty minutes &nbsp;<i>(Answer: C)</i>",
+          "questions": [
+            {
+              "n": 1,
+              "text": "What does Peter want to drink?",
+              "options": {
+                "A": "tea",
+                "B": "coffee",
+                "C": "a cold drink"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 2,
+              "text": "What caused Peter problems at the bank?",
+              "options": {
+                "A": "The exchange rate was down.",
+                "B": "He was late.",
+                "C": "The computers weren’t working."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 3,
+              "text": "Who did Peter talk to at the bank?",
+              "options": {
+                "A": "an old friend",
+                "B": "an American man",
+                "C": "a German man"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 4,
+              "text": "Henry gave Peter a map of",
+              "options": {
+                "A": "the city.",
+                "B": "the bus routes.",
+                "C": "the train system."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 5,
+              "text": "What do Peter and Sally decide to order?",
+              "options": {
+                "A": "food and drinks",
+                "B": "just food",
+                "C": "just drinks"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 6,
+          "to": 8,
+          "instructions": "Complete the notes below using words from the box.",
+          "text": "<table><tr><td style=\"text-align:center\">Art Gallery<br>Cathedral<br>Castle<br>Gardens<br>Markets</td></tr></table><br>Tourist attractions open all day: {6} and Gardens<br><br>Tourist attractions NOT open on Mondays: {7} and Castle<br><br>Tourist attractions which have free entry: {8} and Markets",
+          "answers": {
+            "6": "Cathedral",
+            "7": "Markets",
+            "8": "Gardens"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 9,
+          "to": 10,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<b>9</b> The first place Peter and Sally will visit is the {9} .<br><br><b>10</b> At the Cathedral, Peter really wants to {10} .",
+          "answers": {
+            "9": "Art Gallery",
+            "10": "climb the tower|see the view"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 20,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "The Counselling Service may contact tutors if",
+              "options": {
+                "A": "they are too slow in marking assignments.",
+                "B": "they give students a lot of work.",
+                "C": "they don’t inform students about their progress."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 12,
+              "text": "Stress may be caused by",
+              "options": {
+                "A": "new teachers.",
+                "B": "time pressure.",
+                "C": "unfamiliar subject matter."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 13,
+              "text": "International students may find stress difficult to handle because",
+              "options": {
+                "A": "they lack support from family and friends.",
+                "B": "they don’t have time to make new friends.",
+                "C": "they find it difficult to socialise."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 14,
+              "text": "A personal crisis may be caused by",
+              "options": {
+                "A": "studying for too long overseas.",
+                "B": "business problems in the student’s own country.",
+                "C": "disruptions to personal relationships."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 15,
+              "text": "Students may lose self-esteem if",
+              "options": {
+                "A": "they have to change courses.",
+                "B": "they don’t complete a course.",
+                "C": "their family puts too much pressure on them."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 16,
+              "text": "Students should consult Glenda Roberts if",
+              "options": {
+                "A": "their general health is poor.",
+                "B": "their diet is too strict.",
+                "C": "they can’t eat the local food."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 17,
+              "text": "Students in financial difficulties can receive",
+              "options": {
+                "A": "assistance to buy books.",
+                "B": "a loan to pay their course fees.",
+                "C": "a no-interest loan to cover study expenses."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 18,
+              "text": "Loans are also available to students who",
+              "options": {
+                "A": "can’t pay their rent.",
+                "B": "need to buy furniture.",
+                "C": "can’t cover their living expenses."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 19,
+              "text": "The number of students counselled by the service last year was",
+              "options": {
+                "A": "214.",
+                "B": "240.",
+                "C": "2,600."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 20,
+              "text": "The speaker thinks the Counselling Service",
+              "options": {
+                "A": "has been effective in spite of staff shortages.",
+                "B": "is under-used by students.",
+                "C": "has suffered badly because of staff cuts."
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "DETAILS OF ASSIGNMENT",
+          "text": "<b>Part 1</b> &nbsp;<u>Essay</u><br>Title: ‘Assess the two main methods of {21} in social science research’<br>Number of words: {22}<br><br><b>Part 2</b> &nbsp;<u>Small-scale study</u><br>Choose one method.<br>Gather data from at least {23} subjects.<br><br><b>Part 3</b> &nbsp;<u>Report on study</u><br>Number of words: {24}",
+          "answers": {
+            "21": "collecting data|gathering data|data collection",
+            "22": "1,500|1500",
+            "23": "5|five",
+            "24": "3,000 – 4,000|3,000-4,000|3000-4000|3,000 to 4,000"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 25,
+          "to": 26,
+          "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+          "text": "What <b>TWO</b> disadvantages of the questionnaire form of data collection do the students discuss?",
+          "options": {
+            "A": "The data is sometimes invalid.",
+            "B": "Too few people may respond.",
+            "C": "It is less likely to reveal the unexpected.",
+            "D": "It can only be used with literate populations.",
+            "E": "There is a delay between the distribution and return of questionnaires."
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 30,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS OR A NUMBER</b> for each answer.",
+          "text": "<table><tr><th>AUTHOR</th><th>TITLE</th><th>PUBLISHER</th><th>YEAR OF PUBLICATION</th></tr><tr><td>{27}</td><td>‘Sample Surveys in Social Science Research’</td><td></td><td></td></tr><tr><td>Bell</td><td>{28}</td><td>{29}</td><td></td></tr><tr><td>Wilson</td><td>‘Interviews that work’</td><td>Oxford University Press</td><td>{30}</td></tr></table>",
+          "answers": {
+            "27": "Media",
+            "28": "Survey|Research",
+            "29": "London University|London University Press",
+            "30": "1988"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 32,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "Corporate crime is generally committed",
+              "options": {
+                "A": "against individuals.",
+                "B": "by groups.",
+                "C": "for companies."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 32,
+              "text": "Corporate crime does <b>NOT</b> include",
+              "options": {
+                "A": "employees stealing from their company.",
+                "B": "unintentional crime by employees.",
+                "C": "fraud resulting from company policy."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 38,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "Corporate crime has been ignored by:<br>&nbsp;&nbsp;a) the {33} e.g. films<br>&nbsp;&nbsp;b) {34}<br><br>Reasons:<br>&nbsp;&nbsp;a) often more complex, and needing {35}<br>&nbsp;&nbsp;b) less human interest than conventional crime<br>&nbsp;&nbsp;c) victims often {36}<br><br>Effects:<br>&nbsp;&nbsp;a) Economic costs<br>&nbsp;&nbsp;&nbsp;&nbsp;• may appear unimportant to {37}<br>&nbsp;&nbsp;&nbsp;&nbsp;• can make large {38} for company<br>&nbsp;&nbsp;&nbsp;&nbsp;• cause more losses to individuals than conventional crimes<br>&nbsp;&nbsp;b) Social costs<br>&nbsp;&nbsp;&nbsp;&nbsp;• make people lose trust in business world<br>&nbsp;&nbsp;&nbsp;&nbsp;• affect poorer people most",
+          "answers": {
+            "33": "mass media|media",
+            "34": "academic circles|academics|researchers",
+            "35": "specialist knowledge|specialized knowledge",
+            "36": "unaware",
+            "37": "individual customers|individual consumers|individuals",
+            "38": "illegal profit|illegal profits"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 39,
+          "to": 40,
+          "instructions": "Choose <b>TWO</b> letters <b>A–F</b>.",
+          "text": "The oil tanker explosion was an example of a crime which",
+          "options": {
+            "A": "was no-one’s fault.",
+            "B": "was not a corporate crime.",
+            "C": "was intentional.",
+            "D": "was caused by indifference.",
+            "E": "had tragic results.",
+            "F": "made a large profit for the company."
+          },
+          "answers": [
+            "D",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}
