@@ -225,30 +225,13 @@
             "E": "Tim was shocked at something he learned on this module.",
             "F": "They were both surprised how little is known about some aspects of this."
           },
-          "items": [
-            {
-              "n": 27,
-              "label": "Medical terminology"
-            },
-            {
-              "n": 28,
-              "label": "Diet and nutrition"
-            },
-            {
-              "n": 29,
-              "label": "Animal disease"
-            },
-            {
-              "n": 30,
-              "label": "Wildlife medication"
-            }
-          ],
           "answers": {
             "27": "A",
             "28": "E",
             "29": "F",
             "30": "C"
-          }
+          },
+          "text": "{27} Medical terminology<br>{28} Diet and nutrition<br>{29} Animal disease<br>{30} Wildlife medication"
         }
       ]
     },
