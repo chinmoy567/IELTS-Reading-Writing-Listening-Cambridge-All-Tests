@@ -1,0 +1,165 @@
+{
+  "title": "Cambridge IELTS 14 Academic Listening Test 3",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Flanders Conference Hotel",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Flanders Conference Hotel",
+          "text": "<i>Example</i><br>Customer Services Manager: <i>Angela</i><br><br><b>Date available</b><br>• weekend beginning February 4th<br><br><b>Conference facilities</b><br>• the {1} room for talks<br>(projector and {2} available)<br>• area for coffee and an {3}<br>• free {4} throughout<br>• a standard buffet lunch costs $ {5} per head<br><br><b>Accommodation</b><br>• Rooms will cost $ {6} including breakfast.<br><br><b>Other facilities</b><br>• The hotel also has a spa and rooftop {7}.<br>• There’s a free shuttle service to the {8}.<br><br><b>Location</b><br>• Wilby Street (quite near the {9})<br>• near to restaurants and many {10}",
+          "answers": {
+            "1": "Tesla",
+            "2": "microphone",
+            "3": "exhibition",
+            "4": "wifi|wi-fi|Wi-Fi",
+            "5": "45",
+            "6": "135",
+            "7": "pool",
+            "8": "airport",
+            "9": "sea",
+            "10": "clubs"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 11,
+          "to": 12,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> activities that volunteers do are mentioned?",
+          "options": {
+            "A": "decorating",
+            "B": "cleaning",
+            "C": "delivering meals",
+            "D": "shopping",
+            "E": "childcare"
+          },
+          "answers": ["A", "E"]
+        },
+        {
+          "type": "mc-multi",
+          "from": 13,
+          "to": 14,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> ways that volunteers can benefit from volunteering are mentioned?",
+          "options": {
+            "A": "learning how to be part of a team",
+            "B": "having a sense of purpose",
+            "C": "realising how lucky they are",
+            "D": "improved ability at time management",
+            "E": "boosting their employment prospects"
+          },
+          "answers": ["B", "E"]
+        },
+        {
+          "type": "dnd",
+          "from": 15,
+          "to": 20,
+          "instructions": "What has each of the following volunteers helped someone to do?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 15–20.",
+          "title": "What volunteers have helped people to do",
+          "list": {
+            "A": "overcome physical difficulties",
+            "B": "rediscover skills not used for a long time",
+            "C": "improve their communication skills",
+            "D": "solve problems independently",
+            "E": "escape isolation",
+            "F": "remember past times",
+            "G": "start a new hobby"
+          },
+          "items": [
+            { "n": 15, "label": "Habib" },
+            { "n": 16, "label": "Consuela" },
+            { "n": 17, "label": "Minh" },
+            { "n": 18, "label": "Tanya" },
+            { "n": 19, "label": "Alexei" },
+            { "n": 20, "label": "Juba" }
+          ],
+          "answers": { "15": "F", "16": "A", "17": "E", "18": "G", "19": "D", "20": "C" }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Background on school marching band",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Background on school marching band",
+          "text": "It consists of around {21} students.<br>It is due to play in a {22} band competition.<br>It has been invited to play in the town’s {23}.<br>They have listened to a talk by a {24}.<br>Joe will discuss a {25} with the band.<br>Joe hopes the band will attend a {26} next month.",
+          "answers": {
+            "21": "50|fifty",
+            "22": "regional",
+            "23": "carnival",
+            "24": "drummer",
+            "25": "film",
+            "26": "parade"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "What problem does Joe mention in connection with each of the following band members?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to Questions 27–30.",
+          "title": "Band members",
+          "list": {
+            "A": "makes a lot of mistakes in rehearsals",
+            "B": "keeps making unhelpful suggestions",
+            "C": "has difficulty with rhythm",
+            "D": "misses too many rehearsals",
+            "E": "has a health problem",
+            "F": "doesn’t mix with other students"
+          },
+          "items": [
+            { "n": 27, "label": "flautist" },
+            { "n": 28, "label": "trumpeter" },
+            { "n": 29, "label": "trombonist" },
+            { "n": 30, "label": "percussionist" }
+          ],
+          "answers": { "27": "D", "28": "B", "29": "E", "30": "F" }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Concerts in university arts festival",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Concerts in university arts festival",
+          "text": "<b>Concert 1</b><br>• Australian composer: Liza Lim<br>• studied piano and {31} before turning to composition<br>• performers and festivals around the world have given her a lot of commissions<br>• compositions show a great deal of {32} and are drawn from various cultural sources<br>• her music is very expressive and also {33}<br>• festival will include her {34} called <i>The Oresteia</i><br>• Lim described the sounds in <i>The Oresteia</i> as {35}<br>• British composers: Ralph Vaughan Williams, Frederick Delius<br><b>Concert 2</b><br>• British composers: Benjamin Britten, Judith Weir<br>• Australian composer: Ross Edwards<br>• festival will include <i>The Tower of Remoteness</i>, inspired by nature<br>• <i>The Tower of Remoteness</i> is performed by piano and {36}<br>• compositions include music for children<br>• celebrates Australia’s cultural {37}<br><b>Concert 3</b><br>• Australian composer: Carl Vine<br>• played cornet then piano<br>• studied {38} before studying music<br>• worked in Sydney as a pianist and composer<br>• became well known as composer of music for {39}<br>• festival will include his music for the 1996 {40}<br>• British composers: Edward Elgar, Thomas Adès",
+          "answers": {
+            "31": "violin",
+            "32": "energy",
+            "33": "complex",
+            "34": "opera",
+            "35": "disturbing",
+            "36": "clarinet",
+            "37": "diversity",
+            "38": "physics",
+            "39": "dance",
+            "40": "Olympics"
+          }
+        }
+      ]
+    }
+  ]
+}
