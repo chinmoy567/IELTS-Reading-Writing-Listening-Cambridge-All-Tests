@@ -97,7 +97,7 @@
           "type": "dnd",
           "from": 15,
           "to": 20,
-          "instructions": "Which activity is offered at each of the following locations on the farm?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 15–20.",
+          "instructions": "Which activity is offered at each of the following locations on the farm?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 15–20.<br><b>Activities</b>",
           "title": "Locations on the farm",
           "list": {
             "A": "shopping",
@@ -146,7 +146,7 @@
           "type": "dnd",
           "from": 23,
           "to": 27,
-          "instructions": "Which opinion do the speakers give about each of the following aspects of The Emporium’s production of <i>Romeo and Juliet</i>?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 23–27.",
+          "instructions": "Which opinion do the speakers give about each of the following aspects of The Emporium’s production of <i>Romeo and Juliet</i>?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 23–27.<br><b>Opinions</b>",
           "title": "Aspects of the production",
           "list": {
             "A": "They both expected this to be more traditional.",
