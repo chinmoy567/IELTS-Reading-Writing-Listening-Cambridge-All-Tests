@@ -1,0 +1,260 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 1",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test1.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Children’s Engineering Workshops",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Children’s Engineering Workshops",
+          "text": "<b>Tiny Engineers (ages 4–5)</b><br>Activities<br>• Create a cover for an {1} so they can drop it from a height without breaking it.<br>• Take part in a competition to build the tallest {2}.<br>• Make a {3} powered by a balloon.<br><br><b>Junior Engineers (ages 6–8)</b><br>Activities:<br>• Build model cars, trucks and {4} and learn how to program them so they can move.<br>• Take part in a competition to build the longest {5} using card and wood.<br>• Create a short {6} with special software.<br>• Build, {7} and program a humanoid robot.<br><br>Cost for a five-week block: £50<br>Held on {8} from 10 am to 11 am<br><br><b>Location</b><br>Building 10A, {9} Industrial Estate, Grasford<br>Plenty of {10} is available.",
+          "answers": {
+            "1": "egg",
+            "2": "tower",
+            "3": "car",
+            "4": "animals",
+            "5": "bridge",
+            "6": "movie|film",
+            "7": "decorate",
+            "8": "Wednesdays",
+            "9": "Fradstone",
+            "10": "parking"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 14,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "Stevenson’s was founded in",
+              "options": {
+                "A": "1923.",
+                "B": "1924.",
+                "C": "1926."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 12,
+              "text": "Originally, Stevenson’s manufactured goods for",
+              "options": {
+                "A": "the healthcare industry.",
+                "B": "the automotive industry.",
+                "C": "the machine tools industry."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 13,
+              "text": "What does the speaker say about the company premises?",
+              "options": {
+                "A": "The company has recently moved.",
+                "B": "The company has no plans to move.",
+                "C": "The company is going to move shortly."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 14,
+              "text": "The programme for the work experience group includes",
+              "options": {
+                "A": "time to do research.",
+                "B": "meetings with a teacher.",
+                "C": "talks by staff."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 15,
+          "to": 20,
+          "instructions": "Label the map below.<br>Write the correct letter, <b>A–J</b>, next to Questions 15–20.",
+          "title": "Plan of Stevenson’s site",
+          "list": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E",
+            "F": "F",
+            "G": "G",
+            "H": "H",
+            "I": "I",
+            "J": "J"
+          },
+          "showKeys": false,
+          "items": [
+            {
+              "n": 15,
+              "label": "coffee room"
+            },
+            {
+              "n": 16,
+              "label": "warehouse"
+            },
+            {
+              "n": 17,
+              "label": "staff canteen"
+            },
+            {
+              "n": 18,
+              "label": "meeting room"
+            },
+            {
+              "n": 19,
+              "label": "human resources"
+            },
+            {
+              "n": 20,
+              "label": "boardroom"
+            }
+          ],
+          "answers": {
+            "15": "H",
+            "16": "C",
+            "17": "G",
+            "18": "B",
+            "19": "I",
+            "20": "A"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> parts of the introductory stage to their art projects do Jess and Tom agree were useful?",
+          "options": {
+            "A": "the Bird Park visit",
+            "B": "the workshop sessions",
+            "C": "the Natural History Museum visit",
+            "D": "the projects done in previous years",
+            "E": "the handouts with research sources"
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "In which <b>TWO</b> ways do both Jess and Tom decide to change their proposals?",
+          "options": {
+            "A": "by giving a rationale for their action plans",
+            "B": "by being less specific about the outcome",
+            "C": "by adding a video diary presentation",
+            "D": "by providing a timeline and a mind map",
+            "E": "by making their notes more evaluative"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "Which personal meaning do the students decide to give to each of the following pictures?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Personal meanings",
+          "list": {
+            "A": "a childhood memory",
+            "B": "hope for the future",
+            "C": "fast movement",
+            "D": "a potential threat",
+            "E": "the power of colour",
+            "F": "the continuity of life",
+            "G": "protection of nature",
+            "H": "a confused attitude to nature"
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Falcon (Landseer)"
+            },
+            {
+              "n": 26,
+              "label": "Fish hawk (Audubon)"
+            },
+            {
+              "n": 27,
+              "label": "Kingfisher (van Gogh)"
+            },
+            {
+              "n": 28,
+              "label": "Portrait of William Wells"
+            },
+            {
+              "n": 29,
+              "label": "Vairumati (Gauguin)"
+            },
+            {
+              "n": 30,
+              "label": "Portrait of Giovanni de Medici"
+            }
+          ],
+          "answers": {
+            "25": "D",
+            "26": "C",
+            "27": "A",
+            "28": "H",
+            "29": "F",
+            "30": "G"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Stoicism",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Stoicism",
+          "text": "Stoicism is still relevant today because of its {31} appeal.<br><br><b>Ancient Stoics</b><br>• Stoicism was founded over 2,000 years ago in Greece.<br>• The Stoics’ ideas are surprisingly well known, despite not being intended for {32}.<br><br><b>Stoic principles</b><br>• Happiness could be achieved by leading a virtuous life.<br>• Controlling emotions was essential.<br>• Epictetus said that external events cannot be controlled but the {33} people make in response can be controlled.<br>• A Stoic is someone who has a different view on experiences which others would consider as {34}.<br><br><b>The influence of Stoicism</b><br>• George Washington organised a {35} about Cato to motivate his men.<br>• The French artist Delacroix was a Stoic.<br>• Adam Smith’s ideas on {36} were influenced by Stoicism.<br>• Some of today’s political leaders are inspired by the Stoics.<br>• Cognitive Behaviour Therapy (CBT)<br>– the treatment for {37} is based on ideas from Stoicism<br>– people learn to base their thinking on {38}.<br>• In business, people benefit from Stoicism by identifying obstacles as {39}.<br><br><b>Relevance of Stoicism</b><br>• It requires a lot of {40} but Stoicism can help people to lead a good life.<br>• It teaches people that having a strong character is more important than anything else.",
+          "answers": {
+            "31": "practical",
+            "32": "publication",
+            "33": "choices",
+            "34": "negative",
+            "35": "play",
+            "36": "capitalism",
+            "37": "depression",
+            "38": "logic",
+            "39": "opportunity",
+            "40": "practice|practise"
+          }
+        }
+      ]
+    }
+  ]
+}
