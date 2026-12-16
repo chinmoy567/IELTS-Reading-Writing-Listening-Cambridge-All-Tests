@@ -1,64 +1,234 @@
 {
-  "title": "Cambridge IELTS 12 Academic Listening Test 3",
-  "module": "academic",
-  "durationMinutes": 40,
-  "answerKey": "official",
-  "audio": "audio/test3.mp3",
-  "parts": [
-    {"label":"Part 1","title":"PUBLIC LIBRARY","groups":[
-      {"type":"gap","from":1,"to":10,
-       "instructions":"Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
-       "title":"PUBLIC LIBRARY",
-       "text":"<i>Example</i><br>The library re-opened last <b>month</b><br><br><b>The library now has</b><br>• a seating area with magazines<br>• an expanded section for books on {1}<br>• a new section on local {2}<br>• a community room for meetings (also possible to {3} there)<br>• a new section of books for {4}<br><br><b>For younger children</b><br>• the next Science Club meeting: experiments using things from your {5}<br>• Reading Challenge: read six books during the holidays<br><br><b>For adults</b><br>• this Friday: a local author talks about a novel based on a real {6}<br>• IT support is available on Tuesdays – no {7} is necessary<br>• free check of blood {8} and cholesterol levels (over 60s only)<br><br><b>Other information</b><br>• the library shop sells wall-charts, cards and {9}<br>• evenings and weekends: free {10} is available",
-       "answers":{"1":"travel|traveling|travelling","2":"history","3":"study","4":"teenagers","5":"kitchen","6":"crime","7":"appointment|booking","8":"sugar","9":"stamps","10":"parking"}}
-    ]},
-    {"label":"Part 2","groups":[
-      {"type":"mc-multi","from":11,"to":12,"instructions":"Choose <b>TWO</b> letters, <b>A–E</b>.",
-       "text":"Which <b>TWO</b> age groups are taking increasing numbers of holidays with BC Travel?",
-       "options":{"A":"16–30 years","B":"31–42 years","C":"43–54 years","D":"55–64 years","E":"over 65 years"},
-       "answers":["D","E"]},
-      {"type":"mc-multi","from":13,"to":14,"instructions":"Choose <b>TWO</b> letters, <b>A–E</b>.",
-       "text":"Which <b>TWO</b> are the main reasons given for the popularity of activity holidays?",
-       "options":{"A":"Clients make new friends.","B":"Clients learn a useful skill.","C":"Clients learn about a different culture.","D":"Clients are excited by the risk involved.","E":"Clients find them good value for money."},
-       "answers":["A","C"]},
-      {"type":"mc","from":15,"to":17,"instructions":"Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
-       "questions":[
-        {"n":15,"text":"How does BC Travel plan to expand the painting holidays?","options":{"A":"by adding to the number of locations","B":"by increasing the range of levels","C":"by employing more teachers"},"answer":"C"},
-        {"n":16,"text":"Why are BC Travel’s cooking holidays unusual?","options":{"A":"They only use organic foods.","B":"They have an international focus.","C":"They mainly involve vegetarian dishes."},"answer":"B"},
-        {"n":17,"text":"What does the speaker say about the photography holidays?","options":{"A":"Clients receive individual tuition.","B":"The tutors are also trained guides.","C":"Advice is given on selling photographs."},"answer":"A"}
-       ]},
-      {"type":"gap","from":18,"to":20,"instructions":"Complete the table below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
-       "title":"Fitness Holidays",
-       "text":"<table><tr><th>Location</th><th>Main focus</th><th>Other comments</th></tr><tr><td>Ireland and Italy</td><td>general fitness</td><td>• personally designed programme<br>• also reduces {18}</td></tr><tr><td>Greece</td><td>{19} control</td><td>• includes exercise on the beach</td></tr><tr><td>Morocco</td><td>mountain biking</td><td>• wide variety of levels<br>• one holiday that is specially designed for {20}</td></tr></table>",
-       "answers":{"18":"stress","19":"weight","20":"families"}}
-    ]},
-    {"label":"Part 3","title":"STAGES IN DOING A TOURISM CASE STUDY","groups":[
-      {"type":"dnd","from":21,"to":26,
-       "instructions":"Complete the flow-chart below.<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 21–26.",
-       "title":"STAGES IN DOING A TOURISM CASE STUDY",
-       "list":{"A":"patterns","B":"names","C":"sources","D":"questions","E":"employees","F":"solutions","G":"headings","H":"officials"},
-       "items":[
-        {"n":21,"label":"RESEARCH: Locate and read relevant articles, noting key information and also …"},
-        {"n":22,"label":"RESEARCH: Select interviewees – these may be site … (first gap), visitors or city …"},
-        {"n":23,"label":"RESEARCH: Select interviewees – these may be site …, visitors or city … (second gap)"},
-        {"n":24,"label":"RESEARCH: Check whether … of interviewees can be used"},
-        {"n":25,"label":"ANALYSIS: Select relevant information and try to identify …"},
-        {"n":26,"label":"WRITING THE CASE STUDY: Do NOT end with …"}],
-       "answers":{"21":"C","22":"E","23":"H","24":"B","25":"A","26":"F"}},
-      {"type":"mc","from":27,"to":30,"instructions":"Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
-       "title":"The Horton Castle site",
-       "questions":[
-        {"n":27,"text":"Natalie and Dave agree one reason why so few people visit Horton Castle is that","options":{"A":"the publicity is poor.","B":"it is difficult to get to.","C":"there is little there of interest."},"answer":"A"},
-        {"n":28,"text":"Natalie and Dave agree that the greatest problem with a visitor centre could be","options":{"A":"covering the investment costs.","B":"finding a big enough space for it.","C":"dealing with planning restrictions."},"answer":"C"},
-        {"n":29,"text":"What does Dave say about conditions in the town of Horton?","options":{"A":"There is a lot of unemployment.","B":"There are few people of working age.","C":"There are opportunities for skilled workers."},"answer":"B"},
-        {"n":30,"text":"According to Natalie, one way to prevent damage to the castle site would be to","options":{"A":"insist visitors have a guide.","B":"make visitors keep to the paths.","C":"limit visitor numbers."},"answer":"B"}
-       ]}
-    ]},
-    {"label":"Part 4","title":"The effects of environmental change on birds","groups":[
-      {"type":"gap","from":31,"to":40,"instructions":"Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
-       "title":"The effects of environmental change on birds",
-       "text":"<b>Mercury (Hg)</b><br>• Highly toxic<br>• Released into the atmosphere from coal<br>• In water it may be consumed by fish<br>• It has also recently been found to affect birds which feed on {31}<br><br><b>Research on effects of mercury on birds</b><br>• Claire Varian-Ramos is investigating:<br>– the effects on birds’ {32} or mental processes, e.g. memory<br>– the effects on bird song (usually learned from a bird’s {33})<br>• Findings:<br>– songs learned by birds exposed to mercury are less {34}<br>– this may have a negative effect on birds’ {35}<br>• Lab-based studies:<br>– allow more {36} for the experimenter<br><br><b>Implications for humans</b><br>• Migrating birds such as {37} containing mercury may be eaten by humans<br>• Mercury also causes problems in learning {38}<br>• Mercury in a mother’s body from {39} may affect the unborn child<br>• New regulations for mercury emissions will affect everyone’s energy {40}",
-       "answers":{"31":"insects","32":"behaviour|behavior","33":"father","34":"complex|complicated","35":"reproduction|breeding","36":"control","37":"duck|ducks","38":"language","39":"food","40":"cost|costs|price|prices|bill|bills"}}
-    ]}
-  ]
+ "title": "Cambridge IELTS 12 Academic Listening Test 3",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test3.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "PUBLIC LIBRARY",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 10,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "PUBLIC LIBRARY",
+     "text": "<i>Example</i><br>The library re-opened last <b>month</b><br><br><b>The library now has</b><br>• a seating area with magazines<br>• an expanded section for books on {1}<br>• a new section on local {2}<br>• a community room for meetings (also possible to {3} there)<br>• a new section of books for {4}<br><br><b>For younger children</b><br>• the next Science Club meeting: experiments using things from your {5}<br>• Reading Challenge: read six books during the holidays<br><br><b>For adults</b><br>• this Friday: a local author talks about a novel based on a real {6}<br>• IT support is available on Tuesdays – no {7} is necessary<br>• free check of blood {8} and cholesterol levels (over 60s only)<br><br><b>Other information</b><br>• the library shop sells wall-charts, cards and {9}<br>• evenings and weekends: free {10} is available",
+     "answers": {
+      "1": "travel|traveling|travelling",
+      "2": "history",
+      "3": "study",
+      "4": "teenagers",
+      "5": "kitchen",
+      "6": "crime",
+      "7": "appointment|booking",
+      "8": "sugar",
+      "9": "stamps",
+      "10": "parking"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "groups": [
+    {
+     "type": "mc-multi",
+     "from": 11,
+     "to": 12,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which <b>TWO</b> age groups are taking increasing numbers of holidays with BC Travel?",
+     "options": {
+      "A": "16–30 years",
+      "B": "31–42 years",
+      "C": "43–54 years",
+      "D": "55–64 years",
+      "E": "over 65 years"
+     },
+     "answers": [
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "mc-multi",
+     "from": 13,
+     "to": 14,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which <b>TWO</b> are the main reasons given for the popularity of activity holidays?",
+     "options": {
+      "A": "Clients make new friends.",
+      "B": "Clients learn a useful skill.",
+      "C": "Clients learn about a different culture.",
+      "D": "Clients are excited by the risk involved.",
+      "E": "Clients find them good value for money."
+     },
+     "answers": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "mc",
+     "from": 15,
+     "to": 17,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "How does BC Travel plan to expand the painting holidays?",
+       "options": {
+        "A": "by adding to the number of locations",
+        "B": "by increasing the range of levels",
+        "C": "by employing more teachers"
+       },
+       "answer": "C"
+      },
+      {
+       "n": 16,
+       "text": "Why are BC Travel’s cooking holidays unusual?",
+       "options": {
+        "A": "They only use organic foods.",
+        "B": "They have an international focus.",
+        "C": "They mainly involve vegetarian dishes."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 17,
+       "text": "What does the speaker say about the photography holidays?",
+       "options": {
+        "A": "Clients receive individual tuition.",
+        "B": "The tutors are also trained guides.",
+        "C": "Advice is given on selling photographs."
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 18,
+     "to": 20,
+     "instructions": "Complete the table below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "Fitness Holidays",
+     "text": "<table><tr><th>Location</th><th>Main focus</th><th>Other comments</th></tr><tr><td>Ireland and Italy</td><td>general fitness</td><td>• personally designed programme<br>• also reduces {18}</td></tr><tr><td>Greece</td><td>{19} control</td><td>• includes exercise on the beach</td></tr><tr><td>Morocco</td><td>mountain biking</td><td>• wide variety of levels<br>• one holiday that is specially designed for {20}</td></tr></table>",
+     "answers": {
+      "18": "stress",
+      "19": "weight",
+      "20": "families"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "STAGES IN DOING A TOURISM CASE STUDY",
+   "groups": [
+    {
+     "type": "dnd",
+     "from": 21,
+     "to": 26,
+     "instructions": "Complete the flow-chart below.<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 21–26.",
+     "title": "STAGES IN DOING A TOURISM CASE STUDY",
+     "list": {
+      "A": "patterns",
+      "B": "names",
+      "C": "sources",
+      "D": "questions",
+      "E": "employees",
+      "F": "solutions",
+      "G": "headings",
+      "H": "officials"
+     },
+     "answers": {
+      "21": "C",
+      "22": "E",
+      "23": "H",
+      "24": "B",
+      "25": "A",
+      "26": "F"
+     },
+     "text": "<table><tr><th>RESEARCH</th></tr><tr><td>Locate and read relevant articles, noting key information and also {21}<br>Identify a problem or need<br>Select interviewees – these may be site {22}, visitors or city {23}<br>Prepare and carry out interviews. If possible, collect statistics.<br>Check whether {24} of interviewees can be used</td></tr><tr><td>↓</td></tr><tr><th>ANALYSIS</th></tr><tr><td>Select relevant information and try to identify {25}<br>Decide on the best form of visuals</td></tr><tr><td>↓</td></tr><tr><th>WRITING THE CASE STUDY</th></tr><tr><td>Give some background before writing the main sections<br>Do NOT end with {26}</td></tr></table>"
+    },
+    {
+     "type": "mc",
+     "from": 27,
+     "to": 30,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "The Horton Castle site",
+     "questions": [
+      {
+       "n": 27,
+       "text": "Natalie and Dave agree one reason why so few people visit Horton Castle is that",
+       "options": {
+        "A": "the publicity is poor.",
+        "B": "it is difficult to get to.",
+        "C": "there is little there of interest."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 28,
+       "text": "Natalie and Dave agree that the greatest problem with a visitor centre could be",
+       "options": {
+        "A": "covering the investment costs.",
+        "B": "finding a big enough space for it.",
+        "C": "dealing with planning restrictions."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 29,
+       "text": "What does Dave say about conditions in the town of Horton?",
+       "options": {
+        "A": "There is a lot of unemployment.",
+        "B": "There are few people of working age.",
+        "C": "There are opportunities for skilled workers."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 30,
+       "text": "According to Natalie, one way to prevent damage to the castle site would be to",
+       "options": {
+        "A": "insist visitors have a guide.",
+        "B": "make visitors keep to the paths.",
+        "C": "limit visitor numbers."
+       },
+       "answer": "B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "The effects of environmental change on birds",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "The effects of environmental change on birds",
+     "text": "<b>Mercury (Hg)</b><br>• Highly toxic<br>• Released into the atmosphere from coal<br>• In water it may be consumed by fish<br>• It has also recently been found to affect birds which feed on {31}<br><br><b>Research on effects of mercury on birds</b><br>• Claire Varian-Ramos is investigating:<br>– the effects on birds’ {32} or mental processes, e.g. memory<br>– the effects on bird song (usually learned from a bird’s {33})<br>• Findings:<br>– songs learned by birds exposed to mercury are less {34}<br>– this may have a negative effect on birds’ {35}<br>• Lab-based studies:<br>– allow more {36} for the experimenter<br><br><b>Implications for humans</b><br>• Migrating birds such as {37} containing mercury may be eaten by humans<br>• Mercury also causes problems in learning {38}<br>• Mercury in a mother’s body from {39} may affect the unborn child<br>• New regulations for mercury emissions will affect everyone’s energy {40}",
+     "answers": {
+      "31": "insects",
+      "32": "behaviour|behavior",
+      "33": "father",
+      "34": "complex|complicated",
+      "35": "reproduction|breeding",
+      "36": "control",
+      "37": "duck|ducks",
+      "38": "language",
+      "39": "food",
+      "40": "cost|costs|price|prices|bill|bills"
+     }
+    }
+   ]
+  }
+ ]
 }
