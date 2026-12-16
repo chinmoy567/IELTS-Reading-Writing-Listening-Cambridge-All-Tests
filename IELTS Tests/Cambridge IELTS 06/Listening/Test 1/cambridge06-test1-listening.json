@@ -1,0 +1,214 @@
+{
+ "title": "Cambridge IELTS 6 Academic Listening Test 1",
+ "module": "academic",
+ "answerKey": "official",
+ "audio": "audio/test1.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 4,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+     "title": "Notes on sports club",
+     "text": "<table><tr><td><i>Example</i></td><td><i>Answer</i></td></tr><tr><td>Name of club:</td><td><b><i>Kingswell</i></b></td></tr><tr><td>Facilities available:</td><td>Golf<br>1 {1}<br>2 {2}</td></tr><tr><td>Classes available:</td><td>• Kick-boxing<br>• 3 {3}</td></tr><tr><td>Additional facility:</td><td>4 {4} (restaurant opening soon)</td></tr></table>",
+     "answers": {
+      "1": "keep-fit|keep-fit studio|a keep-fit|a keep-fit studio|keep fit|keep fit studio|a keep fit studio",
+      "2": "swimming",
+      "3": "yoga|yoga classes",
+      "4": "salad bar|a salad bar"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 5,
+     "to": 8,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO NUMBERS</b> for each answer.",
+     "title": "MEMBERSHIP SCHEMES",
+     "text": "<table><tr><th>Type</th><th>Use of facilities</th><th>Cost of classes</th><th>Times</th><th>Joining fee</th><th>Annual subscription fee</th></tr><tr><td>GOLD</td><td>All</td><td>Free</td><td>Any time</td><td>£250</td><td>5 £ {5}</td></tr><tr><td>SILVER</td><td>All</td><td>6 £ {6}</td><td>from 7 {7} to</td><td>£225</td><td>£300</td></tr><tr><td>BRONZE</td><td>Restricted</td><td>£3</td><td>from 10.30 to 3.30 weekdays only</td><td>£50</td><td>8 £ {8}</td></tr></table>",
+     "answers": {
+      "5": "500",
+      "6": "1",
+      "7": "10 4.30|10 to 4.30|10am 4.30pm|10 am 4.30 pm|10am to 4.30pm|10 am to 4.30 pm|10, 4.30|10 - 4.30|10-4.30|10 and 4.30",
+      "8": "180"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 9,
+     "to": 10,
+     "instructions": "Complete the sentences below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "text": "9 To join the centre, you need to book an instructor’s {9}.<br>10 To book a trial session, speak to David {10} (0458 95311).",
+     "answers": {
+      "9": "assessment",
+      "10": "Kynchley"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "groups": [
+    {
+     "type": "dnd",
+     "from": 11,
+     "to": 16,
+     "instructions": "What change has been made to each part of the theatre?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to questions 11–16.",
+     "title": "RIVENDEN CITY THEATRE",
+     "list": {
+      "A": "doubled in number",
+      "B": "given separate entrance",
+      "C": "reduced in number",
+      "D": "increased in size",
+      "E": "replaced",
+      "F": "strengthened",
+      "G": "temporarily closed"
+     },
+     "items": [
+      {
+       "n": 11,
+       "label": "box office"
+      },
+      {
+       "n": 12,
+       "label": "shop"
+      },
+      {
+       "n": 13,
+       "label": "ordinary seats"
+      },
+      {
+       "n": 14,
+       "label": "seats for wheelchair users"
+      },
+      {
+       "n": 15,
+       "label": "lifts"
+      },
+      {
+       "n": 16,
+       "label": "dressing rooms"
+      }
+     ],
+     "answers": {
+      "11": "B",
+      "12": "G",
+      "13": "C",
+      "14": "A",
+      "15": "E",
+      "16": "D"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 17,
+     "to": 20,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "text": "<table><tr><th>Play</th><th>Dates</th><th>Starting time</th><th>Tickets available</th><th>Price</th></tr><tr><td><i>Royal Hunt of the Sun</i></td><td>October 13th to 17 {17}</td><td>18 {18} pm</td><td>for 19 {19}</td><td>20 £ {20}</td></tr></table>",
+     "answers": {
+      "17": "19th|October 19th|October the 19th|the 19th|19",
+      "18": "7",
+      "19": "Monday, Thursday|Monday Thursday|Monday and Thursday|Monday & Thursday|Thursday, Monday|Thursday and Monday",
+      "20": "18"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 21,
+     "to": 21,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "What is Brian going to do before the course starts?",
+       "options": {
+        "A": "attend a class",
+        "B": "write a report",
+        "C": "read a book"
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 22,
+     "to": 25,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "text": "<table><tr><th>College Facility</th><th>Information</th></tr><tr><td>Refectory</td><td>inform them 22 {22} about special dietary requirements</td></tr><tr><td>23 {23}</td><td>long waiting list, apply now</td></tr><tr><td>Careers advice</td><td>drop-in centre for information</td></tr><tr><td>Fitness centre</td><td>reduced 24 {24} for students</td></tr><tr><td>Library</td><td>includes books, journals, equipment room containing audio-visual materials</td></tr><tr><td>Computers</td><td>ask your 25 {25} to arrange a password with the technical support team</td></tr></table>",
+     "answers": {
+      "22": "in advance",
+      "23": "nursery",
+      "24": "annual fee",
+      "25": "tutor"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 26,
+     "to": 30,
+     "instructions": "Complete the summary below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "title": "Business Centre",
+     "text": "The Business Resource Centre contains materials such as books and manuals to be used for training. It is possible to hire 26 {26} and 27 {27}. There are materials for working on study skills (e.g. 28 {28}) and other subjects include finance and 29 {29}.<br><br>30 {30} membership costs £50 per year.",
+     "answers": {
+      "26": "laptops|printers",
+      "27": "laptops|printers",
+      "28": "report writing",
+      "29": "marketing",
+      "30": "individual"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 37,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "title": "Social history of the East End of London",
+     "text": "<table><tr><th>Period</th><th>Situation</th></tr><tr><td>1st–4th centuries</td><td>Produce from the area was used to 31 {31} the people of London.</td></tr><tr><td>5th–10th centuries</td><td>New technology allowed the production of goods made of 32 {32}</td></tr><tr><td>11th century</td><td>Lack of 33 {33} in the East End encouraged the growth of businesses.</td></tr><tr><td>16th century</td><td>Construction of facilities for the building of 34 {34} stimulated international trade.<br><br>Agricultural workers came from other parts of 35 {35} to look for work.</td></tr><tr><td>17th century</td><td>Marshes were drained to provide land that could be 36 {36} on.</td></tr><tr><td>19th century</td><td>Inhabitants lived in conditions of great 37 {37} with very poor sanitation.</td></tr></table>",
+     "answers": {
+      "31": "feed",
+      "32": "metal and leather|leather and metal|metal, leather|leather, metal|metal leather|leather metal|metal & leather|leather & metal",
+      "33": "restrictions",
+      "34": "ships",
+      "35": "England",
+      "36": "built",
+      "37": "poverty"
+     }
+    },
+    {
+     "type": "mc-multi",
+     "from": 38,
+     "to": 40,
+     "instructions": "Choose <b>THREE</b> letters, <b>A–G</b>.",
+     "text": "Which <b>THREE</b> of the following problems are mentioned in connection with 20th century housing in the East End?",
+     "options": {
+      "A": "unsympathetic landlords",
+      "B": "unclean water",
+      "C": "heating problems",
+      "D": "high rents",
+      "E": "overcrowding",
+      "F": "poor standards of building",
+      "G": "houses catching fire"
+     },
+     "answers": [
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  }
+ ]
+}
