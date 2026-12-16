@@ -1,0 +1,278 @@
+{
+ "title": "Cambridge IELTS 10 Academic Listening Test 4",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test4.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Thorndyke’s Builders",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 6,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "THORNDYKE’S BUILDERS",
+     "text": "<i>Example</i><br>Customer heard about Thorndyke’s from a <b>friend</b><br><br><b>Name:</b> Edith {1}<br><b>Address:</b> Flat 4,<br>{2} Park Flats<br>(Behind the {3} )<br><b>Phone number:</b> 875934<br><b>Best time to contact customer:</b> during the {4}<br><b>Where to park:</b> opposite entrance next to the {5}<br>Needs full quote showing all the jobs and the {6}",
+     "answers": {
+      "1": "Pargetter",
+      "2": "East",
+      "3": "library",
+      "4": "morning|mornings",
+      "5": "postbox",
+      "6": "prices"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 7,
+     "to": 10,
+     "instructions": "Complete the table below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "text": "<table><tr><th>Area</th><th>Work to be done</th><th>Notes</th></tr><tr><td><b>Kitchen</b></td><td>Replace the {7} in the door</td><td>Fix tomorrow</td></tr><tr><td></td><td>Paint wall above the {8}</td><td>Strip paint and plaster approximately one {9} in advance</td></tr><tr><td><b>Garden</b></td><td>One {10} needs replacing (end of garden)</td><td></td></tr></table>",
+     "answers": {
+      "7": "glass",
+      "8": "cooker",
+      "9": "week",
+      "10": "fence"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Manham Port",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 11,
+     "to": 15,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "MANHAM PORT",
+     "questions": [
+      {
+       "n": 11,
+       "text": "Why did a port originally develop at Manham?",
+       "options": {
+        "A": "It was safe from enemy attack.",
+        "B": "It was convenient for river transport.",
+        "C": "It had a good position on the sea coast."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 12,
+       "text": "What caused Manham’s sudden expansion during the Industrial Revolution?",
+       "options": {
+        "A": "the improvement in mining techniques",
+        "B": "the increase in demand for metals",
+        "C": "the discovery of tin in the area"
+       },
+       "answer": "B"
+      },
+      {
+       "n": 13,
+       "text": "Why did rocks have to be sent away from Manham to be processed?",
+       "options": {
+        "A": "shortage of fuel",
+        "B": "poor transport systems",
+        "C": "lack of skills among local people"
+       },
+       "answer": "A"
+      },
+      {
+       "n": 14,
+       "text": "What happened when the port declined in the twentieth century?",
+       "options": {
+        "A": "The workers went away.",
+        "B": "Traditional skills were lost.",
+        "C": "Buildings were used for new purposes."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 15,
+       "text": "What did the Manham Trust hope to do?",
+       "options": {
+        "A": "discover the location of the original port",
+        "B": "provide jobs for the unemployed",
+        "C": "rebuild the port complex"
+       },
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 16,
+     "to": 20,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "title": "Tourist attractions in Manham",
+     "text": "<table><tr><th>Place</th><th>Features and activities</th><th>Advice</th></tr><tr><td>copper mine</td><td>specially adapted miners’ {16} take visitors into the mountain</td><td>the mine is {17} and enclosed – unsuitable for children and animals</td></tr><tr><td>village school</td><td>classrooms and a special exhibition of {18}</td><td>a {19} is recommended</td></tr><tr><td>‘The George’ (old sailing ship)</td><td>the ship’s wheel (was lost but has now been restored)</td><td>children shouldn’t use the {20}</td></tr></table>",
+     "answers": {
+      "16": "trains",
+      "17": "dark",
+      "18": "games",
+      "19": "guided tour",
+      "20": "ladder|ladders"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Work placement",
+   "groups": [
+    {
+     "type": "mc-multi",
+     "from": 21,
+     "to": 22,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which <b>TWO</b> skills did Laura improve as a result of her work placement?",
+     "options": {
+      "A": "communication",
+      "B": "design",
+      "C": "IT",
+      "D": "marketing",
+      "E": "organisation"
+     },
+     "answers": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "type": "mc-multi",
+     "from": 23,
+     "to": 24,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which <b>TWO</b> immediate benefits did the company get from Laura’s work placement?",
+     "options": {
+      "A": "updates for its software",
+      "B": "cost savings",
+      "C": "an improved image",
+      "D": "new clients",
+      "E": "a growth in sales"
+     },
+     "answers": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "dnd",
+     "from": 25,
+     "to": 30,
+     "instructions": "What source of information should Tim use at each of the following stages of the work placement?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to questions 25–30.",
+     "title": "Stages of the work placement procedure",
+     "list": {
+      "A": "company manager",
+      "B": "company’s personnel department",
+      "C": "personal tutor",
+      "D": "psychology department",
+      "E": "mentor",
+      "F": "university careers officer",
+      "G": "internet"
+     },
+     "items": [
+      {
+       "n": 25,
+       "label": "obtaining booklet"
+      },
+      {
+       "n": 26,
+       "label": "discussing options"
+      },
+      {
+       "n": 27,
+       "label": "getting updates"
+      },
+      {
+       "n": 28,
+       "label": "responding to invitation for interview"
+      },
+      {
+       "n": 29,
+       "label": "informing about outcome of interview"
+      },
+      {
+       "n": 30,
+       "label": "requesting a reference"
+      }
+     ],
+     "answers": {
+      "25": "D",
+      "26": "F",
+      "27": "G",
+      "28": "B",
+      "29": "E",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "Nanotechnology: technology on a small scale",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 31,
+     "to": 33,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "Nanotechnology: technology on a small scale",
+     "questions": [
+      {
+       "n": 31,
+       "text": "The speaker says that one problem with nanotechnology is that",
+       "options": {
+        "A": "it could threaten our way of life.",
+        "B": "it could be used to spy on people.",
+        "C": "it is misunderstood by the public."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 32,
+       "text": "According to the speaker, some scientists believe that nano-particles",
+       "options": {
+        "A": "should be restricted to secure environments.",
+        "B": "should be used with more caution.",
+        "C": "should only be developed for essential products."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 33,
+       "text": "In the speaker’s opinion, research into nanotechnology",
+       "options": {
+        "A": "has yet to win popular support.",
+        "B": "could be seen as unethical.",
+        "C": "ought to be continued."
+       },
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 34,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "Uses of Nanotechnology",
+     "text": "<b>Transport</b><br>• Nanotechnology could allow the development of stronger {34} .<br>• Planes would be much lighter in weight.<br>• {35} travel will be made available to the masses.<br><br><b>Technology</b><br>• Computers will be even smaller, faster, and will have a greater {36} .<br>• {37} energy will become more affordable.<br><br><b>The Environment</b><br>• Nano-robots could rebuild the ozone layer.<br>• Pollutants such as {38} could be removed from water more easily.<br>• There will be no {39} from manufacturing.<br><br><b>Health and Medicine</b><br>• New methods of food production could eradicate famine.<br>• Analysis of medical {40} will be speeded up.<br>• Life expectancy could be increased.",
+     "answers": {
+      "34": "metal|metals",
+      "35": "space",
+      "36": "memory",
+      "37": "solar",
+      "38": "oil",
+      "39": "waste",
+      "40": "tests"
+     }
+    }
+   ]
+  }
+ ]
+}
