@@ -1,0 +1,191 @@
+{
+ "title": "Cambridge IELTS 10 Academic Listening Test 1",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test1.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Self-drive tours in the USA",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 6,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD</b> for each answer.",
+     "title": "SELF-DRIVE TOURS IN THE USA",
+     "text": "<i>Example</i><br><b>Name:</b> Andrea <b>Brown</b><br><b>Address:</b> 24 {1} Road<br><b>Postcode:</b> BH5 2OP<br><b>Phone:</b> (mobile) 077 8664 3091<br><b>Heard about company from:</b> {2}<br><br><b>Possible self-drive tours</b><br><i>Trip One:</i><br>• Los Angeles: customer wants to visit some {3} parks with her children<br>• Yosemite Park: customer wants to stay in a lodge, not a {4}<br><i>Trip Two:</i><br>• Customer wants to see the {5} on the way to Cambria<br>• At Santa Monica: not interested in shopping<br>• At San Diego, wants to spend time on the {6}",
+     "answers": {
+      "1": "Ardleigh",
+      "2": "newspaper",
+      "3": "theme",
+      "4": "tent",
+      "5": "castle",
+      "6": "beach|beaches"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 7,
+     "to": 10,
+     "instructions": "Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "text": "<table><tr><th></th><th>Number of days</th><th>Total distance</th><th>Price (per person)</th><th>Includes</th></tr><tr><td><b>Trip One</b></td><td>12 days</td><td>{7} km</td><td>£525</td><td>• accommodation<br>• car<br>• one {8}</td></tr><tr><td><b>Trip Two</b></td><td>9 days</td><td>980 km</td><td>{9} £</td><td>• accommodation<br>• car<br>• {10}</td></tr></table>",
+     "answers": {
+      "7": "2020",
+      "8": "flight",
+      "9": "429",
+      "10": "dinner"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Joining the leisure club",
+   "groups": [
+    {
+     "type": "mc-multi",
+     "from": 11,
+     "to": 12,
+     "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+     "text": "Which <b>TWO</b> facilities at the leisure club have recently been improved?",
+     "options": {
+      "A": "the gym",
+      "B": "the tracks",
+      "C": "the indoor pool",
+      "D": "the outdoor pool",
+      "E": "the sports training for children"
+     },
+     "answers": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 13,
+     "to": 20,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "title": "Joining the leisure club",
+     "text": "<i>Personal Assessment</i><br>• New members should describe any {13} .<br>• The {14} will be explained to you before you use the equipment.<br>• You will be given a six-week {15} .<br><br><i>Types of membership</i><br>• There is a compulsory £90 {16} fee for members.<br>• Gold members are given {17} to all the LP clubs.<br>• Premier members are given priority during {18} hours.<br>• Premier members can bring some {19} every month.<br>• Members should always take their {20} with them.",
+     "answers": {
+      "13": "health problems",
+      "14": "safety rules",
+      "15": "plan",
+      "16": "joining",
+      "17": "free entry",
+      "18": "peak",
+      "19": "guests",
+      "20": "photo card|photo cards"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Global Design Competition",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 21,
+     "to": 25,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "Global Design Competition",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Students entering the design competition have to",
+       "options": {
+        "A": "produce an energy-efficient design.",
+        "B": "adapt an existing energy-saving appliance.",
+        "C": "develop a new use for current technology."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 22,
+       "text": "John chose a dishwasher because he wanted to make dishwashers",
+       "options": {
+        "A": "more appealing.",
+        "B": "more common.",
+        "C": "more economical."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 23,
+       "text": "The stone in John’s ‘Rockpool’ design is used",
+       "options": {
+        "A": "for decoration.",
+        "B": "to switch it on.",
+        "C": "to stop water escaping."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 24,
+       "text": "In the holding chamber, the carbon dioxide",
+       "options": {
+        "A": "changes back to a gas.",
+        "B": "dries the dishes.",
+        "C": "is allowed to cool."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 25,
+       "text": "At the end of the cleaning process, the carbon dioxide",
+       "options": {
+        "A": "is released into the air.",
+        "B": "is disposed of with the waste.",
+        "C": "is collected ready to be re-used."
+       },
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 26,
+     "to": 30,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "text": "• John needs help preparing for his {26} .<br>• The professor advises John to make a {27} of his design.<br>• John’s main problem is getting good quality {28} .<br>• The professor suggests John apply for a {29} .<br>• The professor will check the {30} information in John’s written report.",
+     "answers": {
+      "26": "presentation",
+      "27": "model",
+      "28": "material|materials",
+      "29": "grant",
+      "30": "technical"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "The spirit bear",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "THE SPIRIT BEAR",
+     "text": "<b>General facts</b><br>• It is a white bear belonging to the black bear family.<br>• Its colour comes from an uncommon {31} .<br>• Local people believe that it has unusual {32} .<br>• They protect the bear from {33} .<br><br><b>Habitat</b><br>• The bear’s relationship with the forest is complex.<br>• Tree roots stop {34} along salmon streams.<br>• The bears’ feeding habits provide nutrients for forest vegetation.<br>• It is currently found on a small number of {35} .<br><br><b>Threats</b><br>• Habitat is being lost due to deforestation and construction of {36} by logging companies.<br>• Unrestricted {37} is affecting the salmon supply.<br>• The bears’ existence is also threatened by their low rate of {38} .<br><br><b>Going forward</b><br>• Interested parties are working together.<br>• Logging companies must improve their {39} of logging.<br>• Maintenance and {40} of the spirit bears’ territory is needed.",
+     "answers": {
+      "31": "gene",
+      "32": "power|powers",
+      "33": "strangers",
+      "34": "erosion",
+      "35": "islands",
+      "36": "roads",
+      "37": "fishing",
+      "38": "reproduction",
+      "39": "method|methods",
+      "40": "expansion"
+     }
+    }
+   ]
+  }
+ ]
+}
