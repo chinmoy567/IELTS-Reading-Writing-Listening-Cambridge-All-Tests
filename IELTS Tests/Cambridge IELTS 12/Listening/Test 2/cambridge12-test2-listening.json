@@ -1,0 +1,56 @@
+{
+  "title": "Cambridge IELTS 12 Academic Listening Test 2",
+  "module": "academic",
+  "durationMinutes": 40,
+  "answerKey": "official",
+  "audio": "audio/test2.mp3",
+  "parts": [
+    {"label":"Part 1","title":"Events during Kenton Festival","groups":[
+      {"type":"gap","from":1,"to":10,
+       "instructions":"Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+       "title":"Events during Kenton Festival",
+       "text":"<i>Example</i><br>Start date: <b>16th</b> May<br><br><b>Opening ceremony (first day)</b><br>• In town centre, starting at {1}<br>The mayor will make a speech<br>A {2} will perform<br>Performance of a {3} about Helen Tungate (a {4})<br>Evening fireworks display situated across the {5}<br><br><b>Other events</b><br>• Videos about relationships that children have with their {6}<br>Venue: {7} House<br>• Performance of {8} dances<br>Venue: the {9} market in the town centre<br>Time: 2 and 5 pm every day except 1st day of festival<br>• Several professional concerts and one by children<br>Venue: library<br>Time: 6.30 pm on the 18th<br><br>Tickets available online from festival box office and from shops which have the festival {10} in their windows",
+       "answers":{"1":"2.45|2:45|2.45 pm|2.45pm|2:45 pm|2:45pm","2":"band","3":"play","4":"scientist","5":"river","6":"grandparents","7":"Handsworth","8":"traditional","9":"outdoor","10":"logo"}}
+    ]},
+    {"label":"Part 2","title":"Theatre trip to Munich","groups":[
+      {"type":"mc","from":11,"to":15,"instructions":"Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+       "title":"Theatre trip to Munich",
+       "questions":[
+        {"n":11,"text":"When the group meet at the airport they will have","options":{"A":"breakfast.","B":"coffee.","C":"lunch."},"answer":"B"},
+        {"n":12,"text":"The group will be met at Munich Airport by","options":{"A":"an employee at the National Theatre.","B":"a theatre manager.","C":"a tour operator."},"answer":"C"},
+        {"n":13,"text":"How much will they pay per night for a double room at the hotel?","options":{"A":"110 euros","B":"120 euros","C":"150 euros"},"answer":"A"},
+        {"n":14,"text":"What type of restaurant will they go to on Tuesday evening?","options":{"A":"an Italian restaurant","B":"a Lebanese restaurant","C":"a typical restaurant of the region"},"answer":"B"},
+        {"n":15,"text":"Who will they meet on Wednesday afternoon?","options":{"A":"an actor","B":"a playwright","C":"a theatre director"},"answer":"C"}
+       ]},
+      {"type":"dnd","from":16,"to":20,
+       "instructions":"What does the man say about the play on each of the following days?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 16–20.",
+       "title":"Comments",
+       "list":{"A":"The playwright will be present.","B":"The play was written to celebrate an anniversary.","C":"The play will be performed inside a historic building.","D":"The play will be accompanied by live music.","E":"The play will be performed outdoors.","F":"The play will be performed for the first time.","G":"The performance will be attended by officials from the town."},
+       "items":[{"n":16,"label":"Wednesday"},{"n":17,"label":"Thursday"},{"n":18,"label":"Friday"},{"n":19,"label":"Saturday"},{"n":20,"label":"Monday"}],
+       "answers":{"16":"F","17":"B","18":"E","19":"G","20":"C"}}
+    ]},
+    {"label":"Part 3","title":"Scandinavian Studies","groups":[
+      {"type":"mc","from":21,"to":25,"instructions":"Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+       "title":"Scandinavian Studies",
+       "questions":[
+        {"n":21,"text":"James chose to take Scandinavian Studies because when he was a child","options":{"A":"he was often taken to Denmark.","B":"his mother spoke to him in Danish.","C":"a number of Danish people visited his family."},"answer":"C"},
+        {"n":22,"text":"When he graduates, James would like to","options":{"A":"take a postgraduate course.","B":"work in the media.","C":"become a translator."},"answer":"B"},
+        {"n":23,"text":"Which course will end this term?","options":{"A":"Swedish cinema","B":"Danish television programmes","C":"Scandinavian literature"},"answer":"C"},
+        {"n":24,"text":"They agree that James’s literature paper this term will be on","options":{"A":"19th century playwrights.","B":"the Icelandic sagas.","C":"modern Scandinavian novels."},"answer":"A"},
+        {"n":25,"text":"Beth recommends that James’s paper should be","options":{"A":"a historical overview of the genre.","B":"an in-depth analysis of a single writer.","C":"a study of the social background to the literature."},"answer":"C"}
+       ]},
+      {"type":"dnd","from":26,"to":30,
+       "instructions":"Complete the flow-chart below.<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 26–30.",
+       "title":"How James will write his paper on the Vikings",
+       "list":{"A":"bullet points","B":"film","C":"notes","D":"structure","E":"student paper","F":"textbook","G":"documentary"},
+       "items":[{"n":26,"label":"He’ll read a … and choose his topic."},{"n":27,"label":"He’ll borrow a … from Beth."},{"n":28,"label":"He’ll plan the … of the paper."},{"n":29,"label":"He’ll read some source material and write …."},{"n":30,"label":"He’ll write the paper using …."}],
+       "answers":{"26":"E","27":"G","28":"D","29":"C","30":"A"}}
+    ]},
+    {"label":"Part 4","title":"Conflict at work","groups":[
+      {"type":"gap","from":31,"to":40,"instructions":"Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+       "title":"Conflict at work",
+       "text":"Conflict mostly consists of behaviour in the general category of {31}<br>Often a result of people wanting to prove their {32}<br>Also caused by differences in {33} between people<br>{34} ‘…’ conflicts: people more concerned about own team than about company<br>Conflict-related stress can cause {35} that may last for months<br><br><b>Chief Executives (CEOs)</b><br>Many have both {36} and anxiety<br>May not like to have their decisions questioned<br>There may be conflict between people who have different {37}<br><br><b>Other managers</b><br>A structure that is more {38} may create a feeling of uncertainty about who staff should report to.<br><br><b>Minimising conflict</b><br>Bosses need to try hard to gain {39}<br>Someone from outside the company may be given the role of {40} in order to resolve conflicts.",
+       "answers":{"31":"bullying","32":"superiority","33":"personality","34":"structural","35":"absence","36":"confidence","37":"visions","38":"democratic","39":"respect","40":"mediator"}}
+    ]}
+  ]
+}
