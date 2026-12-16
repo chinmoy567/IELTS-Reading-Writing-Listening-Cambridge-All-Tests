@@ -1,0 +1,213 @@
+{
+  "title": "Cambridge IELTS 15 Academic Listening Test 1",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test1.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Bankside Recruitment Agency",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Bankside Recruitment Agency",
+          "text": "• Address of agency: 497 Eastside, Docklands<br>• Name of agent: Becky {1}<br>• Phone number: 07866 510333<br>• Best to call her in the {2}<br><br><b>Typical jobs</b><br>• Clerical and admin roles, mainly in the finance industry<br>• Must have good {3} skills<br>• Jobs are usually for at least one {4}<br>• Pay is usually £{5} per hour<br><br><b>Registration process</b><br>• Wear a {6} to the interview<br>• Must bring your {7} to the interview<br>• They will ask questions about each applicant’s {8}<br><br><b>Advantages of using an agency</b><br>• The {9} you receive at interview will benefit you<br>• Will get access to vacancies which are not advertised<br>• Less {10} is involved in applying for jobs",
+          "answers": {
+            "1": "Jamieson",
+            "2": "afternoon",
+            "3": "communication",
+            "4": "week",
+            "5": "10|ten",
+            "6": "suit",
+            "7": "passport",
+            "8": "personality",
+            "9": "feedback",
+            "10": "time"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Matthews Island Holidays",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 14,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Matthews Island Holidays",
+          "questions": [
+            {
+              "n": 11,
+              "text": "According to the speaker, the company",
+              "options": {
+                "A": "has been in business for longer than most of its competitors.",
+                "B": "arranges holidays to more destinations than its competitors.",
+                "C": "has more customers than its competitors."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 12,
+              "text": "Where can customers meet the tour manager before travelling to the Isle of Man?",
+              "options": {
+                "A": "Liverpool",
+                "B": "Heysham",
+                "C": "Luton"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 13,
+              "text": "How many lunches are included in the price of the holiday?",
+              "options": {
+                "A": "three",
+                "B": "four",
+                "C": "five"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 14,
+              "text": "Customers have to pay extra for",
+              "options": {
+                "A": "guaranteeing themselves a larger room.",
+                "B": "booking at short notice.",
+                "C": "transferring to another date."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 15,
+          "to": 20,
+          "instructions": "Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Timetable for Isle of Man holiday",
+          "text": "<table><tr><th></th><th>Activity</th><th>Notes</th></tr><tr><td>Day 1</td><td>Arrive</td><td>Introduction by manager<br><br>Hotel dining room has view of the {15}</td></tr><tr><td>Day 2</td><td>Tynwald Exhibition and Peel</td><td>Tynwald may have been founded in {16} not 979.</td></tr><tr><td>Day 3</td><td>Trip to Snaefell</td><td>Travel along promenade in a tram; train to Laxey; train to the {17} of Snaefell</td></tr><tr><td>Day 4</td><td>Free day</td><td>Company provides a {18} for local transport and heritage sites.</td></tr><tr><td>Day 5</td><td>Take the {19} railway train from Douglas to Port Erin</td><td>Free time, then coach to Castletown – former {20} has old castle.</td></tr><tr><td>Day 6</td><td>Leave</td><td>Leave the island by ferry or plane</td></tr></table>",
+          "answers": {
+            "15": "river",
+            "16": "1422",
+            "17": "top",
+            "18": "pass",
+            "19": "steam",
+            "20": "capital"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "dnd",
+          "from": 21,
+          "to": 26,
+          "instructions": "What did findings of previous research claim about the personality traits a child is likely to have because of their position in the family?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 21–26.",
+          "title": "Personality Traits",
+          "list": {
+            "A": "outgoing",
+            "B": "selfish",
+            "C": "independent",
+            "D": "attention-seeking",
+            "E": "introverted",
+            "F": "co-operative",
+            "G": "caring",
+            "H": "competitive"
+          },
+          "items": [
+            { "n": 21, "label": "the eldest child" },
+            { "n": 22, "label": "a middle child" },
+            { "n": 23, "label": "the youngest child" },
+            { "n": 24, "label": "a twin" },
+            { "n": 25, "label": "an only child" },
+            { "n": 26, "label": "a child with much older siblings" }
+          ],
+          "answers": {
+            "21": "G",
+            "22": "F",
+            "23": "A",
+            "24": "E",
+            "25": "B",
+            "26": "C"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 27,
+          "to": 28,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 27,
+              "text": "What do the speakers say about the evidence relating to birth order and academic success?",
+              "options": {
+                "A": "There is conflicting evidence about whether oldest children perform best in intelligence tests.",
+                "B": "There is little doubt that birth order has less influence on academic achievement than socio-economic status.",
+                "C": "Some studies have neglected to include important factors such as family size."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 28,
+              "text": "What does Ruth think is surprising about the difference in oldest children’s academic performance?",
+              "options": {
+                "A": "It is mainly thanks to their roles as teachers for their younger siblings.",
+                "B": "The advantages they have only lead to a slightly higher level of achievement.",
+                "C": "The extra parental attention they receive at a young age makes little difference."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> experiences of sibling rivalry do the speakers agree has been valuable for them?",
+          "options": {
+            "A": "learning to share",
+            "B": "learning to stand up for oneself",
+            "C": "learning to be a good loser",
+            "D": "learning to be tolerant",
+            "E": "learning to say sorry"
+          },
+          "answers": ["B", "D"]
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "The Eucalyptus Tree in Australia",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The Eucalyptus Tree in Australia",
+          "text": "<b>Importance</b><br>• it provides {31} and food for a wide range of species<br>• its leaves provide {32} which is used to make a disinfectant<br><br><b>Reasons for present decline in number</b><br><br><b>A) Diseases</b><br>(i) ‘Mundulla Yellows’<br>• Cause – lime used for making {33} was absorbed<br>– trees were unable to take in necessary iron through their roots<br>(ii) ‘Bell-miner Associated Die-back’<br>• Cause – {34} feed on eucalyptus leaves<br>– they secrete a substance containing sugar<br>– bell-miner birds are attracted by this and keep away other species<br><br><b>B) Bushfires</b><br>William Jackson’s theory:<br>• high-frequency bushfires have impact on vegetation, resulting in the growth of {35}<br>• mid-frequency bushfires result in the growth of eucalyptus forests, because they:<br>– make more {36} available to the trees<br>– maintain the quality of the {37}<br>• low-frequency bushfires result in the growth of ‘{38} rainforest’, which is:<br>– a {39} ecosystem<br>– an ideal environment for the {40} of the bell-miner",
+          "answers": {
+            "31": "shelter",
+            "32": "oil",
+            "33": "roads",
+            "34": "insects",
+            "35": "grass|grasses",
+            "36": "water",
+            "37": "soil",
+            "38": "dry",
+            "39": "simple",
+            "40": "nest|nests"
+          }
+        }
+      ]
+    }
+  ]
+}
