@@ -1,0 +1,260 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 4",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test4.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Holiday rental",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Holiday rental",
+          "text": "<b>Owners’ names:</b> Jack Fitzgerald and Shirley Fitzgerald<br><br><b>Granary Cottage</b><br>• available for week beginning {1} May<br>• cost for the week: £ {2}<br><br><b>{3} Cottage</b><br>• cost for the week: £480<br>• building was originally a {4}<br>• walk through doors from living room into a {5}<br>• several {6} spaces at the front<br>• bathroom has a shower<br>• central heating and stove that burns {7}<br>• views of old {8} from living room<br>• view of hilltop {9} from the bedroom<br><br><b>Payment</b><br>• deposit: £144<br>• deadline for final payment: end of {10}",
+          "answers": {
+            "1": "28th|28",
+            "2": "550",
+            "3": "Chervil",
+            "4": "garage",
+            "5": "garden",
+            "6": "parking",
+            "7": "wood",
+            "8": "bridge",
+            "9": "monument",
+            "10": "March"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Local council report on traffic and highways",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 14,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Local council report on traffic and highways",
+          "questions": [
+            {
+              "n": 11,
+              "text": "A survey found people’s main concern about traffic in the area was",
+              "options": {
+                "A": "cuts to public transport.",
+                "B": "poor maintenance of roads.",
+                "C": "changes in the type of traffic."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 12,
+              "text": "Which change will shortly be made to the cycle path next to the river?",
+              "options": {
+                "A": "It will be widened.",
+                "B": "It will be extended.",
+                "C": "It will be resurfaced."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 13,
+              "text": "Plans for a pedestrian crossing have been postponed because",
+              "options": {
+                "A": "the Post Office has moved.",
+                "B": "the proposed location is unsafe.",
+                "C": "funding is not available at present."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 14,
+              "text": "On Station Road, notices have been erected",
+              "options": {
+                "A": "telling cyclists not to leave their bikes outside the station ticket office.",
+                "B": "asking motorists to switch off engines when waiting at the level crossing.",
+                "C": "warning pedestrians to leave enough time when crossing the railway line."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 15,
+          "to": 20,
+          "instructions": "Label the map below.<br>Write the correct letter, <b>A–I</b>, next to Questions 15–20.",
+          "title": "Recreation ground after proposed changes",
+          "list": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E",
+            "F": "F",
+            "G": "G",
+            "H": "H",
+            "I": "I"
+          },
+          "showKeys": false,
+          "items": [
+            {
+              "n": 15,
+              "label": "New car park"
+            },
+            {
+              "n": 16,
+              "label": "New cricket pitch"
+            },
+            {
+              "n": 17,
+              "label": "Children’s playground"
+            },
+            {
+              "n": 18,
+              "label": "Skateboard ramp"
+            },
+            {
+              "n": 19,
+              "label": "Pavilion"
+            },
+            {
+              "n": 20,
+              "label": "Notice board"
+            }
+          ],
+          "answers": {
+            "15": "C",
+            "16": "F",
+            "17": "A",
+            "18": "I",
+            "19": "E",
+            "20": "H"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> benefits of city bike-sharing schemes do the students agree are the most important?",
+          "options": {
+            "A": "reducing noise pollution",
+            "B": "reducing traffic congestion",
+            "C": "improving air quality",
+            "D": "encouraging health and fitness",
+            "E": "making cycling affordable"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things do the students think are necessary for successful bike-sharing schemes?",
+          "options": {
+            "A": "Bikes should have a GPS system.",
+            "B": "The app should be easy to use.",
+            "C": "Public awareness should be raised.",
+            "D": "Only one scheme should be available.",
+            "E": "There should be a large network of cycle lanes."
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What is the speakers’ opinion of the bike-sharing schemes in each of the following cities?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 25–30.",
+          "title": "Opinion of bike-sharing scheme",
+          "list": {
+            "A": "They agree it has been disappointing.",
+            "B": "They think it should be cheaper.",
+            "C": "They are surprised it has been so successful.",
+            "D": "They agree that more investment is required.",
+            "E": "They think the system has been well designed.",
+            "F": "They disagree about the reasons for its success.",
+            "G": "They think it has expanded too quickly."
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Amsterdam"
+            },
+            {
+              "n": 26,
+              "label": "Dublin"
+            },
+            {
+              "n": 27,
+              "label": "London"
+            },
+            {
+              "n": 28,
+              "label": "Buenos Aires"
+            },
+            {
+              "n": 29,
+              "label": "New York"
+            },
+            {
+              "n": 30,
+              "label": "Sydney"
+            }
+          ],
+          "answers": {
+            "25": "C",
+            "26": "F",
+            "27": "D",
+            "28": "E",
+            "29": "B",
+            "30": "A"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "THE EXTINCTION OF THE DODO BIRD",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "THE EXTINCTION OF THE DODO BIRD",
+          "text": "The dodo was a large flightless bird which used to inhabit the island of Mauritius.<br><br><b>History</b><br>• 1507 – Portuguese ships transporting {31} stopped at the island to collect food and water.<br>• 1638 – The Dutch established a {32} on the island.<br>• They killed the dodo birds for their meat.<br>• The last one was killed in 1681.<br><br><b>Description</b><br>• The only record we have is written descriptions and pictures (possibly unreliable).<br>• A Dutch painting suggests the dodo was very {33}.<br>• The only remaining soft tissue is a dried {34}.<br>• Recent studies of a dodo skeleton suggest the birds were capable of rapid {35}.<br>• It’s thought they were able to use their small wings to maintain {36}.<br>• Their {37} was of average size.<br>• Their sense of {38} enabled them to find food.<br><br><b>Reasons for extinction</b><br>• Hunting was probably not the main cause.<br>• Sailors brought dogs and monkeys.<br>• {39} also escaped onto the island and ate the birds’ eggs.<br>• The arrival of farming meant the {40} was destroyed.",
+          "answers": {
+            "31": "spice|spices",
+            "32": "colony|settlement",
+            "33": "fat",
+            "34": "head",
+            "35": "movement",
+            "36": "balance|balancing",
+            "37": "brain",
+            "38": "smell",
+            "39": "rats",
+            "40": "forest"
+          }
+        }
+      ]
+    }
+  ]
+}
