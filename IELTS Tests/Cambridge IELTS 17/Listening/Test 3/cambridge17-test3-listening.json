@@ -94,7 +94,7 @@
           "type": "dnd",
           "from": 16,
           "to": 20,
-          "instructions": "What information is given about each of the following activities on offer?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 16–20.",
+          "instructions": "What information is given about each of the following activities on offer?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 16–20.<br><b>Information</b>",
           "title": "Activities",
           "list": {
             "A": "has limited availability",
@@ -172,7 +172,7 @@
           "type": "dnd",
           "from": 25,
           "to": 30,
-          "instructions": "What do Holly and her tutor agree is an important aspect of each of the following events management skills?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "instructions": "What do Holly and her tutor agree is an important aspect of each of the following events management skills?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.<br><b>Important aspects</b>",
           "title": "Events management skills",
           "list": {
             "A": "being flexible",
