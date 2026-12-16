@@ -15,7 +15,7 @@
      "to": 10,
      "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
      "title": "LIBRARY INFORMATION",
-     "text": "<i>Example</i> &nbsp; <i>Answer</i><br>Minimum joining age: <i>18 years</i><br><br>For registration, must take<br>• two {1} and<br>• two forms of I.D. e.g. driving licence, {2}<br><br>Cost to join per year (without current student card): {3} £<br>Number of items allowed: (members of public) {4}<br>Loan times: four weeks<br>Fines start at {5} £<br>Computers can be booked up to {6} hours in advance<br>Library holds most national papers, all {7}, and magazines<br>Need {8} to use photocopier<br><br><b>Creative Writing class</b><br>• tutor is John {9}<br>• held on {10} evenings",
+     "text": "<i>Example</i> &nbsp; <i>Answer</i><br>Minimum joining age: <i>18 years</i><br><br>For registration, must take<br>• two {1} and<br>• two forms of I.D. e.g. driving licence, {2}<br><br>Cost to join per year (without current student card): £ {3}<br>Number of items allowed: (members of public) {4}<br>Loan times: four weeks<br>Fines start at £ {5}<br>Computers can be booked up to {6} hours in advance<br>Library holds most national papers, all {7}, and magazines<br>Need {8} to use photocopier<br><br><b>Creative Writing class</b><br>• tutor is John {9}<br>• held on {10} evenings",
      "answers": {
       "1": "photos|passport photos|photographs|passport photographs",
       "2": "bank statement|a bank statement",
