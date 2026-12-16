@@ -1,0 +1,291 @@
+{
+ "title": "Cambridge IELTS 11 Academic Listening Test 3",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test3.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Free activities in the Burnham area",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 1,
+     "to": 6,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.<br><br><i>Example</i><br>The caller wants to find out about events on<br>A&nbsp; 27 June.<br>B&nbsp; 28 June.<br><b>C&nbsp; 29 June.</b>",
+     "title": "Free activities in the Burnham area",
+     "questions": [
+      {
+       "n": 1,
+       "text": "The ‘Family Welcome’ event in the art gallery begins at",
+       "options": {
+        "A": "10 am.",
+        "B": "10.30 am.",
+        "C": "2 pm."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 2,
+       "text": "The film that is now shown in the ‘Family Welcome’ event is about",
+       "options": {
+        "A": "sculpture.",
+        "B": "painting.",
+        "C": "ceramics."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 3,
+       "text": "When do most of the free concerts take place?",
+       "options": {
+        "A": "in the morning",
+        "B": "at lunchtime",
+        "C": "in the evening"
+       },
+       "answer": "B"
+      },
+      {
+       "n": 4,
+       "text": "Where will the 4 pm concert of Latin American music take place?",
+       "options": {
+        "A": "in a museum",
+        "B": "in a theatre",
+        "C": "in a library"
+       },
+       "answer": "A"
+      },
+      {
+       "n": 5,
+       "text": "The boat race begins at",
+       "options": {
+        "A": "Summer Pool.",
+        "B": "Charlesworth Bridge.",
+        "C": "Offord Marina."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 6,
+       "text": "One of the boat race teams",
+       "options": {
+        "A": "won a regional competition earlier this year.",
+        "B": "has represented the region in a national competition.",
+        "C": "has won several regional competitions."
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 7,
+     "to": 10,
+     "instructions": "Complete the sentences below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "Paxton Nature Reserve",
+     "text": "Paxton is a good place for seeing rare {7} all year round.<br><br>This is a particularly good time for seeing certain unusual {8}.<br><br>Visitors will be able to learn about {9} and then collect some.<br><br>Part of the {10} has been made suitable for swimming.",
+     "answers": {
+      "7": "birds",
+      "8": "flowers",
+      "9": "mushrooms",
+      "10": "river"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Changes in Barford over the last 50 years",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 11,
+     "to": 15,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "Changes in Barford over the last 50 years",
+     "questions": [
+      {
+       "n": 11,
+       "text": "In Shona’s opinion, why do fewer people use buses in Barford these days?",
+       "options": {
+        "A": "The buses are old and uncomfortable.",
+        "B": "Fares have gone up too much.",
+        "C": "There are not so many bus routes."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 12,
+       "text": "What change in the road network is known to have benefited the town most?",
+       "options": {
+        "A": "the construction of a bypass",
+        "B": "the development of cycle paths",
+        "C": "the banning of cars from certain streets"
+       },
+       "answer": "B"
+      },
+      {
+       "n": 13,
+       "text": "What is the problem affecting shopping in the town centre?",
+       "options": {
+        "A": "lack of parking spaces",
+        "B": "lack of major retailers",
+        "C": "lack of restaurants and cafés"
+       },
+       "answer": "B"
+      },
+      {
+       "n": 14,
+       "text": "What does Shona say about medical facilities in Barford?",
+       "options": {
+        "A": "There is no hospital.",
+        "B": "New medical practices are planned.",
+        "C": "The number of dentists is too low."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 15,
+       "text": "The largest number of people are employed in",
+       "options": {
+        "A": "manufacturing.",
+        "B": "services.",
+        "C": "education."
+       },
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "type": "dnd",
+     "from": 16,
+     "to": 20,
+     "instructions": "What is planned for each of the following facilities?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 16–20.<br><br><b>Plans</b>",
+     "title": "Facilities",
+     "list": {
+      "A": "It will move to a new location.",
+      "B": "It will have its opening hours extended.",
+      "C": "It will be refurbished.",
+      "D": "It will be used for a different purpose.",
+      "E": "It will have its opening hours reduced.",
+      "F": "It will have new management.",
+      "G": "It will be expanded."
+     },
+     "items": [
+      {
+       "n": 16,
+       "label": "railway station car park"
+      },
+      {
+       "n": 17,
+       "label": "cinema"
+      },
+      {
+       "n": 18,
+       "label": "indoor market"
+      },
+      {
+       "n": 19,
+       "label": "library"
+      },
+      {
+       "n": 20,
+       "label": "nature reserve"
+      }
+     ],
+     "answers": {
+      "16": "G",
+      "17": "A",
+      "18": "C",
+      "19": "B",
+      "20": "F"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 21,
+     "to": 26,
+     "instructions": "Complete the table below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "text": "<table><tr><th>Subject of drawing</th><th>Change to be made</th></tr><tr><td>A {21} surrounded by trees</td><td>Add Malcolm and a {22} noticing him</td></tr><tr><td>People who are {23} outside the forest</td><td>Add Malcolm sitting on a tree trunk and {24}</td></tr><tr><td>Ice-skaters on {25} covered with ice</td><td>Add a {26} for each person</td></tr></table>",
+     "answers": {
+      "21": "cave",
+      "22": "tiger",
+      "23": "dancing",
+      "24": "crying",
+      "25": "grass",
+      "26": "scarf"
+     }
+    },
+    {
+     "type": "dnd",
+     "from": 27,
+     "to": 30,
+     "instructions": "Who is going to write each of the following parts of the report?<br>Write the correct letter, <b>A–D</b>, next to Questions 27–30.",
+     "title": "Parts of the report",
+     "list": {
+      "A": "Helen only",
+      "B": "Jeremy only",
+      "C": "both Helen and Jeremy",
+      "D": "neither Helen nor Jeremy"
+     },
+     "items": [
+      {
+       "n": 27,
+       "label": "how they planned the project"
+      },
+      {
+       "n": 28,
+       "label": "how they had ideas for their stories"
+      },
+      {
+       "n": 29,
+       "label": "an interpretation of their stories"
+      },
+      {
+       "n": 30,
+       "label": "comments on the illustrations"
+      }
+     ],
+     "answers": {
+      "27": "A",
+      "28": "C",
+      "29": "D",
+      "30": "B"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "ETHNOGRAPHY IN BUSINESS",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "ETHNOGRAPHY IN BUSINESS",
+     "text": "Ethnography: research which explores human cultures<br><br>It can be used in business:<br>• to investigate customer needs and {31}<br>• to help companies develop new designs<br><br><b>Examples of ethnographic research in business</b><br><br>Kitchen equipment<br>• Researchers found that cooks could not easily see the {32} in measuring cups.<br><br>Cell phones<br>• In Uganda, customers paid to use the cell phones of entrepreneurs.<br>• These customers wanted to check the {33} used.<br><br>Computer companies<br>• There was a need to develop {34} to improve communication between system administrators and colleagues.<br><br>Hospitals<br>• Nurses needed to access information about {35} in different parts of the hospital.<br><br>Airlines<br>• Respondents recorded information about their {36} while travelling.<br><br><b>Principles of ethnographic research in business</b><br>• The researcher does not start off with a hypothesis.<br>• Participants may be selected by criteria such as age, {37} or product used.<br>• The participants must feel {38} about taking part in the research.<br>• There is usually direct {39} of the participants.<br>• The interview is guided by the participant.<br>• A lot of time is needed for the {40} of the data.<br>• Researchers look for a meaningful pattern in the data.",
+     "answers": {
+      "31": "attitude|attitudes",
+      "32": "numbers",
+      "33": "time|minutes",
+      "34": "software",
+      "35": "patients",
+      "36": "emotions|feelings",
+      "37": "income",
+      "38": "comfortable",
+      "39": "observation",
+      "40": "analysis"
+     }
+    }
+   ]
+  }
+ ]
+}
