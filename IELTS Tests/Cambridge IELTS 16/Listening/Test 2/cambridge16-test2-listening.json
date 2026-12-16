@@ -1,0 +1,245 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 2",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test2.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Copying photos to digital format",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Copying photos to digital format",
+          "text": "<b>Name of company: Picturerep</b><br><br><b>Requirements</b><br>• Maximum size of photos is 30 cm, minimum size 4 cm.<br>• Photos must not be in a {1} or an album.<br><br><b>Cost</b><br>• The cost for 360 photos is {2} £ (including one disk).<br>• Before the completed order is sent, {3} is required.<br><br><b>Services included in the price</b><br>• Photos can be placed in a folder, e.g. with the name {4}.<br>• The {5} and contrast can be improved if necessary.<br>• Photos which are very fragile will be scanned by {6}.<br><br><b>Special restore service (costs extra)</b><br>• It may be possible to remove an object from a photo, or change the {7}.<br>• A photo which is not correctly in {8} cannot be fixed.<br><br><b>Other information</b><br>• Orders are completed within {9}.<br>• Send the photos in a box (not {10}).",
+          "answers": {
+            "1": "frame",
+            "2": "195",
+            "3": "payment",
+            "4": "Grandparents",
+            "5": "colour|color",
+            "6": "hand",
+            "7": "background",
+            "8": "focus",
+            "9": "ten days|10 days|ten|10",
+            "10": "plastic"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 15,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "Dartfield House school used to be",
+              "options": {
+                "A": "a tourist information centre.",
+                "B": "a private home.",
+                "C": "a local council building."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 12,
+              "text": "What is planned with regard to the lower school?",
+              "options": {
+                "A": "All buildings on the main site will be improved.",
+                "B": "The lower school site will be used for new homes.",
+                "C": "Additional school buildings will be constructed on the lower school site."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 13,
+              "text": "The catering has been changed because of",
+              "options": {
+                "A": "long queuing times.",
+                "B": "changes to the school timetable.",
+                "C": "dissatisfaction with the menus."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 14,
+              "text": "Parents are asked to",
+              "options": {
+                "A": "help their children to decide in advance which serving point to use.",
+                "B": "make sure their children have enough money for food.",
+                "C": "advise their children on healthy food to eat."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 15,
+              "text": "What does the speaker say about the existing canteen?",
+              "options": {
+                "A": "Food will still be served there.",
+                "B": "Only staff will have access to it.",
+                "C": "Pupils can take their food into it."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 16,
+          "to": 18,
+          "instructions": "What comment does the speaker make about each of the following serving points in the Food Hall?<br>Choose <b>THREE</b> answers from the box and write the correct letter, <b>A–D</b>, next to Questions 16–18.",
+          "title": "Comments",
+          "list": {
+            "A": "pupils help to plan menus",
+            "B": "only vegetarian food",
+            "C": "different food every week",
+            "D": "daily change in menu"
+          },
+          "items": [
+            {
+              "n": 16,
+              "label": "World Adventures"
+            },
+            {
+              "n": 17,
+              "label": "Street Life"
+            },
+            {
+              "n": 18,
+              "label": "Speedy Italian"
+            }
+          ],
+          "answers": {
+            "16": "D",
+            "17": "A",
+            "18": "B"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 19,
+          "to": 20,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> optional after-school lessons are new?",
+          "options": {
+            "A": "swimming",
+            "B": "piano",
+            "C": "acting",
+            "D": "cycling",
+            "E": "theatre sound and lighting"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Assignment on sleep and dreams",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Assignment on sleep and dreams",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Luke read that one reason why we often forget dreams is that",
+              "options": {
+                "A": "our memories cannot cope with too much information.",
+                "B": "we might otherwise be confused about what is real.",
+                "C": "we do not think they are important."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "What do Luke and Susie agree about dreams predicting the future?",
+              "options": {
+                "A": "It may just be due to chance.",
+                "B": "It only happens with certain types of event.",
+                "C": "It happens more often than some people think."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "Susie says that a study on pre-school children having a short nap in the day",
+              "options": {
+                "A": "had controversial results.",
+                "B": "used faulty research methodology.",
+                "C": "failed to reach any clear conclusions."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "In their last assignment, both students had problems with",
+              "options": {
+                "A": "statistical analysis.",
+                "B": "making an action plan.",
+                "C": "self-assessment."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 30,
+          "instructions": "Complete the flow chart below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Assignment plan",
+          "text": "<table><tr><td>Decide on research question:<br>Is there a relationship between hours of sleep and number of dreams?</td></tr><tr><td>↓</td></tr><tr><td>Decide on sample:<br>Twelve students from the {25} department</td></tr><tr><td>↓</td></tr><tr><td>Decide on methodology:<br>Self-reporting</td></tr><tr><td>↓</td></tr><tr><td>Decide on procedure:<br>Answers on {26}</td></tr><tr><td>↓</td></tr><tr><td>Check ethical guidelines for working with {27}<br>Ensure that risk is assessed and {28} is kept to a minimum</td></tr><tr><td>↓</td></tr><tr><td>Analyse the results<br>Calculate the correlation and make a {29}</td></tr><tr><td>↓</td></tr><tr><td>{30} the research</td></tr></table>",
+          "answers": {
+            "25": "history",
+            "26": "paper",
+            "27": "humans|people",
+            "28": "stress",
+            "29": "graph",
+            "30": "evaluate"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Health benefits of dance",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Health benefits of dance",
+          "text": "<b>Recent findings:</b><br>• All forms of dance produce various hormones associated with feelings of happiness.<br>• Dancing with others has a more positive impact than dancing alone.<br>• An experiment on university students suggested that dance increases {31}.<br>• For those with mental illness, dance could be used as a form of {32}.<br><br><b>Benefits of dance for older people:</b><br>• accessible for people with low levels of {33}<br>• reduces the risk of heart disease<br>• better {34} reduces the risk of accidents<br>• improves {35} function by making it work faster<br>• improves participants’ general well-being<br>• gives people more {36} to take exercise<br>• can lessen the feeling of {37}, very common in older people<br><br><b>Benefits of Zumba:</b><br>• A study at The University of Wisconsin showed that doing Zumba for 40 minutes uses up as many {38} as other quite intense forms of exercise.<br>• The <i>American Journal of Health Behavior</i> study showed that:<br>– women suffering from {39} benefited from doing Zumba.<br>– Zumba became a {40} for the participants.",
+          "answers": {
+            "31": "creativity",
+            "32": "therapy",
+            "33": "fitness",
+            "34": "balance",
+            "35": "brain",
+            "36": "motivation",
+            "37": "isolation",
+            "38": "calories",
+            "39": "obesity",
+            "40": "habit"
+          }
+        }
+      ]
+    }
+  ]
+}
