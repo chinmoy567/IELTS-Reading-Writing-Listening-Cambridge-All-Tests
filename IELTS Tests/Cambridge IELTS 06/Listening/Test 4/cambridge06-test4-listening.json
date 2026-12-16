@@ -1,0 +1,207 @@
+{
+ "title": "Cambridge IELTS 6 Academic Listening Test 4",
+ "module": "academic",
+ "answerKey": "official",
+ "audio": "audio/test4.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 10,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "text": "<table><tr><td><i>Example</i></td><td><i>Answer</i></td></tr><tr><td>Title of conference:</td><td><u><i>Future Directions</i> in Computing</u></td></tr></table><br><b>Three day cost:</b> 1 £ {1}<br>Payment by 2 {2} or on arrival<br><b>Accommodation:</b><br>Conference Centre<br>3 £ {3} per night<br>near to conference rooms<br><b>Guest House</b><br>• 4 £ {4} per night<br>• approximately 5 {5} walk from Conference Centre<br><b>Further documents to be sent:</b><br>• 6 {6}<br>• an application form<br><b>Location:</b><br>• Conference Centre is on 7 {7} Park Road, next to the 8 {8}<br>• Taxi costs 9 £ {9} or take bus number 10 {10} from station.",
+     "answers": {
+      "1": "75",
+      "2": "cheque|check",
+      "3": "15",
+      "4": "25",
+      "5": "10 minutes|10 minute|10 min|10 mins|10 minutes’|10 min’|10 mins’|10",
+      "6": "conference pack",
+      "7": "South",
+      "8": "library",
+      "9": "5",
+      "10": "21A"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "groups": [
+    {
+     "type": "dnd",
+     "from": 11,
+     "to": 13,
+     "instructions": "Which team will do each of the following jobs?<br>Choose <b>THREE</b> answers from the box and write the correct letter, <b>A–D</b>, next to Questions 11–13.",
+     "title": "Teams",
+     "list": {
+      "A": "the blue team",
+      "B": "the yellow team",
+      "C": "the green team",
+      "D": "the red team"
+     },
+     "items": [
+      {
+       "n": 11,
+       "label": "checking entrance tickets"
+      },
+      {
+       "n": 12,
+       "label": "preparing refreshments"
+      },
+      {
+       "n": 13,
+       "label": "directing car-park traffic"
+      }
+     ],
+     "answers": {
+      "11": "D",
+      "12": "A",
+      "13": "C"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 14,
+     "to": 20,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "Travel Expo – Temporary Staff Orientation Programme",
+     "text": "<table><tr><th>Time</th><th>Event</th><th>Details</th></tr><tr><td>9.30 am</td><td>Talk by Anne Smith</td><td>Information about pay<br>Will give out the 14 {14} form</td></tr><tr><td>10.00 am</td><td>Talk by Peter Chen</td><td>Will discuss Conference Centre play<br>Will explain about arrangements for 15 {15} and fire exits</td></tr><tr><td>10.30 am</td><td>Coffee Break</td><td>Go to Staff canteen on the 16 {16}</td></tr><tr><td>11.00 am</td><td>Video Presentation</td><td>Go to 17 {17}<br>Video title: 18 {18}</td></tr><tr><td>12.00</td><td>Buffet Lunch</td><td>Go to the 19 {19} on 1st floor</td></tr><tr><td>1.00 pm</td><td>Meet the 20 {20}</td><td></td></tr><tr><td>3.00 pm</td><td>Finish</td><td></td></tr></table>",
+     "answers": {
+      "14": "tax",
+      "15": "security",
+      "16": "ground floor",
+      "17": "lecture room 311",
+      "18": "Safety at Work",
+      "19": "Main Hall",
+      "20": "team leaders"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 21,
+     "to": 25,
+     "instructions": "Complete the summary below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "The School of Education Libraries",
+     "text": "The libraries on both sites provide internet access and have a variety of 21 {21} materials on education.<br><br>The Castle Road library has books on sociology, together with 22 {22} and other resources relevant to the majority of 23 {23} school subjects.<br><br>The Fordham library includes resources for teaching in 24 {24} education and special needs.<br>Current issues of periodicals are available at both libraries, although 25 {25} issues are only available at Fordham.",
+     "answers": {
+      "21": "reference",
+      "22": "textbooks",
+      "23": "secondary",
+      "24": "primary",
+      "25": "back"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 26,
+     "to": 27,
+     "instructions": "Answer the questions below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "text": "26 Which books cannot be renewed by telephone or email?<br>{26}<br><br>27 How much time is allowed to return recalled books?<br>{27}",
+     "answers": {
+      "26": "overdue books|overdue ones|overdue",
+      "27": "7 working days|seven working days|7 working day|7 days|seven days"
+     }
+    },
+    {
+     "type": "mc-multi",
+     "from": 28,
+     "to": 30,
+     "instructions": "Choose <b>THREE</b> letters, <b>A–G</b>.",
+     "text": "Which <b>THREE</b> topics do this term’s study skills workshops cover?",
+     "options": {
+      "A": "An introduction to the Internet",
+      "B": "How to carry out research for a dissertation",
+      "C": "Making good use of the whole range of library services",
+      "D": "Planning a dissertation",
+      "E": "Standard requirements when writing a dissertation",
+      "F": "Using the Internet when doing research",
+      "G": "What books and technical resources are available in the library services"
+     },
+     "answers": [
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 31,
+     "to": 34,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "When did Asiatic lions develop as a separate sub-species?",
+       "options": {
+        "A": "about 10.000 years ago",
+        "B": "about 100.000 years ago",
+        "C": "about 1,000,000 years ago"
+       },
+       "answer": "B"
+      },
+      {
+       "n": 32,
+       "text": "Pictures of Asiatic lions can be seen on ancient coins from",
+       "options": {
+        "A": "Greece.",
+        "B": "The Middle East.",
+        "C": "India."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 33,
+       "text": "Asiatic lions disappeared from Europe",
+       "options": {
+        "A": "2,500 years ago.",
+        "B": "2,000 years ago.",
+        "C": "1,900 years ago."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 34,
+       "text": "Very few African lions have",
+       "options": {
+        "A": "a long mane.",
+        "B": "a coat with varied colours.",
+        "C": "a fold of skin on their stomach."
+       },
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 35,
+     "to": 40,
+     "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "THE GIR SANCTUARY",
+     "text": "35 The sanctuary has an area of approximately {35} square kilometers<br>36 One threat to the lions in the sanctuary is {36}<br>37 The ancestors of the Gir Sanctuary lions were protected by a {37}<br>38 A large part of the lions’ {38} consists of animals belonging to local farmers.<br>39 The lions sometimes {39} especially when water is short.<br>40 In ancient India a man would fight a lion as a test of {40}",
+     "answers": {
+      "35": "1,450|1450",
+      "36": "disease",
+      "37": "wealthy prince|prince",
+      "38": "diet",
+      "39": "attack humans",
+      "40": "leadership"
+     }
+    }
+   ]
+  }
+ ]
+}
