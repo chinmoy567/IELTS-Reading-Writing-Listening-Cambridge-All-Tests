@@ -1,0 +1,262 @@
+{
+  "title": "Cambridge IELTS 16 Academic Listening Test 3",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "JUNIOR CYCLE CAMP",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "JUNIOR CYCLE CAMP",
+          "text": "The course focuses on skills and safety.<br>• Charlie would be placed in Level 5.<br>• First of all, children at this level are taken to practise in a {1}.<br><br><b>Instructors</b><br>• Instructors wear {2} shirts.<br>• A {3} is required and training is given.<br><br><b>Classes</b><br>• The size of the classes is limited.<br>• There are quiet times during the morning for a {4} or a game.<br>• Classes are held even if there is {5}.<br><br><b>What to bring</b><br>• a change of clothing<br>• a {6}<br>• shoes (not sandals)<br>• Charlie’s {7}<br><br><b>Day 1</b><br>• Charlie should arrive at 9.20 am on the first day.<br>• Before the class, his {8} will be checked.<br>• He should then go to the {9} to meet his class instructor.<br><br><b>Cost</b><br>• The course costs $ {10} per week.",
+          "answers": {
+            "1": "park",
+            "2": "blue",
+            "3": "reference",
+            "4": "story",
+            "5": "rain",
+            "6": "snack",
+            "7": "medication",
+            "8": "helmet",
+            "9": "tent",
+            "10": "199"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 11,
+          "to": 12,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "According to Megan, what are the <b>TWO</b> main advantages of working in the agriculture and horticulture sectors?",
+          "options": {
+            "A": "the active lifestyle",
+            "B": "the above-average salaries",
+            "C": "the flexible working opportunities",
+            "D": "the opportunities for overseas travel",
+            "E": "the chance to be in a natural environment"
+          },
+          "answers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 13,
+          "to": 14,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> of the following are likely to be disadvantages for people working outdoors?",
+          "options": {
+            "A": "the increasing risk of accidents",
+            "B": "being in a very quiet location",
+            "C": "difficult weather conditions at times",
+            "D": "the cost of housing",
+            "E": "the level of physical fitness required"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 15,
+          "to": 20,
+          "instructions": "What information does Megan give about each of the following job opportunities?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 15–20.",
+          "title": "Information",
+          "list": {
+            "A": "not a permanent job",
+            "B": "involves leading a team",
+            "C": "experience not essential",
+            "D": "intensive work but also fun",
+            "E": "chance to earn more through overtime",
+            "F": "chance for rapid promotion",
+            "G": "accommodation available",
+            "H": "local travel involved"
+          },
+          "items": [
+            {
+              "n": 15,
+              "label": "Fresh food commercial manager"
+            },
+            {
+              "n": 16,
+              "label": "Agronomist"
+            },
+            {
+              "n": 17,
+              "label": "Fresh produce buyer"
+            },
+            {
+              "n": 18,
+              "label": "Garden centre sales manager"
+            },
+            {
+              "n": 19,
+              "label": "Tree technician"
+            },
+            {
+              "n": 20,
+              "label": "Farm worker"
+            }
+          ],
+          "answers": {
+            "15": "D",
+            "16": "F",
+            "17": "A",
+            "18": "H",
+            "19": "C",
+            "20": "G"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> points does Adam make about his experiment on artificial sweeteners?",
+          "options": {
+            "A": "The results were what he had predicted.",
+            "B": "The experiment was simple to set up.",
+            "C": "A large sample of people was tested.",
+            "D": "The subjects were unaware of what they were drinking.",
+            "E": "The test was repeated several times for each person."
+          },
+          "answers": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> problems did Rosie have when measuring the fat content of nuts?",
+          "options": {
+            "A": "She used the wrong sort of nuts.",
+            "B": "She used an unsuitable chemical.",
+            "C": "She did not grind the nuts finely enough.",
+            "D": "The information on the nut package was incorrect.",
+            "E": "The weighing scales may have been unsuitable."
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 25,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 25,
+              "text": "Adam suggests that restaurants could reduce obesity if their menus",
+              "options": {
+                "A": "offered fewer options.",
+                "B": "had more low-calorie foods.",
+                "C": "were organised in a particular way."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 26,
+              "text": "The students agree that food manufacturers deliberately",
+              "options": {
+                "A": "make calorie counts hard to understand.",
+                "B": "fail to provide accurate calorie counts.",
+                "C": "use ineffective methods to reduce calories."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 27,
+              "text": "What does Rosie say about levels of exercise in England?",
+              "options": {
+                "A": "The amount recommended is much too low.",
+                "B": "Most people overestimate how much they do.",
+                "C": "Women now exercise more than they used to."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 28,
+              "text": "Adam refers to the location and width of stairs in a train station to illustrate",
+              "options": {
+                "A": "practical changes that can influence people’s behaviour.",
+                "B": "methods of helping people who have mobility problems.",
+                "C": "ways of preventing accidents by controlling crowd movement."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 29,
+              "text": "What do the students agree about including reference to exercise in their presentation?",
+              "options": {
+                "A": "They should probably leave it out.",
+                "B": "They need to do more research on it.",
+                "C": "They should discuss this with their tutor."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 30,
+              "text": "What are the students going to do next for their presentation?",
+              "options": {
+                "A": "prepare some slides for it",
+                "B": "find out how long they have for it",
+                "C": "decide on its content and organisation"
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Hand knitting",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Hand knitting",
+          "text": "<b>Interest in knitting</b><br>• Knitting has a long history around the world.<br>• We imagine someone like a {31} knitting.<br>• A {32} ago, knitting was expected to disappear.<br>• The number of knitting classes is now increasing.<br>• People are buying more {33} for knitting nowadays.<br><br><b>Benefits of knitting</b><br>• gives support in times of {34} difficulty<br>• requires only {35} skills and little money to start<br>• reduces stress in a busy life<br><br><b>Early knitting</b><br>• The origins are not known.<br>• Findings show early knitted items to be {36} in shape.<br>• The first needles were made of natural materials such as wood and {37}.<br>• Early yarns felt {38} to touch.<br>• Wool became the most popular yarn for spinning.<br>• Geographical areas had their own {39} of knitting.<br>• Everyday tasks like looking after {40} were done while knitting.",
+          "answers": {
+            "31": "grandmother",
+            "32": "decade",
+            "33": "equipment",
+            "34": "economic",
+            "35": "basic",
+            "36": "round",
+            "37": "bone",
+            "38": "rough",
+            "39": "style",
+            "40": "sheep"
+          }
+        }
+      ]
+    }
+  ]
+}
