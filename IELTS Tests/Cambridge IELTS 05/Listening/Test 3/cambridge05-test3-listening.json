@@ -1,0 +1,191 @@
+{
+ "title": "Cambridge IELTS 5 Academic Listening Test 3",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test3.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Mintons Car Mart",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 10,
+     "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "MINTONS CAR MART – Customer Enquiry",
+     "text": "<i>Example</i> &nbsp; <i>Answer</i><br><b>Make:</b> <i>Lida</i><br><br><b>Engine size:</b> {1}<br><b>Model:</b> Max<br><b>Type of gears:</b> {2}<br><b>Preferred colour:</b> {3} blue<br><br><b>FINANCE</b><br><b>Customer wishes to arrange</b> {4}<br><b>Part exchange?</b> yes<br><br><b>PERSONAL DETAILS</b><br><b>Name:</b> Wendy {5}<br><b>Title:</b> {6}<br><b>Address:</b> 20, Green Banks<br>{7}<br>Hampshire<br><b>Postcode:</b> GU8 9EW<br><b>Contact number:</b> {8} (for only) 0798 257643<br><br><b>CURRENT CAR</b><br><b>Make:</b> Conti<br><b>Model:</b> Name: {9}<br>Year: 1994<br><b>Mileage:</b> maximum 70,000<br><b>Colour:</b> metallic grey<br><b>Condition:</b> {10}",
+     "answers": {
+      "1": "1.4 litres|1.4 liters",
+      "2": "automatic",
+      "3": "light|sky",
+      "4": "credit",
+      "5": "Harries",
+      "6": "Dr|Doctor",
+      "7": "Alton",
+      "8": "messages",
+      "9": "Lion",
+      "10": "reasonable"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Rexford University",
+   "groups": [
+    {
+     "type": "mc-multi",
+     "from": 11,
+     "to": 12,
+     "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+     "text": "What <b>TWO</b> advantages does the speaker say Rexford University has for the students he is speaking to?",
+     "options": {
+      "A": "higher than average results in examinations",
+      "B": "good transport links with central London",
+      "C": "near London Airport",
+      "D": "special government funding",
+      "E": "good links with local industry"
+     },
+     "answers": [
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 13,
+     "to": 15,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN ONE WORD</b> for each answer.",
+     "text": "• When application is received, confirmation will be sent<br>• Application processing may be slowed down by<br>– postal problems<br>– delays in sending {13}<br>• University tries to put international applicants in touch with a student from the same {14} who can give information and advice on<br>– academic atmosphere<br>– leisure facilities<br>– English {15} and food<br>– what to pack",
+     "answers": {
+      "13": "references",
+      "14": "country",
+      "15": "weather"
+     }
+    },
+    {
+     "type": "mc",
+     "from": 16,
+     "to": 20,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 16,
+       "text": "The speaker says international students at UK universities will be",
+       "options": {
+        "A": "offered accommodation with local families.",
+        "B": "given special help by their lecturers.",
+        "C": "expected to work independently."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 17,
+       "text": "What does the speaker say about university accommodation on campus?",
+       "options": {
+        "A": "Most places are given to undergraduates.",
+        "B": "No places are available for postgraduates with families.",
+        "C": "A limited number of places are available for new postgraduates."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 18,
+       "text": "Students wishing to live off-campus should apply",
+       "options": {
+        "A": "several months in advance.",
+        "B": "two or three weeks in advance.",
+        "C": "at the beginning of term."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 19,
+       "text": "The university accommodation officer will",
+       "options": {
+        "A": "send a list of agents for students to contact.",
+        "B": "contact accommodation agencies for students.",
+        "C": "ensure that students have suitable accommodation."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 20,
+       "text": "With regard to their English, the speaker advises the students to",
+       "options": {
+        "A": "tell their lecturers if they have problems understanding.",
+        "B": "have private English lessons when they arrive.",
+        "C": "practise their spoken English before they arrive."
+       },
+       "answer": "C"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Feedback Form",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 21,
+     "to": 30,
+     "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "Feedback Form",
+     "text": "Course: <i>Communication in Business</i><br>Course code: <i>CB162</i><br>Dates: From {21} to {22}<br>Please give your comments on the following aspects of the course:<br><table><tr><th></th><th>Good Points</th><th>Suggestions for Improvement</th></tr><tr><td>Course organisation</td><td>• {23}<br>• <i>useful to have</i> {24} <i>at beginning of course</i></td><td>• <i>too much work in</i> {25} <i>of the course – could be more evenly balanced</i></td></tr><tr><td>Course delivery</td><td>• <i>good</i> {26}</td><td>• <i>some</i> {27} <i>sessions went on too long</i></td></tr><tr><td>Materials and equipment</td><td>• <i>good</i> {28}</td><td>• <i>not enough copies of key texts available</i><br>• <i>need more computers</i></td></tr><tr><td>Testing and evaluation</td><td>• <i>quick feedback from oral presentations</i><br>• <i>marking criteria for oral presentations known in advance</i></td><td>• <i>too much</i> {29}<br>• <i>can we know criteria for marking final exams?</i></td></tr><tr><td>Other comments</td><td>• <i>excellent</i> {30}</td><td></td></tr></table>",
+     "answers": {
+      "21": "5th May",
+      "22": "16th July|Friday 16th July",
+      "23": "clear|was clear",
+      "24": "outline|an outline|the outline|course outline|a course outline|the course outline",
+      "25": "2nd half|the 2nd half",
+      "26": "standard of teaching|teaching|standard of teachers|teachers",
+      "27": "discussion|group discussion",
+      "28": "handouts",
+      "29": "written work",
+      "30": "student support|support for students"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "Household waste recycling",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 35,
+     "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "HOUSEHOLD WASTE RECYCLING",
+     "text": "31 By 2008, carbon dioxide emissions need to be {31} lower than in 1990.<br>32 Recycling saves energy and reduces emissions from landfill sites and {32}.<br>33 People say that one problem is a lack of ‘{33}’ sites for household waste.<br>• At the ‘bring banks’, household waste is sorted and unsuitable items removed.<br>34 Glass designed to be utilised for {34} cannot be recycled with other types of glass.<br>35 In the UK, {35} tons of glass is recycled each year.",
+     "answers": {
+      "31": "12.5%|12.5 %",
+      "32": "incineration plants",
+      "33": "drop-off",
+      "34": "cooking",
+      "35": "500,000"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 36,
+     "to": 40,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "title": "Companies working with recycled materials",
+     "text": "<table><tr><th>Material</th><th>Company</th><th>Product that the company manufactures</th></tr><tr><td>glass</td><td>CLF Aggregates</td><td><i>material used for making</i> {36}</td></tr><tr><td>paper</td><td>Martin’s</td><td><i>office stationery</i></td></tr><tr><td></td><td>Papersave</td><td>{37} <i>for use on farms</i></td></tr><tr><td>plastic</td><td>Pacrite</td><td>{38} <i>for collecting waste</i></td></tr><tr><td></td><td>Waterford</td><td>{39}</td></tr><tr><td></td><td>Johnson &amp; Jones</td><td>{40}</td></tr></table>",
+     "answers": {
+      "36": "roads",
+      "37": "soil conditioner",
+      "38": "containers",
+      "39": "pencils",
+      "40": "business cards"
+     }
+    }
+   ]
+  }
+ ]
+}
