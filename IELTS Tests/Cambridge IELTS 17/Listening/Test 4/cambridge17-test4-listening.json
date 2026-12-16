@@ -86,7 +86,7 @@
           "type": "classify",
           "from": 15,
           "to": 20,
-          "instructions": "Which way of reducing staff turnover was used in each of the following hotels?<br>Write the correct letter, <b>A, B</b> or <b>C</b>, next to Questions 15–20.",
+          "instructions": "Which way of reducing staff turnover was used in each of the following hotels?<br>Write the correct letter, <b>A, B</b> or <b>C</b>, next to Questions 15–20.<br><b>Ways of reducing staff turnover</b>",
           "title": "Ways of reducing staff turnover",
           "list": {
             "A": "improving relationships and teamwork",
@@ -173,7 +173,7 @@
           "type": "dnd",
           "from": 25,
           "to": 30,
-          "instructions": "What comment do the students make about the development of each of the following items of sporting equipment?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "instructions": "What comment do the students make about the development of each of the following items of sporting equipment?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.<br><b>Comments about the development of the equipment</b>",
           "title": "Items of sporting equipment",
           "list": {
             "A": "It could cause excessive sweating.",
