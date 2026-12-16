@@ -1,0 +1,184 @@
+{
+ "title": "Cambridge IELTS 5 Academic Listening Test 2",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test2.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Library information",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 10,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "LIBRARY INFORMATION",
+     "text": "<i>Example</i> &nbsp; <i>Answer</i><br>Minimum joining age: <i>18 years</i><br><br>For registration, must take<br>• two {1} and<br>• two forms of I.D. e.g. driving licence, {2}<br><br>Cost to join per year (without current student card): {3} £<br>Number of items allowed: (members of public) {4}<br>Loan times: four weeks<br>Fines start at {5} £<br>Computers can be booked up to {6} hours in advance<br>Library holds most national papers, all {7}, and magazines<br>Need {8} to use photocopier<br><br><b>Creative Writing class</b><br>• tutor is John {9}<br>• held on {10} evenings",
+     "answers": {
+      "1": "photos|passport photos|photographs|passport photographs",
+      "2": "bank statement|a bank statement",
+      "3": "125|125 per year|£125",
+      "4": "8",
+      "5": "1.50|£1.50",
+      "6": "48",
+      "7": "local papers|local newspapers",
+      "8": "card|cards|a card",
+      "9": "Grantingham",
+      "10": "Friday"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Bicycles for the world",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 11,
+     "to": 15,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "BICYCLES FOR THE WORLD",
+     "questions": [
+      {
+       "n": 11,
+       "text": "In 1993 Dan Pearman went to Ecuador",
+       "options": {
+        "A": "as a tourist guide.",
+        "B": "as part of his studies.",
+        "C": "as a voluntary worker."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 12,
+       "text": "Dan’s neighbour was successful in business because he",
+       "options": {
+        "A": "employed carpenters from the area.",
+        "B": "was the most skilled craftsman in the town.",
+        "C": "found it easy to reach customers."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 13,
+       "text": "Dan says the charity relies on",
+       "options": {
+        "A": "getting enough bicycles to send regularly.",
+        "B": "finding new areas which need the bicycles.",
+        "C": "charging for the bicycles it sends abroad."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 14,
+       "text": "What does Dan say about the town of Rivas?",
+       "options": {
+        "A": "It has received the greatest number of bikes.",
+        "B": "It has almost as many bikes as Amsterdam.",
+        "C": "Its economy has been totally transformed."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 15,
+       "text": "What problem did the charity face in August 2000?",
+       "options": {
+        "A": "It couldn’t meet its overheads.",
+        "B": "It had to delay sending the bikes.",
+        "C": "It was criticised in the British media."
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 16,
+     "to": 17,
+     "instructions": "Answer the questions below.<br>Write <b>NO MORE THAN ONE WORD OR A NUMBER</b> for each answer.",
+     "text": "16 How much money did the charity receive when it won an award?<br>{16}<br><br>17 What is the charity currently hoping to buy?<br>{17}",
+     "answers": {
+      "16": "£75,000|75,000",
+      "17": "computers"
+     }
+    },
+    {
+     "type": "mc-multi",
+     "from": 18,
+     "to": 20,
+     "instructions": "Choose <b>THREE</b> letters <b>A–G</b>.",
+     "text": "Which <b>THREE</b> things can the general public do to help the charity <i>Pedal Power</i>?",
+     "options": {
+      "A": "organise a bicycle collection",
+      "B": "repair the donated bikes",
+      "C": "donate their unwanted tools",
+      "D": "do voluntary work in its office",
+      "E": "hold an event to raise money",
+      "F": "identify areas that need bikes",
+      "G": "write to the government"
+     },
+     "answers": [
+      "C",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "‘Student Life’ video project",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 21,
+     "to": 30,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "‘Student Life’ video project",
+     "text": "<table><tr><th></th><th>Cristina</th><th>Ibrahim</th></tr><tr><td><b>Enjoyed:</b></td><td>• using the camera<br>• going to a British {21}</td><td>contact with students doing other courses (has asked some to {22} with him)</td></tr><tr><td><b>Most useful language practice:</b></td><td>• listening to instructions<br>• learning {23} vocabulary</td><td>listening to British students’ language because of:<br>– normal speed<br>– large amount of {24}</td></tr><tr><td><b>General usefulness:</b></td><td>• operating video camera<br>• working with other people:<br>– learning about {25}<br>– compromising<br>– {26} people who have different views</td><td>the importance of {27}</td></tr><tr><td><b>Things to do differently in future:</b></td><td>• decide when to {28} each stage at the beginning<br>• make more effort to {29} with the camera</td><td>don’t make the film too {30}</td></tr></table>",
+     "answers": {
+      "21": "home|student’s home|student's home",
+      "22": "have dinner|dinner|come to dinner|go to dinner",
+      "23": "technical",
+      "24": "slang",
+      "25": "cooperating|cooperation",
+      "26": "persuading",
+      "27": "editing",
+      "28": "complete",
+      "29": "experiment",
+      "30": "long"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "Antarctica",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "ANTARCTICA",
+     "text": "<b>GEOGRAPHY</b><br>• world’s highest, coldest and windiest continent<br>• more than {31} times as big as the UK<br>• most of the area is classified as {32}<br><br><b>RESEARCH STATIONS</b><br>• international teams work together<br>• {33} is integrated with technical support<br>• stations contain accommodation, work areas, a kitchen, a {34} and a gym<br>• supplies were brought to Zero One station by sledge from a {35} at the edge of the ice 15 km away<br>• problem of snow build-ups solved by building stations on {36} with adjustable legs<br><br><b>FOOD AND DIET</b><br>• average daily requirement for an adult in Antarctica is approximately {37} kilocalories<br>• rations for field work prepared by process of freeze-drying<br><br><b>RESEARCH</b><br>The most important research focuses on climate change, including<br>– measuring changes in the ice-cap (because of effects on sea levels and {38})<br>– monitoring the hole in the ozone layer<br>– analysing air from bubbles in ice to measure {39} caused by human activity<br><br><b>WORK OPPORTUNITIES</b><br>Many openings for {40} people including<br>– research assistants<br>– administrative and technical positions",
+     "answers": {
+      "31": "58",
+      "32": "desert",
+      "33": "science",
+      "34": "hospital|small hospital",
+      "35": "ship",
+      "36": "platforms",
+      "37": "3,500|3500",
+      "38": "currents|ocean currents",
+      "39": "pollution|the pollution",
+      "40": "young"
+     }
+    }
+   ]
+  }
+ ]
+}
