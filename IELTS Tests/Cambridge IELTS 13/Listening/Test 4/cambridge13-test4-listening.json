@@ -1,0 +1,282 @@
+{
+  "title": "Cambridge IELTS 13 Academic Listening Test 4",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test4.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Alex’s Training",
+          "text": "<i>Example</i><br>Alex completed his training in <i>2014</i><br><br><b>About the applicant:</b><br>• At first, Alex did his training in the {1} department.<br>• Alex didn’t have a qualification from school in {2}.<br>• Alex thinks he should have done the diploma in {3} skills.<br>• Age of other trainees: the youngest was {4}.<br><br><b>Benefits of doing training at JPNW:</b><br>• Lots of opportunities because of the size of the organisation.<br>• Trainees receive the same amount of {5} as permanent staff.<br>• The training experience increases people’s confidence a lot.<br>• Trainees go to {6} one day per month.<br>• The company is in a convenient {7}.<br><br><b>Advice for interview:</b><br>• Don’t wear {8}.<br>• Don’t be {9}.<br>• Make sure you {10}.",
+          "answers": {
+            "1": "Finance",
+            "2": "Maths|Math|Mathematics",
+            "3": "business",
+            "4": "17|seventeen",
+            "5": "holiday|holidays|vacation|vacations",
+            "6": "college",
+            "7": "location",
+            "8": "jeans",
+            "9": "late",
+            "10": "smile"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 16,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "The Snow Centre",
+          "questions": [
+            {
+              "n": 11,
+              "text": "Annie recommends that when cross-country skiing, the visitors should",
+              "options": {
+                "A": "get away from the regular trails.",
+                "B": "stop to enjoy views of the scenery.",
+                "C": "go at a slow speed at the beginning."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 12,
+              "text": "What does Annie tell the group about this afternoon’s dog-sled trip?",
+              "options": {
+                "A": "Those who want to can take part in a race.",
+                "B": "Anyone has the chance to drive a team of dogs.",
+                "C": "One group member will be chosen to lead the trail."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 13,
+              "text": "What does Annie say about the team relay event?",
+              "options": {
+                "A": "All participants receive a medal.",
+                "B": "The course is 4 km long.",
+                "C": "Each team is led by a teacher."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 14,
+              "text": "On the snow-shoe trip, the visitors will",
+              "options": {
+                "A": "visit an old gold mine.",
+                "B": "learn about unusual flowers.",
+                "C": "climb to the top of a mountain."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 15,
+              "text": "The cost of accommodation in the mountain hut includes",
+              "options": {
+                "A": "a supply of drinking water.",
+                "B": "transport of visitors’ luggage.",
+                "C": "cooked meals."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 16,
+              "text": "If there is a storm while the visitors are in the hut, they should",
+              "options": {
+                "A": "contact the bus driver.",
+                "B": "wait until the weather improves.",
+                "C": "use the emergency locator beacon."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 17,
+          "to": 20,
+          "instructions": "What information does Annie give about skiing on each of the following mountain trails?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to Questions 17–20.",
+          "title": "Mountain trails",
+          "list": {
+            "A": "It has a good place to stop and rest.",
+            "B": "It is suitable for all abilities.",
+            "C": "It involves crossing a river.",
+            "D": "It demands a lot of skill.",
+            "E": "It may be closed in bad weather.",
+            "F": "It has some very narrow sections."
+          },
+          "items": [
+            {
+              "n": 17,
+              "label": "Highland Trail"
+            },
+            {
+              "n": 18,
+              "label": "Pine Trail"
+            },
+            {
+              "n": 19,
+              "label": "Stony Trail"
+            },
+            {
+              "n": 20,
+              "label": "Loser’s Trail"
+            }
+          ],
+          "answers": {
+            "17": "B",
+            "18": "D",
+            "19": "A",
+            "20": "E"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Labels giving nutritional information on food packaging",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What was Jack’s attitude to nutritional food labels before this project?",
+              "options": {
+                "A": "He didn’t read everything on them.",
+                "B": "He didn’t think they were important.",
+                "C": "He thought they were too complicated."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "Alice says that before doing this project,",
+              "options": {
+                "A": "she was unaware of what certain foods contained.",
+                "B": "she was too lazy to read food labels.",
+                "C": "she was only interested in the number of calories."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "When discussing supermarket brands of pizza, Jack agrees with Alice that",
+              "options": {
+                "A": "the list of ingredients is shocking.",
+                "B": "he will hesitate before buying pizza again.",
+                "C": "the nutritional label is misleading."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "Jack prefers the daily value system to other labelling systems because it is",
+              "options": {
+                "A": "more accessible.",
+                "B": "more logical.",
+                "C": "more comprehensive."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "What surprised both students about one flavour of crisps?",
+              "options": {
+                "A": "The percentage of artificial additives given was incorrect.",
+                "B": "The products did not contain any meat.",
+                "C": "The labels did not list all the ingredients."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 26,
+              "text": "What do the students think about research into the impact of nutritional food labelling?",
+              "options": {
+                "A": "It did not produce clear results.",
+                "B": "It focused on the wrong people.",
+                "C": "It made unrealistic recommendations."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 27,
+          "to": 28,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things surprised the students about the traffic-light system for nutritional labels?",
+          "options": {
+            "A": "its widespread use",
+            "B": "the fact that it is voluntary for supermarkets",
+            "C": "how little research was done before its introduction",
+            "D": "its unpopularity with food manufacturers",
+            "E": "the way that certain colours are used"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things are true about the participants in the study on the traffic-light system?",
+          "options": {
+            "A": "They had low literacy levels.",
+            "B": "They were regular consumers of packaged food.",
+            "C": "They were selected randomly.",
+            "D": "They were from all socio-economic groups.",
+            "E": "They were interviewed face-to-face."
+          },
+          "answers": [
+            "D",
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The history of coffee",
+          "text": "<b>Coffee in the Arab world</b><br>• There was small-scale trade in wild coffee from Ethiopia.<br>• 1522: Coffee was approved in the Ottoman court as a type of medicine.<br>• 1623: In Constantinople, the ruler ordered the {31} of every coffee house.<br><br><b>Coffee arrives in Europe (17th century)</b><br>• Coffee shops were compared to {32}.<br>• They played an important part in social and {33} changes.<br><br><b>Coffee and European colonisation</b><br>• European powers established coffee plantations in their colonies.<br>• Types of coffee were often named according to the {34} they came from.<br>• In Brazil and the Caribbean, most cultivation depended on {35}.<br>• In Java, coffee was used as a form of {36}.<br>• Coffee became almost as important as {37}.<br>• The move towards the consumption of {38} in Britain did not also take place in the USA.<br><br><b>Coffee in the 19th century</b><br>• Prices dropped because of improvements in {39}.<br>• Industrial workers found coffee helped them to work at {40}.",
+          "answers": {
+            "31": "destruction",
+            "32": "universities|university",
+            "33": "political",
+            "34": "port|ports",
+            "35": "slaves|slavery",
+            "36": "taxation",
+            "37": "sugar",
+            "38": "tea",
+            "39": "transportation",
+            "40": "night"
+          }
+        }
+      ]
+    }
+  ]
+}
