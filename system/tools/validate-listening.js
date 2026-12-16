@@ -34,7 +34,7 @@ if (t.audio) {
       need((g.questions || []).length === nums.length, `${w}: expected ${nums.length} questions`);
     } else if (g.type === "mc-multi") {
       nums.forEach(n => add(n, w));
-      need(Array.isArray(g.answers) && g.answers.length === nums.length, `${w}: answers[] must have ${nums.length} letters`);
+      need(Array.isArray(g.answers) && (g.answers.length === nums.length || (g.from === g.to && g.answers.length === 2)), `${w}: answers[] must have ${nums.length} letters (a one-number group may list 2 letters, e.g. Cambridge 03 Test 1 Q19)`);
       (g.answers || []).forEach(a => need(g.options && g.options[a], `${w}: answer ${a} is not in options`));
     } else if (g.type === "dnd" || g.type === "classify" || g.type === "gap" || g.type === "select") {
       const ans = Object.assign({}, g.answers || {});
