@@ -1,0 +1,102 @@
+{
+  "title": "Cambridge IELTS 7 Academic Listening Test 1",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test1.mp3",
+  "parts": [
+    {
+      "label": "Section 1",
+      "title": "Questions 1–10",
+      "groups": [
+        {
+          "type": "gap", "from": 1, "to": 5,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "Transport from Airport to Milton",
+          "text": "<i>Example</i> &nbsp; <i>Answer</i><br>Distance: <b>147</b> miles<br><br><b>Options:</b><br>• Car hire<br>&nbsp;&nbsp;– don’t want to drive<br><br>• {1}<br>&nbsp;&nbsp;– expensive<br><br>• Greyhound bus<br>&nbsp;&nbsp;– $15 single, $27.50 return<br>&nbsp;&nbsp;– direct to the {2}<br>&nbsp;&nbsp;– long {3}<br><br>• Airport Shuttle<br>&nbsp;&nbsp;– {4} service<br>&nbsp;&nbsp;– every 2 hours<br>&nbsp;&nbsp;– $35 single, $65 return<br>&nbsp;&nbsp;– need to {5}",
+          "answers": {"1": "taxi|cab", "2": "city centre|city center", "3": "wait", "4": "door-to-door|door to door", "5": "reserve|reserve a seat|reserve seat"}
+        },
+        {
+          "type": "gap", "from": 6, "to": 10,
+          "instructions": "Complete the booking form below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "AIRPORT SHUTTLE BOOKING FORM",
+          "text": "<table><tr><th>To:</th><td>Milton</td><td></td><td></td></tr><tr><th>Date:</th><td>{6}</td><th>No. of passengers:</th><td>One</td></tr><tr><th>Bus Time:</th><td>{7} pm</td><th>Type of ticket:</th><td>Single</td></tr><tr><th>Name:</th><td>Janet {8}</td><td></td><td></td></tr><tr><th>Flight No:</th><td>{9}</td><th>From:</th><td>London Heathrow</td></tr><tr><th>Address in Milton:</th><td>Vacation Motel,<br>24, Kitchener Street</td><td></td><td></td></tr><tr><th>Fare:</th><td>$35</td><td></td><td></td></tr><tr><th>Credit Card No:</th><td>(Visa) {10}</td><td></td><td></td></tr></table>",
+          "answers": {"6": "17th October|17th of October|17 October|17th|October 17", "7": "12.30|12:30|12 30", "8": "Thomson", "9": "AC936", "10": "3303 8450 2045 6837|3303845020456837"}
+        }
+      ]
+    },
+    {
+      "label": "Section 2",
+      "title": "Questions 11–20",
+      "groups": [
+        {
+          "type": "mc", "from": 11, "to": 16,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {"n": 11, "text": "PS Camping has been organising holidays for", "options": {"A": "15 years.", "B": "20 years.", "C": "25 years."}, "answer": "B"},
+            {"n": 12, "text": "The company has most camping sites in", "options": {"A": "France.", "B": "Italy.", "C": "Switzerland."}, "answer": "A"},
+            {"n": 13, "text": "Which organised activity can children do every day of the week?", "options": {"A": "football", "B": "drama", "C": "model making"}, "answer": "B"},
+            {"n": 14, "text": "Some areas of the sites have a ‘no noise’ rule after", "options": {"A": "9.30 p.m.", "B": "10.00 p.m.", "C": "10.30 p.m."}, "answer": "C"},
+            {"n": 15, "text": "The holiday insurance that is offered by PS Camping", "options": {"A": "can be charged on an annual basis.", "B": "is included in the price of the holiday.", "C": "must be taken out at the time of booking."}, "answer": "C"},
+            {"n": 16, "text": "Customers who recommend PS Camping to friends will receive", "options": {"A": "a free gift.", "B": "an upgrade to a luxury tent.", "C": "a discount."}, "answer": "A"}
+          ]
+        },
+        {
+          "type": "classify", "from": 17, "to": 20,
+          "instructions": "What does the speaker say about the following items?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to questions 17–20.",
+          "list": {"A": "They are provided in all tents.", "B": "They are found in central areas of the campsite.", "C": "They are available on request."},
+          "items": [{"n": 17, "label": "barbecues"}, {"n": 18, "label": "toys"}, {"n": 19, "label": "cool boxes"}, {"n": 20, "label": "mops and buckets"}],
+          "answers": {"17": "C", "18": "A", "19": "C", "20": "B"}
+        }
+      ]
+    },
+    {
+      "label": "Section 3",
+      "title": "Questions 21–30",
+      "groups": [
+        {
+          "type": "gap", "from": 21, "to": 23,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "DIFFERENCES BETWEEN INDIVIDUALS IN THE WORKPLACE",
+          "text": "Individuals bring different:<br>• ideas<br>• {21}<br>• learning experiences<br><br>Work behaviour differences are due to:<br>• personality<br>• {22}<br><br>Effects of diversity on companies:<br><i>Advantage:</i> diversity develops {23}<br><i>Disadvantage:</i> diversity can cause conflict",
+          "answers": {"21": "attitude|attitudes", "22": "gender|sex", "23": "creativity|creativeness"}
+        },
+        {
+          "type": "mc", "from": 24, "to": 27,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {"n": 24, "text": "Janice thinks that employers should encourage workers who are", "options": {"A": "potential leaders.", "B": "open to new ideas.", "C": "good at teamwork."}, "answer": "A"},
+            {"n": 25, "text": "Janice suggests that managers may find it difficult to", "options": {"A": "form successful groups.", "B": "balance conflicting needs.", "C": "deal with uncooperative workers."}, "answer": "B"},
+            {"n": 26, "text": "Janice believes employers should look for job applicants who", "options": {"A": "can think independently.", "B": "will obey the system.", "C": "can solve problems."}, "answer": "A"},
+            {"n": 27, "text": "Janice believes managers should", "options": {"A": "demonstrate good behaviour.", "B": "encourage co-operation early on.", "C": "increase financial incentives."}, "answer": "B"}
+          ]
+        },
+        {
+          "type": "gap", "from": 28, "to": 30,
+          "instructions": "Complete the sentences below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "All managers need to understand their employees and recognise their company’s {28}.<br><br>When managing change, increasing the company’s {29} may be more important than employee satisfaction.<br><br>During periods of change, managers may have to cope with increased amounts of {30}.",
+          "answers": {"28": "culture", "29": "profit|profits", "30": "stress|strain"}
+        }
+      ]
+    },
+    {
+      "label": "Section 4",
+      "title": "Questions 31–40",
+      "groups": [
+        {
+          "type": "gap", "from": 31, "to": 35,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "SEMINAR ON ROCK ART",
+          "text": "Preparation for fieldwork trip to Namibia in {31}<br><br>Rock art in Namibia may be<br>• paintings<br>• engravings<br><br><b>Earliest explanation of engravings of animal footprints</b><br>They were used to help {32} learn about tracking<br><br><b>But:</b><br>• Why are the tracks usually {33} ?<br>• Why are some engravings realistic and others unrealistic?<br>• Why are the unrealistic animals sometimes half {34} ?<br><br><b>More recent explanation:</b><br>Wise men may have been trying to control wild animals with {35}.<br><br><b>Comment:</b><br>Earlier explanation was due to scholars over-generalising from their experience of a different culture.",
+          "answers": {"31": "April", "32": "children", "33": "repeated", "34": "human", "35": "magic"}
+        },
+        {
+          "type": "gap", "from": 36, "to": 40,
+          "instructions": "Complete the sentences below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "If you look at a site from a {36}, you reduce visitor pressure.<br><br>To camp on a site may be disrespectful to people from that {37}.<br><br>Undiscovered material may be damaged by {38}.<br><br>You should avoid {39} or tracing rock art as it is so fragile.<br><br>In general, your aim is to leave the site {40}.",
+          "answers": {"36": "distance", "37": "culture", "38": "fire|fires", "39": "touching", "40": "intact"}
+        }
+      ]
+    }
+  ]
+}
