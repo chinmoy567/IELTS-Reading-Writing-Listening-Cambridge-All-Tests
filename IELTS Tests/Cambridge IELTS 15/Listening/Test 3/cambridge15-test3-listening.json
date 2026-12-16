@@ -1,0 +1,229 @@
+{
+  "title": "Cambridge IELTS 15 Academic Listening Test 3",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Employment Agency: Possible Jobs",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Employment Agency: Possible Jobs",
+          "text": "<b>First Job</b><br>Administrative assistant in a company that produces {1} (North London)<br><br>Responsibilities<br>• data entry<br>• go to {2} and take notes<br>• general admin<br>• management of {3}<br><br>Requirements<br>• good computer skills including spreadsheets<br>• good interpersonal skills<br>• attention to {4}<br><br>Experience<br>• need a minimum of {5} of experience of teleconferencing<br><br><b>Second Job</b><br>Warehouse assistant in South London<br><br>Responsibilities<br>• stock management<br>• managing {6}<br><br>Requirements<br>• ability to work with numbers<br>• good computer skills<br>• very organised and {7}<br>• good communication skills<br>• used to working in a {8}<br>• able to cope with items that are {9}<br><br>Need experience of<br>• driving in London<br>• warehouse work<br>• {10} service",
+          "answers": {
+            "1": "furniture",
+            "2": "meetings",
+            "3": "diary",
+            "4": "detail|details",
+            "5": "1 year|one year|1|one",
+            "6": "deliveries",
+            "7": "tidy",
+            "8": "team",
+            "9": "heavy",
+            "10": "customer"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Street Play Scheme",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 16,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Street Play Scheme",
+          "questions": [
+            {
+              "n": 11,
+              "text": "When did the Street Play Scheme first take place?",
+              "options": {
+                "A": "two years ago",
+                "B": "three years ago",
+                "C": "six years ago"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 12,
+              "text": "How often is Beechwood Road closed to traffic now?",
+              "options": {
+                "A": "once a week",
+                "B": "on Saturdays and Sundays",
+                "C": "once a month"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 13,
+              "text": "Who is responsible for closing the road?",
+              "options": {
+                "A": "a council official",
+                "B": "the police",
+                "C": "local wardens"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 14,
+              "text": "Residents who want to use their cars",
+              "options": {
+                "A": "have to park in another street.",
+                "B": "must drive very slowly.",
+                "C": "need permission from a warden."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 15,
+              "text": "Alice says that Street Play Schemes are most needed in",
+              "options": {
+                "A": "wealthy areas.",
+                "B": "quiet suburban areas.",
+                "C": "areas with heavy traffic."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 16,
+              "text": "What has been the reaction of residents who are not parents?",
+              "options": {
+                "A": "Many of them were unhappy at first.",
+                "B": "They like seeing children play in the street.",
+                "C": "They are surprised by the lack of noise."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 17,
+          "to": 18,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> benefits for children does Alice think are the most important?",
+          "options": {
+            "A": "increased physical activity",
+            "B": "increased sense of independence",
+            "C": "opportunity to learn new games",
+            "D": "opportunity to be part of a community",
+            "E": "opportunity to make new friends"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 19,
+          "to": 20,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> results of the King Street experiment surprised Alice?",
+          "options": {
+            "A": "more shoppers",
+            "B": "improved safety",
+            "C": "less air pollution",
+            "D": "more relaxed atmosphere",
+            "E": "less noise pollution"
+          },
+          "answers": [
+            "A",
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "What Hazel should analyse about items in newspapers:",
+          "text": "What Hazel should analyse about items in newspapers:<br>• what {21} the item is on<br>• the {22} of the item, including the headline<br>• any {23} accompanying the item<br>• the {24} of the item, e.g. what’s made prominent<br>• the writer’s main {25}<br>• the {26} the writer may make about the reader",
+          "answers": {
+            "21": "page",
+            "22": "size",
+            "23": "graphic|graphics",
+            "24": "structure",
+            "25": "purpose",
+            "26": "assumption|assumptions"
+          }
+        },
+        {
+          "type": "classify",
+          "from": 27,
+          "to": 30,
+          "instructions": "What does Hazel decide to do about each of the following types of articles?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to Questions 27–30.",
+          "title": "Types of articles",
+          "list": {
+            "A": "She will definitely look for a suitable article.",
+            "B": "She may look for a suitable article.",
+            "C": "She definitely won’t look for an article."
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "national news item"
+            },
+            {
+              "n": 28,
+              "label": "editorial"
+            },
+            {
+              "n": 29,
+              "label": "human interest"
+            },
+            {
+              "n": 30,
+              "label": "arts"
+            }
+          ],
+          "answers": {
+            "27": "A",
+            "28": "C",
+            "29": "C",
+            "30": "B"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Early history of keeping clean",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Early history of keeping clean",
+          "text": "<b>Prehistoric times:</b><br>• water was used to wash off {31}<br><b>Ancient Babylon:</b><br>• soap-like material found in {32} cylinders<br><b>Ancient Greece:</b><br>• people cleaned themselves with sand and other substances<br>• used a strigil – scraper made of {33}<br>• washed clothes in streams<br><b>Ancient Germany and Gaul:</b><br>• used soap to colour their {34}<br><b>Ancient Rome:</b><br>• animal fat, ashes and clay mixed through action of rain, used for washing clothes<br>• from about 312 BC, water carried to Roman {35} by aqueducts<br><b>Europe in Middle Ages:</b><br>• decline in bathing contributed to occurrence of {36}<br>• {37} began to be added to soap<br><b>Europe from 17th century:</b><br>• 1600s: cleanliness and bathing started becoming usual<br>• 1791: Leblanc invented a way of making soda ash from {38}<br>• early 1800s: Chevreul turned soapmaking into a {39}<br>• from 1800s, there was no longer a {40} on soap",
+          "answers": {
+            "31": "mud",
+            "32": "clay",
+            "33": "metal",
+            "34": "hair",
+            "35": "bath|baths",
+            "36": "disease|diseases",
+            "37": "perfume",
+            "38": "salt",
+            "39": "science",
+            "40": "tax"
+          }
+        }
+      ]
+    }
+  ]
+}
