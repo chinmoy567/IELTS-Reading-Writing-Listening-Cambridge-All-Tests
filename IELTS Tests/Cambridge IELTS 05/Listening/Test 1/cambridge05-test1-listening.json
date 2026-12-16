@@ -1,0 +1,205 @@
+{
+ "title": "Cambridge IELTS 5 Academic Listening Test 1",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test1.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Dreamtime travel agency",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 4,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "Dreamtime travel agency – Tour information",
+     "text": "<table><tr><th></th><th>Example</th><th>Answer</th></tr><tr><td>Holiday name</td><td colspan=\"2\"><i>Whale Watch Experience</i></td></tr><tr><td>Holiday length</td><td colspan=\"2\">2 days</td></tr><tr><td>Type of transportation</td><td colspan=\"2\">{1}</td></tr><tr><td>Maximum group size</td><td colspan=\"2\">{2}</td></tr><tr><td>Next tour date</td><td colspan=\"2\">{3}</td></tr><tr><td>Hotel name</td><td colspan=\"2\">The {4}</td></tr></table>",
+     "answers": {
+      "1": "by minibus|a minibus",
+      "2": "15|15 people",
+      "3": "April (the) 18th|April 18th|April the 18th",
+      "4": "Pallisades"
+     }
+    },
+    {
+     "type": "mc-multi",
+     "from": 5,
+     "to": 6,
+     "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+     "text": "Which <b>TWO</b> things are included in the price of the tour?",
+     "options": {
+      "A": "fishing trip",
+      "B": "guided bushwalk",
+      "C": "reptile park entry",
+      "D": "table tennis",
+      "E": "tennis"
+     },
+     "answers": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 7,
+     "to": 10,
+     "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "text": "7 The tour costs ${7}<br>8 Bookings must be made no later than {8} days in advance.<br>9 A {9} deposit is required.<br>10 The customer’s reference number is {10}",
+     "answers": {
+      "7": "280",
+      "8": "14",
+      "9": "20%|20 %|20 per cent",
+      "10": "39745T"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Cots",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 11,
+     "to": 19,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+     "text": "<table><tr><th>Brand of Cot</th><th>Good Points</th><th>Problems</th><th>Verdict</th></tr><tr><td><i>Baby Safe</i></td><td>Easy to {11}</td><td>• Did not have any {12}<br>• Babies could trap their {13} in the side bar</td><td>{14}</td></tr><tr><td><i>Choice Cots</i></td><td>Easy to {15}</td><td>• Side did not drop down<br>• Spaces between the bars were {16}</td><td>{17}</td></tr><tr><td><i>Mother’s Choice</i></td><td>Base of cot could be moved</td><td>• Did not have any {18}<br>• Pictures could be removed easily</td><td>{19}</td></tr></table>",
+     "answers": {
+      "11": "move around|move about",
+      "12": "brakes",
+      "13": "fingers",
+      "14": "satisfactory",
+      "15": "put together|put it together",
+      "16": "too wide",
+      "17": "dangerous",
+      "18": "wheels",
+      "19": "best|the best|best buy|the best buy|safe"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 20,
+     "to": 20,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for the answer.",
+     "text": "• Metal should not be rusted or bent<br>• Edges of cot should not be {20}",
+     "answers": {
+      "20": "sharp"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 21,
+     "to": 23,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Andrew has worked at the hospital for",
+       "options": {
+        "A": "two years.",
+        "B": "three years.",
+        "C": "five years."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 22,
+       "text": "During the course Andrew’s employers will pay",
+       "options": {
+        "A": "his fees.",
+        "B": "his living costs.",
+        "C": "his salary."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 23,
+       "text": "The part-time course lasts for",
+       "options": {
+        "A": "one whole year.",
+        "B": "18 months.",
+        "C": "two years."
+       },
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "type": "mc-multi",
+     "from": 24,
+     "to": 25,
+     "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+     "text": "What <b>TWO</b> types of coursework are required <b>each month</b> on the part-time course?",
+     "options": {
+      "A": "a case study",
+      "B": "an essay",
+      "C": "a survey",
+      "D": "a short report",
+      "E": "a study diary"
+     },
+     "answers": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 26,
+     "to": 30,
+     "instructions": "Complete the summary below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "Modular Courses",
+     "text": "Students study {26} during each module. A module takes {27} and the work is very {28}. To get a Diploma each student has to study {29} and then work on {30} in depth.",
+     "answers": {
+      "26": "full-time",
+      "27": "a term|one term",
+      "28": "intensive",
+      "29": "two modules|for two terms|two terms",
+      "30": "a topic|one topic"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "Saving for the future",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 31,
+     "to": 35,
+     "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+     "text": "31 According to George Bernard Shaw, men are supposed to understand {31}, economics and finance.<br>32 However, women are more prepared to {32} about them.<br>33 Women tend to save for {33} and a house.<br>34 Men tend to save for {34} and for retirement.<br>35 Women who are left alone may have to pay for {35} when they are old.",
+     "answers": {
+      "31": "politics",
+      "32": "learn",
+      "33": "children’s education|their children’s education",
+      "34": "a car",
+      "35": "nursing care"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 36,
+     "to": 40,
+     "instructions": "Complete the summary below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "Saving for the future",
+     "text": "Research indicates that many women only think about their financial future when a {36} occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their {37}. A good way for women to develop their {38} in dealing with financial affairs would be to attend classes in {39}. When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in {40}. In such ways, women can have a comfortable, independent retirement.",
+     "answers": {
+      "36": "crisis",
+      "37": "early twenties",
+      "38": "confidence",
+      "39": "money management",
+      "40": "low-risk investments"
+     }
+    }
+   ]
+  }
+ ]
+}
