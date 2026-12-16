@@ -1,0 +1,277 @@
+{
+ "title": "Cambridge IELTS 8 Academic Listening Test 3",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test3.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Rented Properties: Customer’s Requirements",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 3,
+     "instructions": "Complete the form below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "title": "Rented Properties Customer’s Requirements",
+     "text": "<table><tr><td><b>Name:</b></td><td>Steven Godfrey</td></tr><tr><td><i>Example</i><br><b>No. of bedrooms:</b></td><td><i>Answer</i><br>four</td></tr><tr><td><b>Preferred location:</b></td><td>in the {1} area of town</td></tr><tr><td><b>Maximum monthly rent:</b></td><td>£ {2}</td></tr><tr><td><b>Length of let required:</b></td><td>{3}</td></tr><tr><td><b>Starting:</b></td><td>September 1st</td></tr></table>",
+     "answers": {
+      "1": "central",
+      "2": "600|six hundred",
+      "3": "2 years|2 year|two years|two year|2|two"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 4,
+     "to": 8,
+     "instructions": "Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "text": "<table><tr><th>Address</th><th>Rooms</th><th>Monthly rent</th><th>Problem</th></tr><tr><td>Oakington Avenue</td><td>living/dining room, separate kitchen</td><td>£550</td><td>no {4}</td></tr><tr><td>Mead Street</td><td>large living room and kitchen, bathroom and a cloakroom</td><td>£580</td><td>the {5} is too large</td></tr><tr><td>Hamilton Road</td><td>living room, kitchen-diner, and a {6}</td><td>£550</td><td>too {7}</td></tr><tr><td>Devon Close</td><td>living room, dining room, small kitchen</td><td>{8} £</td><td>none</td></tr></table>",
+     "answers": {
+      "4": "garage",
+      "5": "garden",
+      "6": "study",
+      "7": "noisy",
+      "8": "595"
+     }
+    },
+    {
+     "type": "mc-multi",
+     "from": 9,
+     "to": 10,
+     "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+     "text": "Which <b>TWO</b> facilities in the district of Devon Close are open to the public at the moment?",
+     "options": {
+      "A": "museum",
+      "B": "concert hall",
+      "C": "cinema",
+      "D": "sports centre",
+      "E": "swimming pool"
+     },
+     "answers": [
+      "B",
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "The National Arts Centre",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 11,
+     "to": 16,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "THE NATIONAL ARTS CENTRE",
+     "text": "<table><tr><td><b>Well known for:</b></td><td>{11}</td></tr><tr><td><b>Complex consists of:</b></td><td>concert rooms<br>theatres<br>cinemas<br>art galleries<br>public library<br>restaurants<br>a {12}</td></tr><tr><td><b>Historical background:</b></td><td>1940 – area destroyed by bombs<br>1960s–1970s – Centre was {13} and built<br>in {14} – opened to public</td></tr><tr><td><b>Managed by:</b></td><td>the {15}</td></tr><tr><td><b>Open:</b></td><td>{16} days per year</td></tr></table>",
+     "answers": {
+      "11": "classical music|classical concerts|classical music concerts|concerts|classical",
+      "12": "bookshop|bookstore|book shop",
+      "13": "planned",
+      "14": "1983|the 1980s|1980s",
+      "15": "City Council",
+      "16": "363"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 17,
+     "to": 20,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "text": "<table><tr><th>Day</th><th>Time</th><th>Event</th><th>Venue</th><th>Ticket price</th></tr><tr><td>Monday and Tuesday</td><td>7.30 p.m.</td><td>‘The Magic Flute’ (opera by Mozart)</td><td>{17}</td><td>from £8.00</td></tr><tr><td>Wednesday</td><td>8.00 p.m.</td><td>‘{18}’ (Canadian film)</td><td>Cinema 2</td><td>£ {19}</td></tr><tr><td>Saturday and Sunday</td><td>11 a.m. to 10 p.m.</td><td>‘{20}’ (art exhibition)</td><td>Gallery 1</td><td>free</td></tr></table>",
+     "answers": {
+      "17": "Garden Hall|the Garden Hall",
+      "18": "Three Lives",
+      "19": "4.50",
+      "20": "Faces of China"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Latin American studies",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 21,
+     "to": 26,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "Latin American studies",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Paul decided to get work experience in South America because he wanted",
+       "options": {
+        "A": "to teach English there.",
+        "B": "to improve his Spanish.",
+        "C": "to learn about Latin American life."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 22,
+       "text": "What project work did Paul originally intend to get involved in?",
+       "options": {
+        "A": "construction",
+        "B": "agriculture",
+        "C": "tourism"
+       },
+       "answer": "C"
+      },
+      {
+       "n": 23,
+       "text": "Why did Paul change from one project to another?",
+       "options": {
+        "A": "His first job was not well organised.",
+        "B": "He found doing the routine work very boring.",
+        "C": "The work was too physically demanding."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 24,
+       "text": "In the village community, he learnt how important it was to",
+       "options": {
+        "A": "respect family life.",
+        "B": "develop trust.",
+        "C": "use money wisely."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 25,
+       "text": "What does Paul say about his project manager?",
+       "options": {
+        "A": "He let Paul do most of the work.",
+        "B": "His plans were too ambitious.",
+        "C": "He was very supportive of Paul."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 26,
+       "text": "Paul was surprised to be given",
+       "options": {
+        "A": "a computer to use.",
+        "B": "so little money to live on.",
+        "C": "an extension to his contract."
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "from": 27,
+     "to": 30,
+     "instructions": "What does Paul decide about each of the following modules?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to questions 27–30.",
+     "title": "Module",
+     "list": {
+      "A": "He will do this.",
+      "B": "He might do this.",
+      "C": "He won’t do this."
+     },
+     "items": [
+      {
+       "n": 27,
+       "label": "Gender Studies in Latin America"
+      },
+      {
+       "n": 28,
+       "label": "Second Language Acquisition"
+      },
+      {
+       "n": 29,
+       "label": "Indigenous Women’s Lives"
+      },
+      {
+       "n": 30,
+       "label": "Portuguese Language Studies"
+      }
+     ],
+     "answers": {
+      "27": "C",
+      "28": "A",
+      "29": "B",
+      "30": "C"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "Trying to repeat success",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 31,
+     "to": 34,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "Trying to repeat success",
+     "questions": [
+      {
+       "n": 31,
+       "text": "Compared to introducing new business processes, attempts to copy existing processes are",
+       "options": {
+        "A": "more attractive.",
+        "B": "more frequent.",
+        "C": "more straightforward."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 32,
+       "text": "Most research into the repetition of success in business has",
+       "options": {
+        "A": "been done outside the United States.",
+        "B": "produced consistent findings.",
+        "C": "related to only a few contexts."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 33,
+       "text": "What does the speaker say about consulting experts?",
+       "options": {
+        "A": "Too few managers ever do it.",
+        "B": "It can be useful in certain circumstances.",
+        "C": "Experts are sometimes unwilling to give advice."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 34,
+       "text": "An expert’s knowledge about a business system may be incomplete because",
+       "options": {
+        "A": "some details are difficult for workers to explain.",
+        "B": "workers choose not to mention certain details.",
+        "C": "details are sometimes altered by workers."
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 35,
+     "to": 40,
+     "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+     "title": "Setting up systems based on an existing process",
+     "text": "<b>Two mistakes</b><br>Manager tries to:<br>• improve on the original process<br>• create an ideal {35} from the best parts of several processes<br><br><b>Cause of problems</b><br>• information was inaccurate<br>• comparison between the business settings was invalid<br>• disadvantages were overlooked, e.g. effect of changes on {36}<br><br><b>Solution</b><br>• change {37}<br>• impose rigorous {38}<br>• copy original very closely:<br>– physical features of the {39}<br>– the {40} of original employees",
+     "answers": {
+      "35": "combination|system",
+      "36": "safety",
+      "37": "attitude|attitudes",
+      "38": "control|controls",
+      "39": "factory|factories",
+      "40": "skills"
+     }
+    }
+   ]
+  }
+ ]
+}
