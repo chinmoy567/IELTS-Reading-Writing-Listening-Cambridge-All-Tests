@@ -1,0 +1,224 @@
+{
+ "title": "Cambridge IELTS 9 Academic Listening Test 3",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test3.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Apartments and Greek Island Holidays",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 5,
+     "instructions": "Questions 1–5<br>Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "text": "<table><tr><th>Apartments</th><th>Facilities</th><th>Other Information</th><th>Cost</th></tr><tr><td><b>Rose Garden Apartments</b></td><td>studio flat</td><td><i>Example</i><br>entertainment programme: Greek <u>dancing</u></td><td>£219</td></tr><tr><td><b>Blue Bay Apartments</b></td><td>large salt-water swimming pool</td><td>- just {1} metres from beach<br>- near shops</td><td>£275</td></tr><tr><td><b>{2} Apartments</b></td><td>terrace</td><td>watersports</td><td>£490</td></tr><tr><td><b>The Grand</b></td><td>- Greek paintings<br>- {3}</td><td>- overlooking {4}<br>- near a supermarket and a disco</td><td>{5} £</td></tr></table>",
+     "answers": {
+      "1": "300",
+      "2": "Sunshade",
+      "3": "balcony",
+      "4": "forest|forests",
+      "5": "319"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 6,
+     "to": 10,
+     "instructions": "Questions 6–10<br>Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "title": "GREEK ISLAND HOLIDAYS",
+     "text": "<table><tr><th>Insurance Benefits</th><th>Maximum Amount</th></tr><tr><td>Cancellation</td><td>{6} £</td></tr><tr><td>Hospital</td><td>£600. Additional benefit allows a {7} to travel to resort</td></tr><tr><td>{8} departure</td><td>Up to £1000. Depends on reason</td></tr><tr><td>Personal belongings</td><td>Up to £3000; £500 for one {9}</td></tr><tr><td colspan=\"2\">Name of Assistant Manager: Ben {10}</td></tr><tr><td colspan=\"2\">Direct phone line: 081260 543216</td></tr></table>",
+     "answers": {
+      "6": "10,000|10000|£10,000|£10000",
+      "7": "relative",
+      "8": "missed",
+      "9": "item",
+      "10": "Ludlow"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Winridge Forest Railway Park",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 11,
+     "to": 13,
+     "instructions": "Questions 11–13<br>Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "title": "Winridge Forest Railway Park",
+     "questions": [
+      {
+       "n": 11,
+       "text": "Simon’s idea for a theme park came from",
+       "options": {
+        "A": "his childhood hobby.",
+        "B": "his interest in landscape design.",
+        "C": "his visit to another park."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 12,
+       "text": "When they started, the family decided to open the park only when",
+       "options": {
+        "A": "the weather was expected to be good.",
+        "B": "the children weren’t at school.",
+        "C": "there were fewer farming commitments."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 13,
+       "text": "Since opening, the park has had",
+       "options": {
+        "A": "50,000 visitors.",
+        "B": "1,000,000 visitors.",
+        "C": "1,500,000 visitors."
+       },
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "type": "dnd",
+     "from": 14,
+     "to": 18,
+     "instructions": "Questions 14–18<br>What is currently the main area of work of each of the following people?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–H</b>, next to questions 14–18.<br><b>Area of work</b>",
+     "title": "People",
+     "list": {
+      "A": "advertising",
+      "B": "animal care",
+      "C": "building",
+      "D": "educational links",
+      "E": "engine maintenance",
+      "F": "food and drink",
+      "G": "sales",
+      "H": "staffing"
+     },
+     "items": [
+      {
+       "n": 14,
+       "label": "Simon (the speaker)"
+      },
+      {
+       "n": 15,
+       "label": "Liz"
+      },
+      {
+       "n": 16,
+       "label": "Sarah"
+      },
+      {
+       "n": 17,
+       "label": "Duncan"
+      },
+      {
+       "n": 18,
+       "label": "Judith"
+      }
+     ],
+     "answers": {
+      "14": "E",
+      "15": "H",
+      "16": "F",
+      "17": "C",
+      "18": "G"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 19,
+     "to": 20,
+     "instructions": "Questions 19 and 20<br>Complete the table below.<br>Write <b>ONE WORD AND/OR NUMBERS</b> for each answer.",
+     "text": "<table><tr><th>Feature</th><th>Size</th><th>Biggest challenge</th><th>Target age group</th></tr><tr><td>Railway</td><td>1.2 km</td><td>Making tunnels</td><td></td></tr><tr><td>Go-Kart arena</td><td>{19} m<sup>2</sup></td><td>Removing mounds on the track</td><td>{20} year-olds</td></tr></table>",
+     "answers": {
+      "19": "120",
+      "20": "5 to 12|5-12|5–12|5 - 12"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Study Skills Tutorial – Caroline Benning",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 21,
+     "to": 30,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "title": "Study Skills Tutorial – Caroline Benning",
+     "text": "<b>Dissertation topic:</b> the {21}<br><b>Strengths:</b><br>• {22}<br>• computer modelling<br><b>Weaknesses:</b><br>• lack of background information<br>• poor {23} skills<br><br><table><tr><th>Possible strategy</th><th>Benefits</th><th>Problems</th></tr><tr><td>peer group discussion</td><td>increases {24}</td><td>dissertations tend to contain the same {25}</td></tr><tr><td>use the {26} service</td><td>provides structured programme</td><td>limited {27}</td></tr><tr><td>consult study skills books</td><td>are a good source of reference</td><td>can be too {28}</td></tr></table><br><b>Recommendations:</b><br>• use a card index<br>• read all notes {29}<br><b>Next tutorial date:</b> {30} January",
+     "answers": {
+      "21": "fishing industry",
+      "22": "statistics",
+      "23": "note-taking|note taking|notetaking",
+      "24": "confidence",
+      "25": "ideas",
+      "26": "student support",
+      "27": "places",
+      "28": "general",
+      "29": "3 times|three times",
+      "30": "25|25th|twenty-five|twenty-fifth"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "The Underground House",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 31,
+     "to": 32,
+     "instructions": "Questions 31 and 32<br>Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "The owners of the underground house",
+       "options": {
+        "A": "had no experience of living in a rural area.",
+        "B": "were interested in environmental issues.",
+        "C": "wanted a professional project manager."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 32,
+       "text": "What does the speaker say about the site of the house?",
+       "options": {
+        "A": "The land was quite cheap.",
+        "B": "Stone was being extracted nearby.",
+        "C": "It was in a completely unspoilt area."
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "from": 33,
+     "to": 40,
+     "instructions": "Questions 33–40<br>Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "title": "The Underground House",
+     "text": "<b>Design</b><br>• Built in the earth, with two floors<br>• The south-facing side was constructed of two layers of {33}<br>• Photovoltaic tiles were attached<br>• A layer of foam was used to improve the {34} of the building<br><br><b>Special features</b><br>• To increase the light, the building has many internal mirrors and {35}<br>• In future, the house may produce more {36} than it needs<br>• Recycled wood was used for the {37} of the house<br>• The system for processing domestic {38} is organic<br><br><b>Environmental issues</b><br>• The use of large quantities of {39} in construction was environmentally harmful<br>• But the house will have paid its ‘environmental debt’ within {40}",
+     "answers": {
+      "33": "glass",
+      "34": "insulation",
+      "35": "windows",
+      "36": "electricity",
+      "37": "floor|floors",
+      "38": "waste",
+      "39": "concrete",
+      "40": "15 years|fifteen years"
+     }
+    }
+   ]
+  }
+ ]
+}
