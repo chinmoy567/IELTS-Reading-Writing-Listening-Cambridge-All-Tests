@@ -1,0 +1,278 @@
+{
+  "title": "Cambridge IELTS 13 Academic Listening Test 2",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test2.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "South City Cycling Club",
+          "text": "<i>Example</i><br>Name of club secretary: Jim <i>Hunter</i><br><br><b>Membership</b><br>• Full membership costs $260; this covers cycling and {1} all over Australia<br>• Recreational membership costs $108<br>• Cost of membership includes the club fee and {2}<br>• The club kit is made by a company called {3}<br><br><b>Training rides</b><br>• Chance to improve cycling skills and fitness<br>• Level B: speed about {4} kph<br>• Weekly sessions<br>– Tuesdays at 5.30 am, meet at the {5}<br>– Thursdays at 5.30 am, meet at the entrance to the {6}<br><br><b>Further information</b><br>• Rides are about an hour and a half<br>• Members often have {7} together afterwards<br>• There is not always a {8} with the group on these rides<br>• Check and print the {9} on the website beforehand<br>• Bikes must have {10}",
+          "answers": {
+            "1": "races",
+            "2": "insurance",
+            "3": "Jerriz",
+            "4": "25|twenty-five|twenty five",
+            "5": "stadium",
+            "6": "park",
+            "7": "coffee",
+            "8": "leader",
+            "9": "route",
+            "10": "lights"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 16,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Information on company volunteering projects",
+          "questions": [
+            {
+              "n": 11,
+              "text": "How much time for volunteering does the company allow per employee?",
+              "options": {
+                "A": "two hours per week",
+                "B": "one day per month",
+                "C": "8 hours per year"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 12,
+              "text": "In feedback almost all employees said that volunteering improved their",
+              "options": {
+                "A": "chances of promotion.",
+                "B": "job satisfaction.",
+                "C": "relationships with colleagues."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 13,
+              "text": "Last year some staff helped unemployed people with their",
+              "options": {
+                "A": "literacy skills.",
+                "B": "job applications.",
+                "C": "communication skills."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 14,
+              "text": "This year the company will start a new volunteering project with a local",
+              "options": {
+                "A": "school.",
+                "B": "park.",
+                "C": "charity."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 15,
+              "text": "Where will the Digital Inclusion Day be held?",
+              "options": {
+                "A": "at the company’s training facility",
+                "B": "at a college",
+                "C": "in a community centre"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 16,
+              "text": "What should staff do if they want to take part in the Digital Inclusion Day?",
+              "options": {
+                "A": "fill in a form",
+                "B": "attend a training workshop",
+                "C": "get permission from their manager"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 17,
+          "to": 18,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "What <b>TWO</b> things are mentioned about the participants on the last Digital Inclusion Day?",
+          "options": {
+            "A": "They were all over 70.",
+            "B": "They never used their computer.",
+            "C": "Their phones were mostly old-fashioned.",
+            "D": "They only used their phones for making calls.",
+            "E": "They initially showed little interest."
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 19,
+          "to": 20,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "What <b>TWO</b> activities on the last Digital Inclusion Day did participants describe as useful?",
+          "options": {
+            "A": "learning to use tablets",
+            "B": "communicating with family",
+            "C": "shopping online",
+            "D": "playing online games",
+            "E": "sending emails"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Planning a presentation on nanotechnology",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Russ says that his difficulty in planning the presentation is due to",
+              "options": {
+                "A": "his lack of knowledge about the topic.",
+                "B": "his uncertainty about what he should try to achieve.",
+                "C": "the short time that he has for preparation."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "Russ and his tutor agree that his approach in the presentation will be",
+              "options": {
+                "A": "to concentrate on how nanotechnology is used in one field.",
+                "B": "to follow the chronological development of nanotechnology.",
+                "C": "to show the range of applications of nanotechnology."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "In connection with slides, the tutor advises Russ to",
+              "options": {
+                "A": "talk about things that he can find slides to illustrate.",
+                "B": "look for slides to illustrate the points he makes.",
+                "C": "consider omitting slides altogether."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "They both agree that the best way for Russ to start his presentation is",
+              "options": {
+                "A": "to encourage the audience to talk.",
+                "B": "to explain what Russ intends to do.",
+                "C": "to provide an example."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "What does the tutor advise Russ to do next while preparing his presentation?",
+              "options": {
+                "A": "summarise the main point he wants to make",
+                "B": "read the notes he has already made",
+                "C": "list the topics he wants to cover"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "What comments do the speakers make about each of the following aspects of Russ’s previous presentation?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 26–30.",
+          "title": "Aspects of Russ’s previous presentation",
+          "list": {
+            "A": "lacked a conclusion",
+            "B": "useful in the future",
+            "C": "not enough",
+            "D": "sometimes distracting",
+            "E": "showed originality",
+            "F": "covered a wide range",
+            "G": "not too technical"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "structure"
+            },
+            {
+              "n": 27,
+              "label": "eye contact"
+            },
+            {
+              "n": 28,
+              "label": "body language"
+            },
+            {
+              "n": 29,
+              "label": "choice of words"
+            },
+            {
+              "n": 30,
+              "label": "handouts"
+            }
+          ],
+          "answers": {
+            "26": "A",
+            "27": "C",
+            "28": "D",
+            "29": "G",
+            "30": "B"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Episodic memory",
+          "text": "• the ability to recall details, e.g. the time and {31} of past events<br>• different to semantic memory – the ability to remember general information about the {32}, which does not involve recalling {33} information<br><br><b>Forming episodic memories involves three steps:</b><br><br><b>Encoding</b><br>• involves receiving and processing information<br>• the more {34} given to an event, the more successfully it can be encoded<br>• to remember a {35}, it is useful to have a strategy for encoding such information<br><br><b>Consolidation</b><br>• how memories are strengthened and stored<br>• most effective when memories can be added to a {36} of related information<br>• the {37} of retrieval affects the strength of memories<br><br><b>Retrieval</b><br>• memory retrieval often depends on using a prompt, e.g. the {38} of an object near to the place where you left your car<br><br><b>Episodic memory impairments</b><br>• these affect people with a wide range of medical conditions<br>• games which stimulate the {39} have been found to help people with schizophrenia<br>• children with autism may have difficulty forming episodic memories – possibly because their concept of the {40} may be absent<br>• memory training may help autistic children develop social skills",
+          "answers": {
+            "31": "location",
+            "32": "world",
+            "33": "personal",
+            "34": "attention",
+            "35": "name",
+            "36": "network",
+            "37": "frequency",
+            "38": "colour|color",
+            "39": "brain",
+            "40": "self"
+          }
+        }
+      ]
+    }
+  ]
+}
