@@ -52,3 +52,18 @@ For table-completion questions, put an HTML `<table>` inside the `text` field wi
 - JSON: `cambridge21-test1-listening.json`
 - HTML: `cambridge21-test1-listening.html` (built by the tool)
 - Audio: `audio/test1.mp3`
+
+## Maps, plans and pictures (MANDATORY: never leave them out)
+
+**Problem (found on Cambridge IELTS 16, Tests 1 and 4):** a "Label the map/plan" question (Q15-20) was first built as a bare letter list, so the exam page did not show the map. The player has no image field, and students cannot answer a map question without seeing the map.
+
+**Solution, in this order:**
+1. **Look in the book first.** The map is printed on the question page (the page with "Label the map below"). Use the page image made by `node system/tools/book-ocr.js` (`<scratch>/p-NNN.png`).
+2. **Crop it** from that page image: `node system/tools/crop-image.js <page.png> <map.png> <x> <y> <w> <h>`. Open the cropped PNG and check that every letter, label, key and compass is visible and nothing is cut off.
+3. **Embed it in the JSON** as an inline image in the group's `text` field (the player writes text fields as raw HTML, so the exam stays one self-contained file, no extra files):
+   `"text": "<img src=\"data:image/png;base64,...\" alt=\"<map title>\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;background:#fff\">"`
+   Keep the group as `dnd` with `"list"` = the letters (`"showKeys": false`), the `title` = the map's printed title and `items` = the numbered places. The same applies to any plan, diagram or picture that questions depend on.
+4. **If the book page is missing, unreadable or the picture is cut off, search the web properly** for the same official Cambridge IELTS map (book, test and part number, the printed title and labels), and rebuild it only from that official source. Never invent or redraw a map from guesses. If it still cannot be found, stop and tell the user exactly which test and question is blocked.
+5. Validate, build, open the exam locally (Part 2), confirm the map is visible, and fill all answers to get 40/40. Commit and push after each step.
+
+The map letters are only the answer labels: the picture plus the letters must both be shown.

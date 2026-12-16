@@ -102,3 +102,6 @@ git push
 ## Final report
 
 For each test: built yes/no, verified yes/no, verifier verdict, commit hash, anything doubtful.
+
+## Maps and pictures
+Never leave a map, plan or diagram out. Look in the book page first, crop it, embed it as an inline `<img>` data URI in the group's `text`; if the book does not have it, search the web for the official Cambridge picture and never invent one. Full rules: `system/ai/listening-instructions.md` section "Maps, plans and pictures".

@@ -82,3 +82,6 @@ Report faithfully: failures, skipped steps and doubtful lines are stated as they
 One line per test: built yes/no, audio ok yes/no, validator OK, verifier verdict, local score (x/40), timer works yes/no,
 last commit hash, pushed yes/no. Then everything doubtful (every OCR warning you dismissed, and why), any skipped test,
 and confirm `git status` is clean and nothing is unpushed.
+
+## Maps and pictures
+Never leave a map, plan or diagram out. Look in the book page first, crop it, embed it as an inline `<img>` data URI in the group's `text`; if the book does not have it, search the web for the official Cambridge picture and never invent one. Full rules: `system/ai/listening-instructions.md` section "Maps, plans and pictures".
