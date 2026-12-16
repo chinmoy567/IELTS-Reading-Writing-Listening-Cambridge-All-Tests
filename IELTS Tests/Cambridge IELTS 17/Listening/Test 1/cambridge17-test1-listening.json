@@ -215,7 +215,7 @@
           "type": "dnd",
           "from": 27,
           "to": 30,
-          "instructions": "What opinion do the students give about each of the following modules on their veterinary science course?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to questions 27–30.",
+          "instructions": "What opinion do the students give about each of the following modules on their veterinary science course?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to questions 27–30.<br><b>Opinions</b>",
           "title": "Modules on Veterinary Science course",
           "list": {
             "A": "Tim found this easier than expected.",
