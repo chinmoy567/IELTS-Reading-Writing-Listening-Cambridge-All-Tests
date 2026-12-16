@@ -14,7 +14,7 @@
      "from": 1,
      "to": 5,
      "instructions": "Questions 1–5<br>Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
-     "text": "<table><tr><th>Apartments</th><th>Facilities</th><th>Other Information</th><th>Cost</th></tr><tr><td><b>Rose Garden Apartments</b></td><td>studio flat</td><td><i>Example</i><br>entertainment programme: Greek <u>dancing</u></td><td>£219</td></tr><tr><td><b>Blue Bay Apartments</b></td><td>large salt-water swimming pool</td><td>- just {1} metres from beach<br>- near shops</td><td>£275</td></tr><tr><td><b>{2} Apartments</b></td><td>terrace</td><td>watersports</td><td>£490</td></tr><tr><td><b>The Grand</b></td><td>- Greek paintings<br>- {3}</td><td>- overlooking {4}<br>- near a supermarket and a disco</td><td>{5} £</td></tr></table>",
+     "text": "<table><tr><th>Apartments</th><th>Facilities</th><th>Other Information</th><th>Cost</th></tr><tr><td><b>Rose Garden Apartments</b></td><td>studio flat</td><td><i>Example</i><br>entertainment programme: Greek <u>dancing</u></td><td>£219</td></tr><tr><td><b>Blue Bay Apartments</b></td><td>large salt-water swimming pool</td><td>- just {1} metres from beach<br>- near shops</td><td>£275</td></tr><tr><td><b>{2} Apartments</b></td><td>terrace</td><td>watersports</td><td>£490</td></tr><tr><td><b>The Grand</b></td><td>- Greek paintings<br>- {3}</td><td>- overlooking {4}<br>- near a supermarket and a disco</td><td>£ {5}</td></tr></table>",
      "answers": {
       "1": "300",
       "2": "Sunshade",
@@ -29,7 +29,7 @@
      "to": 10,
      "instructions": "Questions 6–10<br>Complete the table below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
      "title": "GREEK ISLAND HOLIDAYS",
-     "text": "<table><tr><th>Insurance Benefits</th><th>Maximum Amount</th></tr><tr><td>Cancellation</td><td>{6} £</td></tr><tr><td>Hospital</td><td>£600. Additional benefit allows a {7} to travel to resort</td></tr><tr><td>{8} departure</td><td>Up to £1000. Depends on reason</td></tr><tr><td>Personal belongings</td><td>Up to £3000; £500 for one {9}</td></tr><tr><td colspan=\"2\">Name of Assistant Manager: Ben {10}</td></tr><tr><td colspan=\"2\">Direct phone line: 081260 543216</td></tr></table>",
+     "text": "<table><tr><th>Insurance Benefits</th><th>Maximum Amount</th></tr><tr><td>Cancellation</td><td>£ {6}</td></tr><tr><td>Hospital</td><td>£600. Additional benefit allows a {7} to travel to resort</td></tr><tr><td>{8} departure</td><td>Up to £1000. Depends on reason</td></tr><tr><td>Personal belongings</td><td>Up to £3000; £500 for one {9}</td></tr><tr><td colspan=\"2\">Name of Assistant Manager: Ben {10}</td></tr><tr><td colspan=\"2\">Direct phone line: 081260 543216</td></tr></table>",
      "answers": {
       "6": "10,000|10000|£10,000|£10000",
       "7": "relative",
