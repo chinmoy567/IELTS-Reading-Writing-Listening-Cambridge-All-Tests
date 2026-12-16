@@ -160,8 +160,8 @@
      "type": "dnd",
      "from": 25,
      "to": 30,
-     "instructions": "What do the speakers say about each of the following films?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to questions 25–30.",
-     "title": "Comments",
+     "instructions": "What do the speakers say about each of the following films?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to questions 25–30.<br><br><b>Comments</b>",
+     "title": "Films",
      "list": {
       "A": "clearly shows the historical period",
       "B": "contains only parts of the play",
@@ -171,32 +171,6 @@
       "F": "sets the original in a different country",
       "G": "incorporates a variety of art forms"
      },
-     "items": [
-      {
-       "n": 25,
-       "label": "<i>Ran</i>"
-      },
-      {
-       "n": 26,
-       "label": "<i>Much Ado About Nothing</i>"
-      },
-      {
-       "n": 27,
-       "label": "<i>Romeo & Juliet</i>"
-      },
-      {
-       "n": 28,
-       "label": "<i>Hamlet</i>"
-      },
-      {
-       "n": 29,
-       "label": "<i>Prospero’s Books</i>"
-      },
-      {
-       "n": 30,
-       "label": "<i>Looking for Richard</i>"
-      }
-     ],
      "answers": {
       "25": "F",
       "26": "A",
@@ -204,7 +178,8 @@
       "28": "C",
       "29": "G",
       "30": "B"
-     }
+     },
+     "text": "<i>Ran</i> {25}<br><i>Much Ado About Nothing</i> {26}<br><i>Romeo & Juliet</i> {27}<br><i>Hamlet</i> {28}<br><i>Prospero’s Books</i> {29}<br><i>Looking for Richard</i> {30}"
     }
    ]
   },
