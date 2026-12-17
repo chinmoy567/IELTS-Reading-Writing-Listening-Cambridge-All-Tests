@@ -59,7 +59,7 @@
      "instructions": "Write <b>NO MORE THAN THREE WORDS OR A NUMBER</b> for each answer.",
      "text": "<table><tr><th></th><th>Gift for Susan</th><th>Gift for baby</th></tr><tr><td>What will they buy?</td><td>{6}</td><td>{7}</td></tr><tr><td>Where will they buy the gifts?</td><td>{8}</td><td>{9}</td></tr><tr><td>Approximate prices?</td><td>$15</td><td>$ {10}</td></tr></table>",
      "answers": {
-      "6": "chocolates|box of chocolates|a box of chocolates|box chocolates|a box chocolates|a chocolates",
+      "6": "chocolates|box of chocolates|a box of chocolates|a box chocolates",
       "7": "toy|soft toy|a toy|a soft toy|teddy|teddy bear|a teddy|a teddy bear|bear|a bear",
       "8": "market|markets|at the market|at the markets|at market|the market|the markets",
       "9": "market|markets|at the market|at the markets|at market|the market|the markets",
@@ -169,7 +169,7 @@
      "from": 27,
      "to": 30,
      "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
-     "text": "<b>SCHEDULE OF ACTION</b><br>• Read ‘Approaches to Local History’ by John Mervis.<br>• Read {27} by Kate Oakwell.<br>• Make changes and show to {28}.<br>• Do {29} by 29 June.<br>• Laser print before {30}.<br>• Hand in to Faculty Office.",
+     "text": "<b>SCHEDULE OF ACTION</b><br>• Read ‘Approaches to Local History’ by John Mervis.<br>• Read ‘{27}’ by Kate Oakwell.<br>• Make changes and show to {28}.<br>• Do {29} by 29 June.<br>• Laser print before {30}.<br>• Hand in to Faculty Office.",
      "answers": {
       "27": "Sight and Sound",
       "28": "Support Tutor",
