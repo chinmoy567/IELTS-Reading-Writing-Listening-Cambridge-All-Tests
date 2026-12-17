@@ -1,0 +1,278 @@
+{
+ "title": "Cambridge IELTS 5 Academic Listening Test 4",
+ "module": "academic",
+ "durationMinutes": 40,
+ "answerKey": "official",
+ "audio": "audio/test4.mp3",
+ "parts": [
+  {
+   "label": "Part 1",
+   "title": "Host family applicant",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 1,
+     "to": 10,
+     "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR NUMBERS</b> for each answer.",
+     "title": "HOST FAMILY APPLICANT",
+     "text": "<i>Example</i> &nbsp; <i>Answer</i><br>Name: <i>Jenny Chan</i><br><br>Present address: <i>Sea View Guest House,</i> {1}<br>Daytime phone number: <i>2237676</i><br>[NB Best time to contact is {2} ]<br>Age: <i>19</i><br>Intended length of stay: {3}<br>Occupation while in UK: <i>student</i><br>General level of English: {4}<br>Preferred location: <i>in the</i> {5}<br>Special diet: {6}<br>Other requirements: <i>own facilities</i><br><i>own television</i><br>{7}<br><i>to be</i> {8}<br>Maximum price: £ {9} <i>a week</i><br>Preferred starting date: {10}",
+     "answers": {
+      "1": "14 Hill Road",
+      "2": "between 9 and 9.30|9-9.30|9–9.30|between 9 and 9:30",
+      "3": "1 year|one year",
+      "4": "intermediate",
+      "5": "North-West|north west|northwest",
+      "6": "vegetarian",
+      "7": "garden|a garden|real garden|a real garden",
+      "8": "only guest|the only guest",
+      "9": "100",
+      "10": "23rd March|Monday 23rd March"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 2",
+   "title": "Soccer club",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 11,
+     "to": 13,
+     "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "text": "11 The next meeting of the soccer club will be in the {11} in King’s Park on 2 July.<br>12 The first event is a {12}.<br>13 At the final dinner, players receive {13}.",
+     "answers": {
+      "11": "clubhouse",
+      "12": "picnic",
+      "13": "prizes"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 14,
+     "to": 17,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "text": "<table><tr><th>Competition</th><th>Number of Teams</th><th>Games Begin</th><th>Training Session (in King’s Park)</th></tr><tr><td>Junior</td><td>{14}</td><td>8.30 am</td><td>{15}</td></tr><tr><td>Senior</td><td>{16}</td><td>2.00 pm</td><td>{17}</td></tr></table>",
+     "answers": {
+      "14": "10",
+      "15": "Wednesday afternoon|Wednesday afternoons",
+      "16": "4",
+      "17": "Sunday afternoon|Sunday afternoons"
+     }
+    },
+    {
+     "type": "gap",
+     "from": 18,
+     "to": 20,
+     "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+     "text": "<table><tr><th>Name of Office Bearer</th><th>Responsibility</th></tr><tr><td>Robert Young: President</td><td>to manage meetings</td></tr><tr><td>Gina Costello: Treasurer</td><td>to {18}</td></tr><tr><td>David West: Secretary</td><td>to {19}</td></tr><tr><td>Jason Dokic: Head Coach</td><td>to {20}</td></tr></table>",
+     "answers": {
+      "18": "collect fees|collect the fees|collect money|collect the money",
+      "19": "send newsletter|send newsletters|send the newsletter|send the newsletters|send out newsletter|send out newsletters|send out the newsletter|send out the newsletters",
+      "20": "supervise teams|supervise the teams"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 3",
+   "title": "Box Telecom",
+   "groups": [
+    {
+     "type": "gap",
+     "from": 21,
+     "to": 24,
+     "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+     "title": "Box Telecom",
+     "text": "<b>Problems:</b> been affected by<br>• drop in {21}<br>• growing {22}<br>• delays due to a strike<br><b>Causes of problems:</b><br>• high {23}<br>• lack of good {24}",
+     "answers": {
+      "21": "sales",
+      "22": "competition",
+      "23": "interest rates|rates of interest",
+      "24": "training"
+     }
+    },
+    {
+     "type": "mc",
+     "from": 25,
+     "to": 27,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 25,
+       "text": "What does Karin think the company will do?",
+       "options": {
+        "A": "look for private investors",
+        "B": "accept a takeover offer",
+        "C": "issue some new shares"
+       },
+       "answer": "A"
+      },
+      {
+       "n": 26,
+       "text": "How does the tutor suggest the company can recover?",
+       "options": {
+        "A": "by appointing a new managing director",
+        "B": "by changing the way it is organised",
+        "C": "by closing some of its retail outlets"
+       },
+       "answer": "B"
+      },
+      {
+       "n": 27,
+       "text": "The tutor wants Jason and Karin to produce a report which",
+       "options": {
+        "A": "offers solutions to Box Telecom’s problems.",
+        "B": "analyses the UK market.",
+        "C": "compares different companies."
+       },
+       "answer": "A"
+      }
+     ]
+    },
+    {
+     "type": "dnd",
+     "from": 28,
+     "to": 30,
+     "instructions": "Which opinion does each person express about Box Telecom?<br>Choose your answers from the box and write the letters <b>A–F</b> next to questions 28–30.",
+     "list": {
+      "A": "its workers are motivated",
+      "B": "it has too little investment",
+      "C": "it will overcome its problems",
+      "D": "its marketing campaign needs improvement",
+      "E": "it is old-fashioned",
+      "F": "it has strong managers"
+     },
+     "items": [
+      {
+       "n": 28,
+       "label": "Karin"
+      },
+      {
+       "n": 29,
+       "label": "Jason"
+      },
+      {
+       "n": 30,
+       "label": "the tutor"
+      }
+     ],
+     "answers": {
+      "28": "C",
+      "29": "B",
+      "30": "D"
+     }
+    }
+   ]
+  },
+  {
+   "label": "Part 4",
+   "title": "Library induction",
+   "groups": [
+    {
+     "type": "mc",
+     "from": 31,
+     "to": 36,
+     "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "During the first week of term, students are invited to",
+       "options": {
+        "A": "be shown round the library by the librarian.",
+        "B": "listen to descriptions of library resources.",
+        "C": "do an intensive course in the computer centre."
+       },
+       "answer": "B"
+      },
+      {
+       "n": 32,
+       "text": "The speaker warns the students that",
+       "options": {
+        "A": "internet materials can be unreliable.",
+        "B": "downloaded information must be acknowledged.",
+        "C": "computer access may be limited at times."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 33,
+       "text": "The library is acquiring more CDs as a resource because",
+       "options": {
+        "A": "they are a cheap source of information.",
+        "B": "they take up very little space.",
+        "C": "they are more up to date than the reference books."
+       },
+       "answer": "A"
+      },
+      {
+       "n": 34,
+       "text": "Students are encouraged to use journals online because",
+       "options": {
+        "A": "the articles do not need to be returned to the shelves.",
+        "B": "reading online is cheaper than photocopying articles.",
+        "C": "the stock of printed articles is to be reduced."
+       },
+       "answer": "C"
+      },
+      {
+       "n": 35,
+       "text": "Why might some students continue to use reference books?",
+       "options": {
+        "A": "they can be taken away from the library",
+        "B": "they provide information unavailable elsewhere",
+        "C": "they can be borrowed for an extended loan period"
+       },
+       "answer": "A"
+      },
+      {
+       "n": 36,
+       "text": "What is the responsibility of the Training Supervisor?",
+       "options": {
+        "A": "to supervise and support library staff",
+        "B": "to provide orientation to the library facilities",
+        "C": "to identify needs and inform section managers"
+       },
+       "answer": "B"
+      }
+     ]
+    },
+    {
+     "type": "classify",
+     "from": 37,
+     "to": 40,
+     "instructions": "Which section of the university will help postgraduate students with their dissertations in the following ways?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to questions 37–40.",
+     "list": {
+      "A": "the postgraduate’s own department or tutor",
+      "B": "library staff",
+      "C": "another section of the university"
+     },
+     "items": [
+      {
+       "n": 37,
+       "label": "training in specialised computer programs"
+      },
+      {
+       "n": 38,
+       "label": "advising on bibliography presentation"
+      },
+      {
+       "n": 39,
+       "label": "checking the draft of the dissertation"
+      },
+      {
+       "n": 40,
+       "label": "providing language support"
+      }
+     ],
+     "answers": {
+      "37": "B",
+      "38": "A",
+      "39": "B",
+      "40": "C"
+     }
+    }
+   ]
+  }
+ ]
+}
