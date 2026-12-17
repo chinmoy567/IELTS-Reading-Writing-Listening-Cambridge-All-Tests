@@ -1,0 +1,263 @@
+{
+  "title": "Cambridge IELTS 02 Academic Listening Test 2",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test2.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Insurance Application Form",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 1,
+          "to": 2,
+          "instructions": "Circle the correct letters <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 1,
+              "text": "Gavin's apartment is located on the ______.",
+              "options": {
+                "A": "ground floor.",
+                "B": "second floor.",
+                "C": "third floor."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 2,
+              "text": "The monthly rent for Gavin's apartment is ______.",
+              "options": {
+                "A": "$615.",
+                "B": "$650.",
+                "C": "$655."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 3,
+          "to": 6,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th>ITEM</th><th>VALUE</th></tr><tr><td>{3}</td><td>$450</td></tr><tr><td>{4}</td><td>$1,150</td></tr><tr><td>Watches</td><td>$2,000</td></tr><tr><td>CDs and {5}</td><td>$400</td></tr><tr><td>Total annual <b>cost</b> of insurance</td><td>{6} $</td></tr></table>",
+          "answers": {
+            "3": "fridge|refrigerator|a fridge|a refrigerator",
+            "4": "stereo|stereo system|a stereo|a stereo system",
+            "5": "books",
+            "6": "184|$184|184 dollars|184$|dollars 184"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 7,
+          "to": 10,
+          "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "INSURANCE APPLICATION FORM",
+          "text": "<table><tr><td>Name:</td><td><i>Mr Gavin</i> {7}</td></tr><tr><td>Address:</td><td>{8} <i>Biggins Street</i><br>{9}</td></tr><tr><td>Date of Birth:</td><td><i>12th November</i> 1980</td></tr><tr><td>Telephone:</td><td><i>Home: 9872 4855</i></td></tr><tr><td>Nationality:</td><td>{10}</td></tr></table>",
+          "answers": {
+            "7": "Murray",
+            "8": "16C|16 C",
+            "9": "South Hills",
+            "10": "English|British"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "House Rules",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 11,
+          "instructions": "Circle the correct letter <b>A – D</b>.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "Smith House was originally built as ______",
+              "options": {
+                "A": "a residential college.",
+                "B": "a family house.",
+                "C": "a university.",
+                "D": "an office block."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 12,
+          "to": 14,
+          "instructions": "Complete the explanation of the room number.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "ROOM NUMBER: N 2 34",
+          "text": "<table><tr><td>{12} wing ←</td><td><b>N &nbsp; 2 &nbsp; 34</b></td><td>→ personal {14}</td></tr><tr><td></td><td>↓<br>{13}</td><td></td></tr></table>",
+          "answers": {
+            "12": "north|N",
+            "13": "floor|floor number|2nd floor|second floor|2nd floor number|second floor number",
+            "14": "room|room number"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 15,
+          "to": 17,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "• Students need a front door key between {15} AND<br>• In an emergency, students should use {16}<br>• Fees also cover some {17} charges.",
+          "answers": {
+            "15": "8 pm|8pm|8 p.m.|8 pm and 7 am|8pm and 7am|8 pm and 7am|8pm and 7 am|8 pm AND 7 am",
+            "16": "fire doors|emergency doors|the fire doors|the emergency doors",
+            "17": "laundry|washing"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 18,
+          "to": 20,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "HOUSE RULES",
+          "text": "• No noise after 9 pm.<br>• Smoking only allowed on {18}<br>• No changes can be made to {19}<br><i>If you have any questions, ask the</i> {20}",
+          "answers": {
+            "18": "balconies|the balconies|balconys|the balconys",
+            "19": "meal times|mealtimes",
+            "20": "floor senior|floor seniors|elected floor senior|elected floor seniors|the floor senior|the floor seniors|the elected floor senior|the elected floor seniors"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Media in the Classroom",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th>Forms of media</th><th>Examples</th></tr><tr><td>Print</td><td>• books<br>• {21}</td></tr><tr><td>Pictures</td><td>• {22}</td></tr><tr><td>Audio (listening)</td><td>• CDs<br>• {23}</td></tr><tr><td>Audio-visual</td><td>• film<br>• {24}<br>• videos</td></tr><tr><td>Electronic</td><td>{25}</td></tr></table>",
+          "answers": {
+            "21": "newspaper|newspapers",
+            "22": "map|maps",
+            "23": "radio|radios",
+            "24": "television|TV",
+            "25": "computer|computers"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "Write the appropriate letters <b>A – C</b> against questions 26 – 30.",
+          "title": "According to the speakers, in which situation are the following media most useful?",
+          "list": {
+            "A": "individual children",
+            "B": "five or six children",
+            "C": "whole class"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "tapes"
+            },
+            {
+              "n": 27,
+              "label": "computers"
+            },
+            {
+              "n": 28,
+              "label": "videos"
+            },
+            {
+              "n": 29,
+              "label": "books"
+            },
+            {
+              "n": 30,
+              "label": "wall maps"
+            }
+          ],
+          "answers": {
+            "26": "B",
+            "27": "B",
+            "28": "C",
+            "29": "A",
+            "30": "B"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Agriculture",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 31,
+          "instructions": "Circle the correct letter <b>A – D</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "What percentage of the workforce were employed in agriculture in the mid 1900s?",
+              "options": {
+                "A": "30%",
+                "B": "10%",
+                "C": "20%",
+                "D": "50%"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 32,
+          "to": 33,
+          "instructions": "Complete the notes below:<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "Three factors contributing to the efficiency of the agricultural sector are...<br>• 50 – 60 years of intelligent state support<br>• the quality of {32} among those employed<br>• the farmers' investment in {33}",
+          "answers": {
+            "32": "training",
+            "33": "technology|teknology|tecknology"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 34,
+          "to": 39,
+          "instructions": "Complete the table below:<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th>Region</th><th>North</th><th>East</th><th>West</th></tr><tr><td><b>Land</b></td><td>hilly with thin soil</td><td>flat with {36}</td><td>rich soil</td></tr><tr><td><b>Climate</b></td><td>{34}</td><td>mixed</td><td>{38}</td></tr><tr><td><b>Farm type</b></td><td>small, family-run</td><td>commercial</td><td>average size {39} hectares</td></tr><tr><td><b>Produce</b></td><td>{35}</td><td>cereals and {37}</td><td>milk, cheese and meat</td></tr></table>",
+          "answers": {
+            "34": "cool and wet|cool wet|cool & wet|cool, wet",
+            "35": "wool and timber|wool timber|wool & timber|wool, timber",
+            "36": "fertile soil|fertile soils|fertile land|fertile earth|fertile ground",
+            "37": "vegetables|vegs|high quality vegetables|high quality vegs|high-quality vegetables|high-quality vegs",
+            "38": "warm and wet|warm wet|warm & wet|warm, wet",
+            "39": "800|eight hundred"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 40,
+          "to": 40,
+          "instructions": "Circle the correct letter <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 40,
+              "text": "Farmers have a strong sense of solidarity because ______",
+              "options": {
+                "A": "the media supports them.",
+                "B": "they have a strong Union.",
+                "C": "they have countrywide interests."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
