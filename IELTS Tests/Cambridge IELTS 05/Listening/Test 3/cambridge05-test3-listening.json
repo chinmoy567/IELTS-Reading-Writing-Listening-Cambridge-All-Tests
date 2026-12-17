@@ -15,7 +15,7 @@
      "to": 10,
      "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
      "title": "MINTONS CAR MART – Customer Enquiry",
-     "text": "<i>Example</i> &nbsp; <i>Answer</i><br><b>Make:</b> <i>Lida</i><br><br><b>Engine size:</b> {1}<br><b>Model:</b> Max<br><b>Type of gears:</b> {2}<br><b>Preferred colour:</b> {3} blue<br><br><b>FINANCE</b><br><b>Customer wishes to arrange</b> {4}<br><b>Part exchange?</b> yes<br><br><b>PERSONAL DETAILS</b><br><b>Name:</b> Wendy {5}<br><b>Title:</b> {6}<br><b>Address:</b> 20, Green Banks<br>{7}<br>Hampshire<br><b>Postcode:</b> GU8 9EW<br><b>Contact number:</b> {8} (for only) 0798 257643<br><br><b>CURRENT CAR</b><br><b>Make:</b> Conti<br><b>Model:</b> Name: {9}<br>Year: 1994<br><b>Mileage:</b> maximum 70,000<br><b>Colour:</b> metallic grey<br><b>Condition:</b> {10}",
+     "text": "<i>Example</i> &nbsp; <i>Answer</i><br><b>Make:</b> <i>Lida</i><br><br><b>Engine size:</b> {1}<br><b>Model:</b> Max<br><b>Type of gears:</b> {2}<br><b>Preferred colour:</b> {3} blue<br><br><b>FINANCE</b><br><b>Customer wishes to arrange</b> {4}<br><b>Part exchange?</b> yes<br><br><b>PERSONAL DETAILS</b><br><b>Name:</b> Wendy {5}<br><b>Title:</b> {6}<br><b>Address:</b> 20, Green Banks<br>{7}<br>Hampshire<br><b>Postcode:</b> GU8 9EW<br><b>Contact number:</b> (for {8} only) 0798 257643<br><br><b>CURRENT CAR</b><br><b>Make:</b> Conti<br><b>Model:</b> Name: {9}<br>Year: 1994<br><b>Mileage:</b> maximum 70,000<br><b>Colour:</b> metallic grey<br><b>Condition:</b> {10}",
      "answers": {
       "1": "1.4 litres|1.4 liters",
       "2": "automatic",
