@@ -1,0 +1,354 @@
+{
+  "title": "Cambridge IELTS 4 Academic Listening Test 3",
+  "module": "academic",
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 4,
+          "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR NUMBERS</b> for each answer.",
+          "title": "Accommodation Request Form",
+          "text": "<i>Example</i> &nbsp; Name: &nbsp; <b>Sara Lim</b><br><br>Age: 23<br><br>Length of time in Australia: {1}<br><br>Present address: Flat 1,<br>539, {2} Road<br>Canterbury 2036<br><br>Present course: {3} English<br><br>Accommodation required from: {4} 7<sup>th</sup> September",
+          "answers": {
+            "1": "1-1/2 years|1 1/2 years|one and a half years|1.5 years|1½ years",
+            "2": "Forest|Forrest",
+            "3": "Academic",
+            "4": "Thursday"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 5,
+          "to": 7,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 5,
+              "text": "Sara requires a",
+              "options": {
+                "A": "single room.",
+                "B": "twin room.",
+                "C": "triple room."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 6,
+              "text": "She would prefer to live with a",
+              "options": {
+                "A": "family.",
+                "B": "single person.",
+                "C": "couple."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 7,
+              "text": "She would like to live in a",
+              "options": {
+                "A": "flat.",
+                "B": "house.",
+                "C": "studio apartment."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 8,
+          "to": 10,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN ONE WORD</b> for each answer.",
+          "text": "<b>8</b> The {8} will be $320.<br><br><b>9</b> She needs to pay the rent by cash or cheque on a {9} basis.<br><br><b>10</b> She needs to pay her part of the {10} bill.",
+          "answers": {
+            "8": "deposit",
+            "9": "monthly",
+            "10": "telephone|phone"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 14,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "When is this year’s festival being held?",
+              "options": {
+                "A": "1–13 January",
+                "B": "5–17 January",
+                "C": "25–31 January"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 12,
+              "text": "What will the reviewer concentrate on today?",
+              "options": {
+                "A": "theatre",
+                "B": "dance",
+                "C": "exhibitions"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 13,
+              "text": "How many circuses are there in the festival?",
+              "options": {
+                "A": "one",
+                "B": "two",
+                "C": "several"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 14,
+              "text": "Where does Circus Romano perform?",
+              "options": {
+                "A": "in a theatre",
+                "B": "in a tent",
+                "C": "in a stadium"
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 15,
+          "to": 20,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th></th><th>Where</th><th>Type of performance</th><th>Highlights</th><th>Type of audience</th></tr><tr><td><b>Circus Romano</b></td><td></td><td>Clowns and acrobats</td><td>Music and {15}</td><td>{16}</td></tr><tr><td><b>Circus Electrica</b></td><td>{17}</td><td>Dancers and magicians</td><td>Aerial displays</td><td>{18}</td></tr><tr><td><b>Mekong Water Puppets</b></td><td>{19}</td><td>Puppets</td><td>Seeing the puppeteers at the end</td><td>{20}</td></tr></table>",
+          "answers": {
+            "15": "lighting|lights|light",
+            "16": "adult|adults",
+            "17": "Studio Theatre|the Studio Theatre|at the Studio Theatre|Studio Theater|the Studio Theater|at the Studio Theater|at Studio Theatre|at Studio Theater",
+            "18": "the whole family|all the family|families|whole family",
+            "19": "City Gardens|the City Gardens|in City Gardens|in the City Gardens|outdoors",
+            "20": "young children|younger children|children"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "The man wants information on courses for",
+              "options": {
+                "A": "people going back to college.",
+                "B": "postgraduate students.",
+                "C": "business executives."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "The ‘Study for Success’ seminar lasts for",
+              "options": {
+                "A": "one day.",
+                "B": "two days.",
+                "C": "three days."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "In the seminar the work on writing aims to improve",
+              "options": {
+                "A": "confidence.",
+                "B": "speed.",
+                "C": "clarity."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "Reading sessions help students to read",
+              "options": {
+                "A": "analytically.",
+                "B": "as fast as possible.",
+                "C": "thoroughly."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "The seminar tries to",
+              "options": {
+                "A": "prepare learners physically.",
+                "B": "encourage interest in learning.",
+                "C": "develop literacy skills."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 26,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 26,
+              "text": "A key component of the course is learning how to",
+              "options": {
+                "A": "use time effectively.",
+                "B": "stay healthy.",
+                "C": "select appropriate materials."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 27,
+              "text": "Students who want to do the ‘Study for Success’ seminar should",
+              "options": {
+                "A": "register with the Faculty Office.",
+                "B": "contact their Course Convenor.",
+                "C": "reserve a place in advance."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 28,
+              "text": "The ‘Learning Skills for University Study’ course takes place on",
+              "options": {
+                "A": "Monday, Wednesday and Friday.",
+                "B": "Monday, Tuesday and Wednesday.",
+                "C": "Monday, Thursday and Friday."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 29,
+              "text": "A feature of this course is",
+              "options": {
+                "A": "a physical training component.",
+                "B": "advice on coping with stress.",
+                "C": "a detailed weekly planner."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 30,
+              "text": "The man chooses the ‘Study for Success’ seminar because",
+              "options": {
+                "A": "he is over forty.",
+                "B": "he wants to start at the beginning.",
+                "C": "he seeks to revise his skills."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 32,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "New Union Building",
+          "text": "<b>Procedures to establish student opinion:</b><br>• students were asked to give written suggestions on the building’s design<br>• these points informed the design of a {31}<br>&nbsp;&nbsp;(there were {32} respondents)<br>• results collated and report produced by Union Committee",
+          "answers": {
+            "31": "questionnaire",
+            "32": "approximately 2,000|about 2,000|approximately 2000|about 2000"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 37,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "CHOICE OF SITE",
+          "text": "<table><tr><th></th><th>Site One</th><th>Site Two</th><th>Site Three</th></tr><tr><td><b>Location</b></td><td>City centre near Faculty of {33}</td><td>Outskirts near park</td><td>Out of town near the {34}</td></tr><tr><td><b>Advantages and/or disadvantages</b></td><td>Problems with {35}</td><td>Close to {36}</td><td>Access to living quarters. Larger site, so more {37}</td></tr></table>",
+          "answers": {
+            "33": "Education",
+            "34": "halls of residence|living quarters",
+            "35": "traffic and parking|traffic, parking|traffic|parking",
+            "36": "lecture rooms|lecture halls|lecture theatres|lecture theaters",
+            "37": "choice of facilities|room for facilities|facilities"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 38,
+          "to": 38,
+          "instructions": "Choose <b>TWO</b> letters <b>A–G</b>.",
+          "text": "Which <b>TWO</b> facilities did the students request in the new Union building?",
+          "options": {
+            "A": "a library",
+            "B": "a games room",
+            "C": "a student health centre",
+            "D": "a mini fitness centre",
+            "E": "a large swimming pool",
+            "F": "a travel agency",
+            "G": "a lecture theatre"
+          },
+          "answers": [
+            "D",
+            "F"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 39,
+          "to": 39,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 39,
+              "text": "Which argument was used <b>AGAINST</b> having a drama theatre?",
+              "options": {
+                "A": "It would be expensive and no students would use it.",
+                "B": "It would be a poor use of resources because only a minority would use it.",
+                "C": "It could not accommodate large productions of plays."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 40,
+          "to": 40,
+          "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+          "text": "Which <b>TWO</b> security measures have been requested?",
+          "options": {
+            "A": "closed-circuit TV",
+            "B": "show Union Card on entering the building",
+            "C": "show Union Card when asked",
+            "D": "spot searches of bags",
+            "E": "permanent Security Office on site"
+          },
+          "answers": [
+            "A",
+            "C"
+          ]
+        }
+      ]
+    }
+  ]
+}
