@@ -1,0 +1,258 @@
+{
+  "title": "Cambridge IELTS 4 Academic Listening Test 4",
+  "module": "academic",
+  "answerKey": "official",
+  "audio": "audio/test4.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 1,
+          "to": 10,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "GOODBYE PARTY FOR JOHN",
+          "text": "<i>Example</i> &nbsp; Date: &nbsp; <b>22nd December</b><br><br>Venue: {1}<br><br><b><i>Invitations (Tony)</i></b><br>Who to invite:<br>&nbsp;&nbsp;– John and his wife<br>&nbsp;&nbsp;– Director<br>&nbsp;&nbsp;– the {2}<br>&nbsp;&nbsp;– all the teachers<br>&nbsp;&nbsp;– all the {3}<br>Date for sending invitations: {4}<br><br><b><i>Present (Lisa)</i></b><br>Collect money during the {5}<br>Suggested amount per person: $ {6}<br>Check prices for:<br>&nbsp;&nbsp;– CD players<br>&nbsp;&nbsp;– {7}<br>&nbsp;&nbsp;– coffee maker<br>Ask guests to bring:<br>&nbsp;&nbsp;– snacks<br>&nbsp;&nbsp;– {8}<br>&nbsp;&nbsp;– {9}<br>Ask student representative to prepare a {10}",
+          "answers": {
+            "1": "College Dining Room",
+            "2": "office staff",
+            "3": "students",
+            "4": "10th December|10 December|December 10th",
+            "5": "coffee break|coffee breaks",
+            "6": "6",
+            "7": "set of dictionaries|dictionaries|a good dictionary",
+            "8": "tapes",
+            "9": "photos|photographs",
+            "10": "speech"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 11,
+          "to": 15,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "To find out how much holidays cost, you should press button",
+              "options": {
+                "A": "one.",
+                "B": "two.",
+                "C": "three."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 12,
+              "text": "Travelite currently offer walking holidays",
+              "options": {
+                "A": "only in Western Europe.",
+                "B": "all over Europe.",
+                "C": "outside Europe."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 13,
+              "text": "The walks offered by Travelite",
+              "options": {
+                "A": "cater for a range of walking abilities.",
+                "B": "are planned by guides from the local area.",
+                "C": "are for people with good fitness levels."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 14,
+              "text": "On Travelite holidays, people holidaying alone pay",
+              "options": {
+                "A": "the same as other clients.",
+                "B": "only a little more than other clients.",
+                "C": "extra only if they stay in a large room."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 15,
+              "text": "Entertainment is provided",
+              "options": {
+                "A": "when guests request it.",
+                "B": "most nights.",
+                "C": "every night."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 16,
+          "to": 20,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "text": "<table><tr><th>Length of holiday</th><th>Cost per person (including all accommodation costs)</th><th>Special offers included in price</th></tr><tr><td>3 days</td><td>$ {16}</td><td>Pick up from the {17}</td></tr><tr><td>7 days</td><td>$350</td><td>As above plus<br>• book of {18}<br>• maps</td></tr><tr><td>14 days</td><td>$ {19}</td><td>As above plus membership of a {20}</td></tr></table>",
+          "answers": {
+            "16": "180",
+            "17": "nearest station",
+            "18": "local history",
+            "19": "690",
+            "20": "walking club|local walking club"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "text": "<table><tr><th>Experiment number</th><th>Equipment</th><th>Purpose</th></tr><tr><td><b>Experiment 1</b></td><td>{21} and a table</td><td>To show how things move on a cushion of air</td></tr><tr><td><b>Experiment 2</b></td><td>Lots of paperclips</td><td>To show why we need standard {22}</td></tr><tr><td><b>Experiment 3</b></td><td>{23} and a jar of water</td><td>To show how {24} grow</td></tr><tr><td><b>Experiment 4</b></td><td>Cardboard, coloured pens and a {25}</td><td>To teach children about how {26} is made up</td></tr><tr><td><b>Experiment 5</b></td><td>A drill, an old record, a pin/needle, paper, a bolt</td><td>To make a record player in order to learn about recording sound</td></tr></table>",
+          "answers": {
+            "21": "20 balloons|twenty balloons",
+            "22": "units of measurement|measurements|measurement units",
+            "23": "rock salt|salt",
+            "24": "crystals",
+            "25": "string|pieces of string",
+            "26": "ordinary light|white light|light"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "What problems do the speakers identify for each experiment?<br>Choose your answers from the box and write the letters <b>A–H</b> next to questions 27–30.<br><br><i>Example</i> &nbsp; Experiment 4: <b>F</b>",
+          "title": "Problems",
+          "list": {
+            "A": "too messy",
+            "B": "too boring",
+            "C": "too difficult",
+            "D": "too much equipment",
+            "E": "too long",
+            "F": "too easy",
+            "G": "too noisy",
+            "H": "too dangerous"
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "Experiment 1"
+            },
+            {
+              "n": 28,
+              "label": "Experiment 2"
+            },
+            {
+              "n": 29,
+              "label": "Experiment 3"
+            },
+            {
+              "n": 30,
+              "label": "Experiment 5"
+            }
+          ],
+          "answers": {
+            "27": "H",
+            "28": "B",
+            "29": "E",
+            "30": "C"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 34,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Sharks in Australia",
+          "text": "<b>Length</b> &nbsp; largest caught: 16 metres<br><b>Weight</b> &nbsp; heaviest: {31} kg<br><b>Skeleton</b> &nbsp; cartilage<br><b>Skin texture</b> &nbsp; rough barbs<br><b>Swimming aids</b> &nbsp; fins and {32}<br><b>Food</b> &nbsp; gathered from the ocean {33}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sharks locate food by using their {34}",
+          "answers": {
+            "31": "795",
+            "32": "tail",
+            "33": "floor|bed|bottom",
+            "34": "sense of smell"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 35,
+          "to": 38,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 35,
+              "text": "Shark meshing uses nets laid",
+              "options": {
+                "A": "along the coastline.",
+                "B": "at an angle to the beach.",
+                "C": "from the beach to the sea."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 36,
+              "text": "Other places that have taken up shark meshing include",
+              "options": {
+                "A": "South Africa.",
+                "B": "New Zealand.",
+                "C": "Tahiti."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 37,
+              "text": "The average number of sharks caught in nets each year is",
+              "options": {
+                "A": "15.",
+                "B": "150.",
+                "C": "1,500."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 38,
+              "text": "Most sharks are caught in",
+              "options": {
+                "A": "spring.",
+                "B": "summer",
+                "C": "winter."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 39,
+          "to": 40,
+          "instructions": "Choose <b>TWO</b> letters <b>A–G</b>.",
+          "text": "Which <b>TWO</b> factors reduce the benefits of shark nets?",
+          "options": {
+            "A": "nets wrongly positioned",
+            "B": "strong waves and currents",
+            "C": "too many fish",
+            "D": "sharks eat holes in nets",
+            "E": "moving sands",
+            "F": "nets too short",
+            "G": "holes in nets scare sharks"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}
