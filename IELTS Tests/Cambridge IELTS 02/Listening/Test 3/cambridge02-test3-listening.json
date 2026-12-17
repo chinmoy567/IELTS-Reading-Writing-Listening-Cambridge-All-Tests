@@ -1,0 +1,407 @@
+{
+  "title": "Cambridge IELTS 02 Academic Listening Test 3",
+  "module": "academic",
+  "durationMinutes": 30,
+  "answerKey": "official",
+  "audio": "audio/test3.mp3",
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "Television Survey",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 1,
+          "to": 4,
+          "instructions": "Circle the correct letters <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 1,
+              "text": "The respondent works on ______",
+              "options": {
+                "A": "the professions.",
+                "B": "business.",
+                "C": "other."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 2,
+              "text": "The respondent has a salary of ______",
+              "options": {
+                "A": "0 – £15,000 a year.",
+                "B": "£15,000 – £35,000 a year.",
+                "C": "over £35,000 a year."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 3,
+              "text": "The respondent watches TV for ______",
+              "options": {
+                "A": "relaxation.",
+                "B": "entertainment.",
+                "C": "information."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 4,
+              "text": "Every day the respondent watches TV for ______",
+              "options": {
+                "A": "30 minutes – 1 hour.",
+                "B": "1 hour – 2 hours.",
+                "C": "more than 2 hours."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 5,
+          "to": 5,
+          "instructions": "Choose <b>TWO</b> letters <b>A – E</b>.",
+          "text": "5. The respondent mainly watches TV ______",
+          "options": {
+            "A": "in the early morning.",
+            "B": "around midday.",
+            "C": "in the afternoon.",
+            "D": "in the early evening.",
+            "E": "at night."
+          },
+          "answers": [
+            "A",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 6,
+          "to": 6,
+          "instructions": "Choose <b>TWO</b> letters <b>A – E</b>.",
+          "text": "6. On the new channel, the respondent would like to see more ______",
+          "options": {
+            "A": "children's programmes.",
+            "B": "documentaries.",
+            "C": "local service programmes.",
+            "D": "travel programmes.",
+            "E": "health programmes."
+          },
+          "answers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 7,
+          "to": 7,
+          "instructions": "Choose <b>TWO</b> letters <b>A – E</b>.",
+          "text": "7. The respondent would advise the new channel to ______",
+          "options": {
+            "A": "spend more money on drama.",
+            "B": "train their broadcasters to higher standards.",
+            "C": "improve sound quality.",
+            "D": "broadcast interviews with famous people.",
+            "E": "talk more to customers."
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 8,
+          "to": 10,
+          "instructions": "Circle the correct letters <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 8,
+              "text": "The respondent feels that adverts should occur every ______",
+              "options": {
+                "A": "10 minutes.",
+                "B": "15 minutes.",
+                "C": "20 minutes."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 9,
+              "text": "The respondent would like to attend special special promotions if ______",
+              "options": {
+                "A": "expenses are paid.",
+                "B": "he is invited specially.",
+                "C": "they are held locally."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 10,
+              "text": "The respondent would like to receive ______",
+              "options": {
+                "A": "no mail.",
+                "B": "requested mail.",
+                "C": "all mail."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "The Union",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 11,
+          "to": 14,
+          "instructions": "Circle <b>FOUR</b> letters <b>A – G</b>.",
+          "text": "Which <b>FOUR</b> activities of the Union are mentioned by the speaker?",
+          "options": {
+            "A": "raising money for good causes",
+            "B": "political campaigning",
+            "C": "running a newsagent's",
+            "D": "running a supermarket",
+            "E": "providing cheap tickets",
+            "F": "helping with accommodation",
+            "G": "providing catering services"
+          },
+          "answers": [
+            "A",
+            "C",
+            "E",
+            "G"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 15,
+          "to": 16,
+          "instructions": "Circle <b>TWO</b> letters <b>A – E</b>.",
+          "text": "Which <b>TWO</b> of the following can you get advice about from the Union?",
+          "options": {
+            "A": "immigration",
+            "B": "grants",
+            "C": "medical problems",
+            "D": "personal problems",
+            "E": "legal matters"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 17,
+          "to": 20,
+          "instructions": "Write the appropriate letters <b>A – C</b> against Questions 17 – 20.",
+          "title": "What are the locations of the following places in Radford?",
+          "list": {
+            "A": "part of the Metro Tower building",
+            "B": "in the main square in the centre of the town",
+            "C": "some distance from the centre of the town"
+          },
+          "items": [
+            {
+              "n": 17,
+              "label": "The hi-tech fitness centre"
+            },
+            {
+              "n": 18,
+              "label": "the ice rink"
+            },
+            {
+              "n": 19,
+              "label": "the new cinema"
+            },
+            {
+              "n": 20,
+              "label": "the Theatre Royal"
+            }
+          ],
+          "answers": {
+            "17": "C",
+            "18": "A",
+            "19": "A",
+            "20": "B"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 3",
+      "title": "Dissertation",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 23,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> or <b>A NUMBER</b> for each answer.",
+          "title": "DISSERTATION INFORMATION",
+          "text": "Hand-in date: {21}<br>Length: {22} words<br>Extra programme offered on: {23}",
+          "answers": {
+            "21": "21 May|21st May|May 21|May 21st|the 21st of May|21st of May",
+            "22": "18,000 to 20,000|18,000 - 20,000|18,000-20,000|18,000 – 20,000|18000 to 20000|18000-20000|18 000 to 20 000|eighteen thousand to twenty thousand",
+            "23": "research methods"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 26,
+          "instructions": "Complete the table below.",
+          "title": "DISSERTATION TIMETABLE",
+          "text": "<table><tr><th>Date</th><th>Action</th></tr><tr><td><i>31 January</i></td><td><i>Basic bibliography</i></td></tr><tr><td><i>7 February</i></td><td>{24}</td></tr><tr><td><i>February-March</i></td><td>{25}</td></tr><tr><td>{26}</td><td><i>Write up work</i></td></tr><tr><td><i>21 May</i></td><td><i>Hand in work</i></td></tr></table>",
+          "answers": {
+            "24": "plan|draft plan",
+            "25": "research|do research|carry out research|conduct research|doing research|carrying out research|conducting research",
+            "26": "March to May|March - May|March-May|March – May|March May"
+          }
+        },
+        {
+          "type": "classify",
+          "from": 27,
+          "to": 30,
+          "instructions": "What is Dr Simon's opinion on the following points?<br><i>Tick column A if he is in favour<br>Tick column B if he has no strong opinion either way<br>Tick column C if he is against</i>",
+          "list": {
+            "A": "in favour",
+            "B": "no strong opinion either way",
+            "C": "against"
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "Buying a computer"
+            },
+            {
+              "n": 28,
+              "label": "Reading previous year's dissertations"
+            },
+            {
+              "n": 29,
+              "label": "Using questionnaires as main research instrument"
+            },
+            {
+              "n": 30,
+              "label": "Interviewing tutors"
+            }
+          ],
+          "answers": {
+            "27": "A",
+            "28": "A",
+            "29": "C",
+            "30": "B"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Part 4",
+      "title": "Water in Australia",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 37,
+          "instructions": "Circle the correct letters <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "The driest continents is ______",
+              "options": {
+                "A": "Australia.",
+                "B": "Africa.",
+                "C": "Antarctica."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 32,
+              "text": "The evaporation rate in Australia is ______",
+              "options": {
+                "A": "lower than Africa.",
+                "B": "higher than Africa.",
+                "C": "about the same as Africa."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "Rainfall in Australia hardly penetrates the soil because ______",
+              "options": {
+                "A": "the soil is too hard.",
+                "B": "the soil is too hot.",
+                "C": "plants use it up."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 34,
+              "text": "In sandy soils water can ______",
+              "options": {
+                "A": "evaporate quickly.",
+                "B": "seep down to rock.",
+                "C": "wash the soil away."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 35,
+              "text": "Water is mainly pumped up for ______",
+              "options": {
+                "A": "people to drink.",
+                "B": "animals to drink.",
+                "C": "watering crops."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 36,
+              "text": "Natural springs are located ______",
+              "options": {
+                "A": "in unexplored parts of Australia.",
+                "B": "quite commonly over all Australia.",
+                "C": "in a few areas of Australia."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 37,
+              "text": "Underground water supplies ______.",
+              "options": {
+                "A": "18% of Australia's water.",
+                "B": "48% of Australia's water.",
+                "C": "80% of Australia's water."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 38,
+          "to": 40,
+          "instructions": "Circle <b>THREE</b> letters <b>A – E</b>.",
+          "text": "Which <b>THREE</b> of the following uses of dam water are mentioned?",
+          "options": {
+            "A": "providing water for livestock",
+            "B": "watering farmland",
+            "C": "providing water for industry",
+            "D": "controlling flood water",
+            "E": "producing hydro-electric power"
+          },
+          "answers": [
+            "B",
+            "D",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}
