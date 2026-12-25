@@ -1,0 +1,101 @@
+{
+  "title": "Cambridge 21 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> points do the speakers make about the terms 'ethical' and 'sustainable' fashion?",
+          "options": {
+            "A": "Their definitions keep changing.",
+            "B": "People think they mean the same thing.",
+            "C": "The term 'eco-friendly' is preferable.",
+            "D": "They are often used imprecisely.",
+            "E": "Companies should avoid using them on clothing labels."
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> claims about wool production do the speakers disagree with?",
+          "options": {
+            "A": "Sheep are generally well-treated.",
+            "B": "Wool is easy to recycle.",
+            "C": "Wool is a long-lasting fabric.",
+            "D": "Wool production involves few chemicals.",
+            "E": "Sheep do less environmental damage than other livestock."
+          },
+          "answers": [
+            "D",
+            "E"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What comment do the speakers make about each of the following semi-synthetic fabrics?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Semi-synthetic fabrics",
+          "list": {
+            "A": "The production process is fuel efficient.",
+            "B": "It is the least sustainable of alternative fabrics.",
+            "C": "Production costs are high.",
+            "D": "It provides additional health benefits.",
+            "E": "It is not durable in the long-term.",
+            "F": "It needs to be produced in a certain way to be sustainable.",
+            "G": "Chemicals required for production can be reused.",
+            "H": "This is from a wholly sustainable source."
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Lyocell"
+            },
+            {
+              "n": 26,
+              "label": "Cupro"
+            },
+            {
+              "n": 27,
+              "label": "Bamboo"
+            },
+            {
+              "n": 28,
+              "label": "EcoVero"
+            },
+            {
+              "n": 29,
+              "label": "Cork"
+            },
+            {
+              "n": 30,
+              "label": "Hemp"
+            }
+          ],
+          "answers": {
+            "25": "G",
+            "26": "B",
+            "27": "F",
+            "28": "A",
+            "29": "H",
+            "30": "D"
+          }
+        }
+      ]
+    }
+  ]
+}
