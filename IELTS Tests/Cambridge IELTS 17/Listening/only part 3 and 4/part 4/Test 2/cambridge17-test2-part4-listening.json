@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 17 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The impact of digital technology on the Icelandic language",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "The impact of digital technology on the Icelandic language",
+          "text": "<b>The Icelandic language</b><br>• has approximately {31} speakers<br>• has a {32} that is still growing<br>• has not changed a lot over the last thousand years<br>• has its own words for computer-based concepts, such as web browser and {33}<br><b>Young speakers</b><br>• are big users of digital technology, such as {34}<br>• are becoming {35} very quickly<br>• are having discussions using only English while they are in the {36} at school<br>• are better able to identify the content of a {37} in English than Icelandic<br><b>Technology and internet companies</b><br>• write very little in Icelandic because of the small number of speakers and because of how complicated its {38} is<br><b>The Icelandic government</b><br>• has set up a fund to support the production of more digital content in the language<br>• believes that Icelandic has a secure future<br>• is worried that young Icelanders may lose their {39} as Icelanders<br>• is worried about the consequences of children not being {40} in either Icelandic or English",
+          "answers": {
+            "31": "321,000|321000|321 000",
+            "32": "vocabulary",
+            "33": "podcast",
+            "34": "smartphones",
+            "35": "bilingual",
+            "36": "playground",
+            "37": "picture",
+            "38": "grammar",
+            "39": "identity",
+            "40": "fluent"
+          }
+        }
+      ]
+    }
+  ]
+}
