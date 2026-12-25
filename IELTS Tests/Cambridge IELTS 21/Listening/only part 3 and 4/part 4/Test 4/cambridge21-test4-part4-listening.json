@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 21 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Music therapy for surgical patients",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Music therapy for surgical patients",
+          "text": "<b>Background</b><br>• Surgery impacts patients because they may experience discomfort or unwelcome changes to their {31}.<br>• Current post-surgical strategies focus mainly on pain relief.<br><br><b>Recent research</b><br>• A study reviewed data from about 100 {32} and found that listening to music<br>  – improved hospital patients' sense of wellbeing.<br>  – reduced the length of their stay.<br>• The patients in the study all listened to music with a {33} effect.<br>• The music was mostly played through music {34}.<br>• Patients reported an absence or low levels of {35}.<br>• Medical records confirmed that patients who were played music in hospital needed less {36} than those who weren't played music.<br>• The best results were achieved when patients were played music while they were {37}.<br>• The study concluded that playing music was effective because it served as a {38}.<br>• The researchers recommend playing either music or sounds from {39} to all surgical patients.<br>• A future study will investigate the best {40} for the music.",
+          "answers": {
+            "31": "routine",
+            "32": "trials",
+            "33": "calming",
+            "34": "pillows",
+            "35": "anxiety",
+            "36": "medication",
+            "37": "awake",
+            "38": "distraction",
+            "39": "nature",
+            "40": "volume"
+          }
+        }
+      ]
+    }
+  ]
+}

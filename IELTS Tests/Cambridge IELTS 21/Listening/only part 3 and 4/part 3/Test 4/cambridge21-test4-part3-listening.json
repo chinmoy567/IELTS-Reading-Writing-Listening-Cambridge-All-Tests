@@ -1,0 +1,111 @@
+{
+  "title": "Cambridge 21 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Presentation on houses of the future",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 23,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Presentation on houses of the future",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Which aspect of their presentation are Mia and Leo both concerned about?",
+              "options": {
+                "A": "meeting the deadline",
+                "B": "finding suitable examples",
+                "C": "including original ideas"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "The students decide to focus their assignment on housing for",
+              "options": {
+                "A": "family groups.",
+                "B": "old people.",
+                "C": "single people."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "The students agree that demand for accommodation in urban areas should be met by",
+              "options": {
+                "A": "repurposing offices and factories.",
+                "B": "constructing tall buildings.",
+                "C": "developing creative ideas for smaller homes."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 24,
+          "to": 30,
+          "instructions": "What opinion is given about each of the following developments?<br>Choose <b>SEVEN</b> answers from the box and write the correct letter, <b>A–I</b>, next to Questions 24–30.",
+          "title": "Developments",
+          "list": {
+            "A": "This could cause unnecessary anxiety.",
+            "B": "This would be especially beneficial for city residents.",
+            "C": "This would be challenging for young people.",
+            "D": "This would have environmental benefits.",
+            "E": "This could encourage creativity.",
+            "F": "This could lead to social problems.",
+            "G": "This could enable retired people to share a project.",
+            "H": "This would help some people but cause problems for others.",
+            "I": "This would suit both existing and new members of a household."
+          },
+          "items": [
+            {
+              "n": 24,
+              "label": "use of roof space for gardens"
+            },
+            {
+              "n": 25,
+              "label": "shared working spaces"
+            },
+            {
+              "n": 26,
+              "label": "moveable internal walls"
+            },
+            {
+              "n": 27,
+              "label": "smart mirrors in bathrooms"
+            },
+            {
+              "n": 28,
+              "label": "bike sheds with charging points"
+            },
+            {
+              "n": 29,
+              "label": "restriction of cars to certain areas"
+            },
+            {
+              "n": 30,
+              "label": "communal vegetable plots"
+            }
+          ],
+          "answers": {
+            "24": "B",
+            "25": "E",
+            "26": "I",
+            "27": "A",
+            "28": "D",
+            "29": "H",
+            "30": "G"
+          }
+        }
+      ]
+    }
+  ]
+}
