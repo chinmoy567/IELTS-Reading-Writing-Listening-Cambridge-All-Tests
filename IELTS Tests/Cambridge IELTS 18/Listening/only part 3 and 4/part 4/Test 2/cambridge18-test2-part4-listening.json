@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 18 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Pockets",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Pockets",
+          "text": "<b>Reason for choice of subject</b><br><br>• They are {31} but can be overlooked by consumers and designers.<br><br><b>Pockets in men’s clothes</b><br><br>• Men started to wear {32} in the 18th century.<br>• A {33} sewed pockets into the lining of the garments.<br>• The wearer could use the pockets for small items.<br>• Bigger pockets might be made for men who belonged to a certain type of {34}.<br><br><b>Pockets in women’s clothes</b><br><br>• Women’s pockets were less {35} than men’s.<br>• Women were very concerned about pickpockets.<br>• Pockets were produced in pairs using {36} to link them together.<br>• Pockets hung from the women’s {37} under skirts and petticoats.<br>• Items such as {38} could be reached through a gap in the material.<br>• Pockets, of various sizes, stayed inside clothing for many decades.<br>• When dresses changed shape, hidden pockets had a negative effect on the {39} of women.<br>• Bags called ‘pouches’ became popular, before women carried a {40}.",
+          "answers": {
+            "31": "convenient",
+            "32": "suits",
+            "33": "tailor",
+            "34": "profession",
+            "35": "visible",
+            "36": "string(s)|string|strings",
+            "37": "waist(s)|waist|waists",
+            "38": "perfume",
+            "39": "image",
+            "40": "handbag"
+          }
+        }
+      ]
+    }
+  ]
+}

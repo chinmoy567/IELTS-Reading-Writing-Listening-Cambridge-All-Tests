@@ -1,0 +1,119 @@
+{
+  "title": "Cambridge 18 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Why do the students think the Laki eruption of 1783 is so important?",
+              "options": {
+                "A": "It was the most severe eruption in modern times.",
+                "B": "It led to the formal study of volcanoes.",
+                "C": "It had a profound effect on society."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 22,
+              "text": "What surprised Adam about observations made at the time?",
+              "options": {
+                "A": "the number of places producing them",
+                "B": "the contradictions in them",
+                "C": "the lack of scientific data to support them"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "According to Michelle, what did the contemporary sources say about the Laki haze?",
+              "options": {
+                "A": "People thought it was similar to ordinary fog.",
+                "B": "It was associated with health issues.",
+                "C": "It completely blocked out the sun for weeks."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "Adam corrects Michelle when she claims that Benjamin Franklin",
+              "options": {
+                "A": "came to the wrong conclusion about the cause of the haze.",
+                "B": "was the first to identify the reason for the haze.",
+                "C": "supported the opinions of other observers about the haze."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 25,
+          "to": 26,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> issues following the Laki eruption surprised the students?",
+          "options": {
+            "A": "how widespread the effects were",
+            "B": "how long-lasting the effects were",
+            "C": "the number of deaths it caused",
+            "D": "the speed at which the volcanic ash cloud spread",
+            "E": "how people ignored the warning signs"
+          },
+          "answers": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "What comment do the students make about the impact of the Laki eruption on the following countries?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to Questions 27–30.",
+          "title": "Comments",
+          "list": {
+            "A": "This country suffered the most severe loss of life.",
+            "B": "The impact on agriculture was predictable.",
+            "C": "There was a significant increase in deaths of young people.",
+            "D": "Animals suffered from a sickness.",
+            "E": "This country saw the highest rise in food prices in the world.",
+            "F": "It caused a particularly harsh winter."
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "Iceland"
+            },
+            {
+              "n": 28,
+              "label": "Egypt"
+            },
+            {
+              "n": 29,
+              "label": "UK"
+            },
+            {
+              "n": 30,
+              "label": "USA"
+            }
+          ],
+          "answers": {
+            "27": "D",
+            "28": "A",
+            "29": "C",
+            "30": "F"
+          }
+        }
+      ]
+    }
+  ]
+}
