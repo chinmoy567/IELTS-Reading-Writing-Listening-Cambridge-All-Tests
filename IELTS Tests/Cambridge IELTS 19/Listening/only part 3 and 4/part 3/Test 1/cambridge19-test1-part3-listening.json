@@ -1,0 +1,101 @@
+{
+  "title": "Cambridge 19 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things did Colin find most satisfying about his bread reuse project?",
+          "options": {
+            "A": "receiving support from local restaurants",
+            "B": "finding a good way to prevent waste",
+            "C": "overcoming problems in a basic process",
+            "D": "experimenting with designs and colours",
+            "E": "learning how to apply 3-D printing"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> ways do the students agree that touch-sensitive sensors for food labels could be developed in future?",
+          "options": {
+            "A": "for use on medical products",
+            "B": "to show that food is no longer fit to eat",
+            "C": "for use with drinks as well as foods",
+            "D": "to provide applications for blind people",
+            "E": "to indicate the weight of certain foods"
+          },
+          "answers": [
+            "A",
+            "E"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What is the students’ opinion about each of the following food trends?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Food trends",
+          "list": {
+            "A": "This is only relevant to young people.",
+            "B": "This may have disappointing results.",
+            "C": "This already seems to be widespread.",
+            "D": "Retailers should do more to encourage this.",
+            "E": "More financial support is needed for this.",
+            "F": "Most people know little about this.",
+            "G": "There should be stricter regulations about this.",
+            "H": "This could be dangerous."
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Use of local products"
+            },
+            {
+              "n": 26,
+              "label": "Reduction in unnecessary packaging"
+            },
+            {
+              "n": 27,
+              "label": "Gluten-free and lactose-free food"
+            },
+            {
+              "n": 28,
+              "label": "Use of branded products related to celebrity chefs"
+            },
+            {
+              "n": 29,
+              "label": "Development of ‘ghost kitchens’ for takeaway food"
+            },
+            {
+              "n": 30,
+              "label": "Use of mushrooms for common health concerns"
+            }
+          ],
+          "answers": {
+            "25": "D",
+            "26": "G",
+            "27": "C",
+            "28": "B",
+            "29": "F",
+            "30": "H"
+          }
+        }
+      ]
+    }
+  ]
+}
