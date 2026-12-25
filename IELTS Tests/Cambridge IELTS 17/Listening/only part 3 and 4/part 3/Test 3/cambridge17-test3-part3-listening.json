@@ -1,0 +1,89 @@
+{
+  "title": "Cambridge 17 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Holly’s Work Placement Tutorial",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Holly has chosen the Orion Stadium placement because",
+              "options": {
+                "A": "it involves children.",
+                "B": "it is outdoors.",
+                "C": "it sounds like fun."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "Which aspect of safety does Dr Green emphasise most?",
+              "options": {
+                "A": "ensuring children stay in the stadium",
+                "B": "checking the equipment children will use",
+                "C": "removing obstacles in changing rooms"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "What does Dr Green say about the spectators?",
+              "options": {
+                "A": "They can be hard to manage.",
+                "B": "They make useful volunteers.",
+                "C": "They shouldn’t take photographs."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "What has affected the schedule in the past?",
+              "options": {
+                "A": "bad weather",
+                "B": "an injury",
+                "C": "extra time"
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What do Holly and her tutor agree is an important aspect of each of the following events management skills?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.<br><b>Important aspects</b>",
+          "title": "Events management skills",
+          "list": {
+            "A": "being flexible",
+            "B": "focusing on details",
+            "C": "having a smart appearance",
+            "D": "hiding your emotions",
+            "E": "relying on experts",
+            "F": "trusting your own views",
+            "G": "doing one thing at a time",
+            "H": "thinking of the future"
+          },
+          "text": "{25} Communication<br>{26} Organisation<br>{27} Time management<br>{28} Creativity<br>{29} Leadership<br>{30} Networking",
+          "answers": {
+            "25": "C",
+            "26": "A",
+            "27": "D",
+            "28": "B",
+            "29": "F",
+            "30": "H"
+          }
+        }
+      ]
+    }
+  ]
+}

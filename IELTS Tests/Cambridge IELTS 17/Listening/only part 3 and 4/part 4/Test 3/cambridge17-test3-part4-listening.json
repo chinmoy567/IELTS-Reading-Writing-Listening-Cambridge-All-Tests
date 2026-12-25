@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 17 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Bird Migration Theory",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Bird Migration Theory",
+          "text": "Most birds are believed to migrate seasonally.<br><b>Hibernation theory</b><br>• It was believed that birds hibernated underwater or buried themselves in {31}.<br>• This theory was later disproved by experiments on caged birds.<br><b>Transmutation theory</b><br>• Aristotle believed birds changed from one species into another in summer and winter.<br>&nbsp;&nbsp;– In autumn he observed that redstarts experience the loss of {32} and thought they then turned into robins.<br>&nbsp;&nbsp;– Aristotle’s assumptions were logical because the two species of birds had a similar {33}.<br><b>17th century</b><br>• Charles Morton popularised the idea that birds fly to the {34} in winter.<br><b>Scientific developments</b><br>• In 1822, a stork was killed in Germany which had an African spear in its {35}.<br>&nbsp;&nbsp;– previously there had been no {36} that storks migrate to Africa<br>• Little was known about the {37} and journeys of migrating birds until the practice of ringing was established.<br>&nbsp;&nbsp;– It was thought large birds carried small birds on some journeys because they were considered incapable of travelling across huge {38}.<br>&nbsp;&nbsp;– Ringing depended on what is called the ‘{39}’ of dead birds.<br>• In 1931, the first {40} to show the migration of European birds was printed.",
+          "answers": {
+            "31": "mud",
+            "32": "feathers",
+            "33": "shape",
+            "34": "moon",
+            "35": "neck",
+            "36": "evidence",
+            "37": "destinations",
+            "38": "oceans",
+            "39": "recovery",
+            "40": "atlas"
+          }
+        }
+      ]
+    }
+  ]
+}
