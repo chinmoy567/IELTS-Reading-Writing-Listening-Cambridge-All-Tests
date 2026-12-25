@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 18 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Victor Hugo",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Victor Hugo",
+          "text": "<b>His novel, <i>Les Misérables</i></b><br><br>• It has been adapted for theatre and cinema.<br>• We know more about its overall {31} than about its author.<br><br><b>His early career</b><br><br>• In Paris, his career was successful and he led the Romantic movement.<br>• He spoke publicly about social issues, such as {32} and education.<br>• Napoleon III disliked his views and exiled him.<br><br><b>His exile from France</b><br><br>• Victor Hugo had to live elsewhere in {33}.<br>• He used his income from the sale of some {34} he had written to buy a house on Guernsey.<br><br><b>His house on Guernsey</b><br><br>• Victor Hugo lived in this house until the end of the Empire in France.<br>• The ground floor contains portraits, {35} and tapestries that he valued.<br>• He bought cheap {36} made of wood and turned this into beautiful wall carvings.<br>• The first floor consists of furnished areas with wallpaper and {37} that have a Chinese design.<br>• The library still contains many of his favourite books.<br>• He wrote in a room at the top of the house that had a view of the {38}.<br>• He entertained other writers as well as poor {39} in his house.<br>• Victor Hugo’s {40} gave ownership of the house to the city of Paris in 1927.",
+          "answers": {
+            "31": "plot",
+            "32": "poverty",
+            "33": "Europe",
+            "34": "poetry",
+            "35": "drawings",
+            "36": "furniture",
+            "37": "lamps",
+            "38": "harbour|harbor",
+            "39": "children",
+            "40": "relatives"
+          }
+        }
+      ]
+    }
+  ]
+}

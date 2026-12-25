@@ -1,0 +1,115 @@
+{
+  "title": "Cambridge 18 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> educational skills were shown in the video of children doing origami?",
+          "options": {
+            "A": "solving problems",
+            "B": "following instructions",
+            "C": "working cooperatively",
+            "D": "learning through play",
+            "E": "developing hand-eye coordination"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 23,
+          "to": 27,
+          "instructions": "Which comment do the students make about each of the following children in the video?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 23–27.",
+          "title": "Comments",
+          "list": {
+            "A": "demonstrated independence",
+            "B": "asked for teacher support",
+            "C": "developed a competitive attitude",
+            "D": "seemed to find the activity calming",
+            "E": "seemed pleased with the results",
+            "F": "seemed confused",
+            "G": "seemed to find the activity easy"
+          },
+          "items": [
+            {
+              "n": 23,
+              "label": "Sid"
+            },
+            {
+              "n": 24,
+              "label": "Jack"
+            },
+            {
+              "n": 25,
+              "label": "Naomi"
+            },
+            {
+              "n": 26,
+              "label": "Anya"
+            },
+            {
+              "n": 27,
+              "label": "Zara"
+            }
+          ],
+          "answers": {
+            "23": "D",
+            "24": "A",
+            "25": "C",
+            "26": "G",
+            "27": "F"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 28,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 28,
+              "text": "Before starting an origami activity in class, the students think it is important for the teacher to",
+              "options": {
+                "A": "make models that demonstrate the different stages.",
+                "B": "check children understand the terminology involved.",
+                "C": "tell children not to worry if they find the activity difficult."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 29,
+              "text": "The students agree that some teachers might be unwilling to use origami in class because",
+              "options": {
+                "A": "they may not think that crafts are important.",
+                "B": "they may not have the necessary skills.",
+                "C": "they may worry that it will take up too much time."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 30,
+              "text": "Why do the students decide to use origami in their maths teaching practice?",
+              "options": {
+                "A": "to correct a particular misunderstanding",
+                "B": "to set a challenge",
+                "C": "to introduce a new concept"
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
