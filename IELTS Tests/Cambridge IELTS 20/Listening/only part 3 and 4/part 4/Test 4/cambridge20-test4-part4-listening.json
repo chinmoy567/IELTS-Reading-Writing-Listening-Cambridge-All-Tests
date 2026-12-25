@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 20 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Research in the area around the Chembe Bird Sanctuary",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Research in the area around the Chembe Bird Sanctuary",
+          "text": "<b>The importance of birds of prey to the local communities</b><br>• They destroy {31} and other rodents.<br>• They help to prevent farmers from being bitten by {32}.<br>• They have been an important part of the local culture for many years.<br>• They now support the economy by encouraging {33} in the area.<br><br><b>Falling numbers of birds of prey</b><br>• The birds may be accidentally killed<br>&nbsp;&nbsp;- by {34} when they are hunting or sleeping<br>&nbsp;&nbsp;- by electrocution from contact with power lines, especially at times when there is a lot of {35}.<br>• Local farmers may illegally shoot them or {36} them.<br><br><b>Ways of protecting chickens from birds of prey</b><br>• clearing away vegetation from the area (unhelpful)<br>• providing a {37} for chickens (expensive)<br>• frightening birds of prey by<br>&nbsp;&nbsp;- keeping a {38}<br>&nbsp;&nbsp;- making a {39} – e.g. with metal objects<br>• A {40} of methods is usually most effective.",
+          "answers": {
+            "31": "rats",
+            "32": "snakes",
+            "33": "tourism",
+            "34": "traffic",
+            "35": "rain",
+            "36": "poison",
+            "37": "building",
+            "38": "dog",
+            "39": "noise",
+            "40": "combination"
+          }
+        }
+      ]
+    }
+  ]
+}
