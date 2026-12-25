@@ -1,0 +1,80 @@
+{
+  "title": "Cambridge 16 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Assignment on sleep and dreams",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Assignment on sleep and dreams",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Luke read that one reason why we often forget dreams is that",
+              "options": {
+                "A": "our memories cannot cope with too much information.",
+                "B": "we might otherwise be confused about what is real.",
+                "C": "we do not think they are important."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "What do Luke and Susie agree about dreams predicting the future?",
+              "options": {
+                "A": "It may just be due to chance.",
+                "B": "It only happens with certain types of event.",
+                "C": "It happens more often than some people think."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "Susie says that a study on pre-school children having a short nap in the day",
+              "options": {
+                "A": "had controversial results.",
+                "B": "used faulty research methodology.",
+                "C": "failed to reach any clear conclusions."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "In their last assignment, both students had problems with",
+              "options": {
+                "A": "statistical analysis.",
+                "B": "making an action plan.",
+                "C": "self-assessment."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 30,
+          "instructions": "Complete the flow chart below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Assignment plan",
+          "text": "<table><tr><td>Decide on research question:<br>Is there a relationship between hours of sleep and number of dreams?</td></tr><tr><td>↓</td></tr><tr><td>Decide on sample:<br>Twelve students from the {25} department</td></tr><tr><td>↓</td></tr><tr><td>Decide on methodology:<br>Self-reporting</td></tr><tr><td>↓</td></tr><tr><td>Decide on procedure:<br>Answers on {26}</td></tr><tr><td>↓</td></tr><tr><td>Check ethical guidelines for working with {27}<br>Ensure that risk is assessed and {28} is kept to a minimum</td></tr><tr><td>↓</td></tr><tr><td>Analyse the results<br>Calculate the correlation and make a {29}</td></tr><tr><td>↓</td></tr><tr><td>{30} the research</td></tr></table>",
+          "answers": {
+            "25": "history",
+            "26": "paper",
+            "27": "humans|people",
+            "28": "stress",
+            "29": "graph",
+            "30": "evaluate"
+          }
+        }
+      ]
+    }
+  ]
+}
