@@ -1,0 +1,118 @@
+{
+  "title": "Cambridge 20 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Loneliness",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things do the students both believe are responsible for the increase in loneliness?",
+          "options": {
+            "A": "social media",
+            "B": "smaller nuclear families",
+            "C": "urban design",
+            "D": "longer lifespans",
+            "E": "a mobile workforce"
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> health risks associated with loneliness do the students agree are based on solid evidence?",
+          "options": {
+            "A": "a weakened immune system",
+            "B": "dementia",
+            "C": "cancer",
+            "D": "obesity",
+            "E": "cardiovascular disease"
+          },
+          "answers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 25,
+          "to": 26,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> opinions do both the students express about the evolutionary theory of loneliness?",
+          "options": {
+            "A": "It has little practical relevance.",
+            "B": "It needs further investigation.",
+            "C": "It is misleading.",
+            "D": "It should be more widely accepted.",
+            "E": "It is difficult to understand."
+          },
+          "answers": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 27,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "title": "Loneliness and mental health",
+          "questions": [
+            {
+              "n": 27,
+              "text": "When comparing loneliness to depression, the students",
+              "options": {
+                "A": "doubt that there will ever be a medical cure for loneliness.",
+                "B": "claim that the link between loneliness and mental health is overstated.",
+                "C": "express frustration that loneliness is not taken more seriously."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 28,
+              "text": "Why do the students decide to start their presentation with an example from their own experience?",
+              "options": {
+                "A": "to explain how difficult loneliness can be",
+                "B": "to highlight a situation that most students will recognise",
+                "C": "to emphasise that feeling lonely is more common for men than women"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 29,
+              "text": "The students agree that talking to strangers is a good strategy for dealing with loneliness because",
+              "options": {
+                "A": "it creates a sense of belonging.",
+                "B": "it builds self-confidence.",
+                "C": "it makes people feel more positive."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 30,
+              "text": "The students find it difficult to understand why solitude is considered to be",
+              "options": {
+                "A": "similar to loneliness.",
+                "B": "necessary for mental health.",
+                "C": "an enjoyable experience."
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

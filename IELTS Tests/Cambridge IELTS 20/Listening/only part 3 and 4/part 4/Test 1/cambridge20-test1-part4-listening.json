@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 20 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Reclaiming urban rivers",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Reclaiming urban rivers",
+          "text": "<b>Historical background</b><br>Nearly all major cities were built on a river.<br>Rivers were traditionally used by city dwellers for transport, fishing and recreation.<br>Industrial development and rising populations later led to:<br>• more sewage from houses being discharged into the river<br>• pollution from {31} on the river bank.<br>In 1957, the River Thames in London was declared biologically {32}.<br><br><b>Recent improvements</b><br>Seals and even a {33} have been seen in the River Thames.<br>Riverside warehouses are converted to restaurants and {34}.<br>In Los Angeles, there are plans to:<br>• build a riverside {35}<br>• display {36} projects.<br>In Paris, {37} are created on the sides of the river every summer.<br><br><b>Transport possibilities</b><br>Over 2 billion passengers already travel by {38} in cities round the world.<br>Changes in shopping habits mean the number of deliveries that are made is increasing.<br>Instead of road transport, goods could be transported by large freight barges and electric {39} or, in future, by {40}.",
+          "answers": {
+            "31": "factories",
+            "32": "dead",
+            "33": "whale",
+            "34": "apartments",
+            "35": "park",
+            "36": "art",
+            "37": "beaches",
+            "38": "ferry",
+            "39": "bikes",
+            "40": "drone"
+          }
+        }
+      ]
+    }
+  ]
+}
