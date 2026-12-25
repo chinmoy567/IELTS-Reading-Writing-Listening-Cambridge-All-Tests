@@ -1,0 +1,110 @@
+{
+  "title": "Cambridge 15 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Presentation about refrigeration",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Presentation about refrigeration",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What did Annie discover from reading about icehouses?",
+              "options": {
+                "A": "why they were first created",
+                "B": "how the ice was kept frozen",
+                "C": "where they were located"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "What point does Annie make about refrigeration in ancient Rome?",
+              "options": {
+                "A": "It became a commercial business.",
+                "B": "It used snow from nearby.",
+                "C": "It took a long time to become popular."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "In connection with modern refrigerators, both Annie and Jack are worried about",
+              "options": {
+                "A": "the complexity of the technology.",
+                "B": "the fact that some are disposed of irresponsibly.",
+                "C": "the large number that quickly break down."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "What do Jack and Annie agree regarding domestic fridges?",
+              "options": {
+                "A": "They are generally good value for money.",
+                "B": "There are plenty of useful variations.",
+                "C": "They are more useful than other domestic appliances."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "classify",
+          "from": 25,
+          "to": 30,
+          "instructions": "Who is going to do research into each topic?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to Questions 25–30.",
+          "title": "Topics",
+          "list": {
+            "A": "Annie",
+            "B": "Jack",
+            "C": "both Annie and Jack"
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "the goods that are refrigerated"
+            },
+            {
+              "n": 26,
+              "label": "the effects on health"
+            },
+            {
+              "n": 27,
+              "label": "the impact on food producers"
+            },
+            {
+              "n": 28,
+              "label": "the impact on cities"
+            },
+            {
+              "n": 29,
+              "label": "refrigerated transport"
+            },
+            {
+              "n": 30,
+              "label": "domestic fridges"
+            }
+          ],
+          "answers": {
+            "25": "A",
+            "26": "A",
+            "27": "B",
+            "28": "B",
+            "29": "A",
+            "30": "C"
+          }
+        }
+      ]
+    }
+  ]
+}

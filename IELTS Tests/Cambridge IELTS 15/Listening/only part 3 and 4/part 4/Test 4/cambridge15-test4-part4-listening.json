@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 15 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "How the Industrial Revolution affected life in Britain",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "How the Industrial Revolution affected life in Britain",
+          "text": "<b>19th century</b><br>• For the first time, people’s possessions were used to measure Britain’s {31}.<br>• Developments in production of goods and in {32} greatly changed lives.<br><br><b>MAIN AREAS OF CHANGE</b><br><b>Manufacturing</b><br>• The Industrial Revolution would not have happened without the new types of {33} that were used then.<br>• The leading industry was {34} (its products became widely available).<br>• New {35} made factories necessary and so more people moved into towns.<br><br><b>Transport</b><br>• The railways took the place of canals.<br>• Because of the new transport:<br>– greater access to {36} made people more aware of what they could buy in shops.<br>– when shopping, people were not limited to buying {37} goods.<br><br><b>Retailing</b><br>• The first department stores were opened.<br>• The displays of goods were more visible:<br>– inside stores because of better {38}.<br>– outside stores, because {39} were bigger.<br>• {40} that was persuasive became much more common.",
+          "answers": {
+            "31": "wealth",
+            "32": "technology",
+            "33": "power",
+            "34": "textile|textiles",
+            "35": "machines",
+            "36": "newspapers",
+            "37": "local",
+            "38": "lighting",
+            "39": "windows",
+            "40": "Advertising"
+          }
+        }
+      ]
+    }
+  ]
+}
