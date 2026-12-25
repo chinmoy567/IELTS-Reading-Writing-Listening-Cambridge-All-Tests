@@ -1,0 +1,101 @@
+{
+  "title": "Cambridge 15 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> groups of people is the display primarily intended for?",
+          "options": {
+            "A": "students from the English department",
+            "B": "residents of the local area",
+            "C": "the university’s teaching staff",
+            "D": "potential new students",
+            "E": "students from other departments"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "What are Cathy and Graham’s <b>TWO</b> reasons for choosing the novelist Charles Dickens?",
+          "options": {
+            "A": "His speeches inspired others to try to improve society.",
+            "B": "He used his publications to draw attention to social problems.",
+            "C": "His novels are well-known now.",
+            "D": "He was consulted on a number of social issues.",
+            "E": "His reputation has changed in recent times."
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What topic do Cathy and Graham choose to illustrate with each novel?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Topics",
+          "list": {
+            "A": "poverty",
+            "B": "education",
+            "C": "Dickens’s travels",
+            "D": "entertainment",
+            "E": "crime and the law",
+            "F": "wealth",
+            "G": "medicine",
+            "H": "a woman’s life"
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "<i>The Pickwick Papers</i>"
+            },
+            {
+              "n": 26,
+              "label": "<i>Oliver Twist</i>"
+            },
+            {
+              "n": 27,
+              "label": "<i>Nicholas Nickleby</i>"
+            },
+            {
+              "n": 28,
+              "label": "<i>Martin Chuzzlewit</i>"
+            },
+            {
+              "n": 29,
+              "label": "<i>Bleak House</i>"
+            },
+            {
+              "n": 30,
+              "label": "<i>Little Dorrit</i>"
+            }
+          ],
+          "answers": {
+            "25": "G",
+            "26": "B",
+            "27": "D",
+            "28": "C",
+            "29": "H",
+            "30": "F"
+          }
+        }
+      ]
+    }
+  ]
+}

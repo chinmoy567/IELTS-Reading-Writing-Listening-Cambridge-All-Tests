@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 15 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Agricultural programme in Mozambique",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Agricultural programme in Mozambique",
+          "text": "<b>How the programme was organised</b><br>• It focused on a dry and arid region in Chicualacuala district, near the Limpopo River.<br>• People depended on the forest to provide charcoal as a source of income.<br>• {31} was seen as the main priority to ensure the supply of water.<br>• Most of the work organised by farmers’ associations was done by {32}.<br>• Fenced areas were created to keep animals away from crops.<br>• The programme provided<br>– {33} for the fences<br>– {34} for suitable crops<br>– water pumps.<br>• The farmers provided<br>– labour<br>– {35} for the fences on their land.<br><br><b>Further developments</b><br>• The marketing of produce was sometimes difficult due to lack of {36}.<br>• Training was therefore provided in methods of food {37}.<br>• Farmers made special places where {38} could be kept.<br>• Local people later suggested keeping {39}.<br><br><b>Evaluation and lessons learned</b><br>• Agricultural production increased, improving incomes and food security.<br>• Enough time must be allowed, particularly for the {40} phase of the programme.",
+          "answers": {
+            "31": "Irrigation",
+            "32": "women",
+            "33": "wire|wires",
+            "34": "seed|seeds",
+            "35": "posts",
+            "36": "transport",
+            "37": "preservation",
+            "38": "fish|fishes",
+            "39": "bees",
+            "40": "design"
+          }
+        }
+      ]
+    }
+  ]
+}
