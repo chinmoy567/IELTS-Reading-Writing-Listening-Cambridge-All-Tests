@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 17 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Labyrinths",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Labyrinths",
+          "text": "<b>Definition</b><br>• a winding spiral path leading to a central area<br><b>Labyrinths compared with mazes</b><br>• Mazes are a type of {31}<br>&nbsp;&nbsp;– {32} is needed to navigate through a maze<br>&nbsp;&nbsp;– the word ‘maze’ is derived from a word meaning a feeling of {33}<br>• Labyrinths represent a journey through life<br>&nbsp;&nbsp;– they have frequently been used in {34} and prayer<br><b>Early examples of the labyrinth spiral</b><br>• Ancient carvings on {35} have been found across many cultures<br>• The Pima, a Native American tribe, wove the symbol on baskets<br>• Ancient Greeks used the symbol on {36}<br><b>Walking labyrinths</b><br>• The largest surviving example of a turf labyrinth once had a big {37} at its centre<br><b>Labyrinths nowadays</b><br>• Believed to have a beneficial impact on mental and physical health, e.g., walking a maze can reduce a person’s {38} rate<br>• Used in medical and health and fitness settings and also prisons<br>• Popular with patients, visitors and staff in hospitals<br>&nbsp;&nbsp;– patients who can’t walk can use ‘finger labyrinths’ made from {39}<br>&nbsp;&nbsp;– research has shown that Alzheimer’s sufferers experience less {40}",
+          "answers": {
+            "31": "puzzle",
+            "32": "logic",
+            "33": "confusion",
+            "34": "meditation",
+            "35": "stone",
+            "36": "coins",
+            "37": "tree",
+            "38": "breathing",
+            "39": "paper",
+            "40": "anxiety"
+          }
+        }
+      ]
+    }
+  ]
+}

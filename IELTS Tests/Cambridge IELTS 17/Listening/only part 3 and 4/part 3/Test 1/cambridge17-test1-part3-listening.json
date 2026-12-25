@@ -1,0 +1,105 @@
+{
+  "title": "Cambridge 17 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Work experience for veterinary science students",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What problem did both Diana and Tim have when arranging their work experience?",
+              "options": {
+                "A": "making initial contact with suitable farms",
+                "B": "organising transport to and from the farm",
+                "C": "finding a placement for the required length of time"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "Tim was pleased to be able to help",
+              "options": {
+                "A": "a lamb that had a broken leg.",
+                "B": "a sheep that was having difficulty giving birth.",
+                "C": "a newly born lamb that was having trouble feeding."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "Diana says the sheep on her farm",
+              "options": {
+                "A": "were of various different varieties.",
+                "B": "were mainly reared for their meat.",
+                "C": "had better quality wool than sheep on the hills."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "What did the students learn about adding supplements to chicken feed?",
+              "options": {
+                "A": "These should only be given if specially needed.",
+                "B": "It is worth paying extra for the most effective ones.",
+                "C": "The amount given at one time should be limited."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "What happened when Diana was working with dairy cows?",
+              "options": {
+                "A": "She identified some cows incorrectly.",
+                "B": "She accidentally threw some milk away.",
+                "C": "She made a mistake when storing milk."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 26,
+              "text": "What did both farmers mention about vets and farming?",
+              "options": {
+                "A": "Vets are failing to cope with some aspects of animal health.",
+                "B": "There needs to be a fundamental change in the training of vets.",
+                "C": "Some jobs could be done by the farmer rather than by a vet."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "What opinion do the students give about each of the following modules on their veterinary science course?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to questions 27–30.<br><b>Opinions</b>",
+          "title": "Modules on Veterinary Science course",
+          "list": {
+            "A": "Tim found this easier than expected.",
+            "B": "Tim thought this was not very clearly organised.",
+            "C": "Diana may do some further study on this.",
+            "D": "They both found the reading required for this was difficult.",
+            "E": "Tim was shocked at something he learned on this module.",
+            "F": "They were both surprised how little is known about some aspects of this."
+          },
+          "answers": {
+            "27": "A",
+            "28": "E",
+            "29": "F",
+            "30": "C"
+          },
+          "text": "{27} Medical terminology<br>{28} Diet and nutrition<br>{29} Animal disease<br>{30} Wildlife medication"
+        }
+      ]
+    }
+  ]
+}
