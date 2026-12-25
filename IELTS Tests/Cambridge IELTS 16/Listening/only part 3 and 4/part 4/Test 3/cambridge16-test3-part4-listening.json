@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 16 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Hand knitting",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Hand knitting",
+          "text": "<b>Interest in knitting</b><br>• Knitting has a long history around the world.<br>• We imagine someone like a {31} knitting.<br>• A {32} ago, knitting was expected to disappear.<br>• The number of knitting classes is now increasing.<br>• People are buying more {33} for knitting nowadays.<br><br><b>Benefits of knitting</b><br>• gives support in times of {34} difficulty<br>• requires only {35} skills and little money to start<br>• reduces stress in a busy life<br><br><b>Early knitting</b><br>• The origins are not known.<br>• Findings show early knitted items to be {36} in shape.<br>• The first needles were made of natural materials such as wood and {37}.<br>• Early yarns felt {38} to touch.<br>• Wool became the most popular yarn for spinning.<br>• Geographical areas had their own {39} of knitting.<br>• Everyday tasks like looking after {40} were done while knitting.",
+          "answers": {
+            "31": "grandmother",
+            "32": "decade",
+            "33": "equipment",
+            "34": "economic",
+            "35": "basic",
+            "36": "round",
+            "37": "bone",
+            "38": "rough",
+            "39": "style",
+            "40": "sheep"
+          }
+        }
+      ]
+    }
+  ]
+}
