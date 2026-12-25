@@ -1,0 +1,76 @@
+{
+  "title": "Cambridge 17 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> points do Thomas and Jeanne make about Thomas’s sporting activities at school?",
+          "options": {
+            "A": "He should have felt more positive about them.",
+            "B": "The training was too challenging for him.",
+            "C": "He could have worked harder at them.",
+            "D": "His parents were disappointed in him.",
+            "E": "His fellow students admired him."
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> feelings did Thomas experience when he was in Kenya?",
+          "options": {
+            "A": "disbelief",
+            "B": "relief",
+            "C": "stress",
+            "D": "gratitude",
+            "E": "homesickness"
+          },
+          "answers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What comment do the students make about the development of each of the following items of sporting equipment?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.<br><b>Comments about the development of the equipment</b>",
+          "title": "Items of sporting equipment",
+          "list": {
+            "A": "It could cause excessive sweating.",
+            "B": "The material was being mass produced for another purpose.",
+            "C": "People often needed to make their own.",
+            "D": "It often had to be replaced.",
+            "E": "The material was expensive.",
+            "F": "It was unpopular among spectators.",
+            "G": "It caused injuries.",
+            "H": "No one using it liked it at first."
+          },
+          "text": "{25} the table tennis bat<br>{26} the cricket helmet<br>{27} the cycle helmet<br>{28} the golf club<br>{29} the hockey stick<br>{30} the football",
+          "answers": {
+            "25": "B",
+            "26": "F",
+            "27": "A",
+            "28": "D",
+            "29": "C",
+            "30": "G"
+          }
+        }
+      ]
+    }
+  ]
+}

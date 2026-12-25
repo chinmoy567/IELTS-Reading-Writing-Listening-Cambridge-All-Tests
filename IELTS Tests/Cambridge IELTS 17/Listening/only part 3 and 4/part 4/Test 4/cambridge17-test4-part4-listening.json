@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 17 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Maple syrup",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Maple syrup",
+          "text": "<b>What is maple syrup?</b><br>• made from the sap of the maple tree<br>• added to food or used in cooking<br>• colour described as {31}<br>• very {32} compared to refined sugar<br><b>The maple tree</b><br>• has many species<br>• needs sunny days and cool nights<br>• maple leaf has been on the Canadian flag since 1964<br>• needs moist soil but does not need fertiliser as well<br>• best growing conditions and {33} are in Canada and North America<br><b>Early maple sugar producers</b><br>• made holes in the tree trunks<br>• used hot {34} to heat the sap<br>• used tree bark to make containers for collection<br>• sweetened food and drink with sugar<br><b>Today’s maple syrup</b><br><i>The trees</i><br>• Tree trunks may not have the correct {35} until they have been growing for 40 years.<br>• The changing temperature and movement of water within the tree produces the sap.<br><i>The production</i><br>• A tap is drilled into the trunk and a {36} carries the sap into a bucket.<br>• Large pans of sap called evaporators are heated by means of a {37}.<br>• A lot of {38} is produced during the evaporation process.<br>• ‘Sugar sand’ is removed because it makes the syrup look {39} and affects the taste.<br>• The syrup is ready for use.<br>• A huge quantity of sap is needed to make a {40} of maple syrup.",
+          "answers": {
+            "31": "golden",
+            "32": "healthy",
+            "33": "climate",
+            "34": "rock|rocks",
+            "35": "diameter",
+            "36": "tube",
+            "37": "fire",
+            "38": "steam",
+            "39": "cloudy",
+            "40": "litre|liter"
+          }
+        }
+      ]
+    }
+  ]
+}
