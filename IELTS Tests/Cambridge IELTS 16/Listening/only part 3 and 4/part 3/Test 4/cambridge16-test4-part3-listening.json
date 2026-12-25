@@ -1,0 +1,100 @@
+{
+  "title": "Cambridge 16 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> benefits of city bike-sharing schemes do the students agree are the most important?",
+          "options": {
+            "A": "reducing noise pollution",
+            "B": "reducing traffic congestion",
+            "C": "improving air quality",
+            "D": "encouraging health and fitness",
+            "E": "making cycling affordable"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things do the students think are necessary for successful bike-sharing schemes?",
+          "options": {
+            "A": "Bikes should have a GPS system.",
+            "B": "The app should be easy to use.",
+            "C": "Public awareness should be raised.",
+            "D": "Only one scheme should be available.",
+            "E": "There should be a large network of cycle lanes."
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What is the speakers’ opinion of the bike-sharing schemes in each of the following cities?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 25–30.",
+          "title": "Opinion of bike-sharing scheme",
+          "list": {
+            "A": "They agree it has been disappointing.",
+            "B": "They think it should be cheaper.",
+            "C": "They are surprised it has been so successful.",
+            "D": "They agree that more investment is required.",
+            "E": "They think the system has been well designed.",
+            "F": "They disagree about the reasons for its success.",
+            "G": "They think it has expanded too quickly."
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Amsterdam"
+            },
+            {
+              "n": 26,
+              "label": "Dublin"
+            },
+            {
+              "n": 27,
+              "label": "London"
+            },
+            {
+              "n": 28,
+              "label": "Buenos Aires"
+            },
+            {
+              "n": 29,
+              "label": "New York"
+            },
+            {
+              "n": 30,
+              "label": "Sydney"
+            }
+          ],
+          "answers": {
+            "25": "C",
+            "26": "F",
+            "27": "D",
+            "28": "E",
+            "29": "B",
+            "30": "A"
+          }
+        }
+      ]
+    }
+  ]
+}
