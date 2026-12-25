@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 16 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Stoicism",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Stoicism",
+          "text": "Stoicism is still relevant today because of its {31} appeal.<br><br><b>Ancient Stoics</b><br>• Stoicism was founded over 2,000 years ago in Greece.<br>• The Stoics’ ideas are surprisingly well known, despite not being intended for {32}.<br><br><b>Stoic principles</b><br>• Happiness could be achieved by leading a virtuous life.<br>• Controlling emotions was essential.<br>• Epictetus said that external events cannot be controlled but the {33} people make in response can be controlled.<br>• A Stoic is someone who has a different view on experiences which others would consider as {34}.<br><br><b>The influence of Stoicism</b><br>• George Washington organised a {35} about Cato to motivate his men.<br>• The French artist Delacroix was a Stoic.<br>• Adam Smith’s ideas on {36} were influenced by Stoicism.<br>• Some of today’s political leaders are inspired by the Stoics.<br>• Cognitive Behaviour Therapy (CBT)<br>– the treatment for {37} is based on ideas from Stoicism<br>– people learn to base their thinking on {38}.<br>• In business, people benefit from Stoicism by identifying obstacles as {39}.<br><br><b>Relevance of Stoicism</b><br>• It requires a lot of {40} but Stoicism can help people to lead a good life.<br>• It teaches people that having a strong character is more important than anything else.",
+          "answers": {
+            "31": "practical",
+            "32": "publication",
+            "33": "choices",
+            "34": "negative",
+            "35": "play",
+            "36": "capitalism",
+            "37": "depression",
+            "38": "logic",
+            "39": "opportunity",
+            "40": "practice|practise"
+          }
+        }
+      ]
+    }
+  ]
+}

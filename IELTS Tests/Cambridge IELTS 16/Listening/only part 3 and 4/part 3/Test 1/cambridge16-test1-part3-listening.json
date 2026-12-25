@@ -1,0 +1,101 @@
+{
+  "title": "Cambridge 16 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> parts of the introductory stage to their art projects do Jess and Tom agree were useful?",
+          "options": {
+            "A": "the Bird Park visit",
+            "B": "the workshop sessions",
+            "C": "the Natural History Museum visit",
+            "D": "the projects done in previous years",
+            "E": "the handouts with research sources"
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "In which <b>TWO</b> ways do both Jess and Tom decide to change their proposals?",
+          "options": {
+            "A": "by giving a rationale for their action plans",
+            "B": "by being less specific about the outcome",
+            "C": "by adding a video diary presentation",
+            "D": "by providing a timeline and a mind map",
+            "E": "by making their notes more evaluative"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "Which personal meaning do the students decide to give to each of the following pictures?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Personal meanings",
+          "list": {
+            "A": "a childhood memory",
+            "B": "hope for the future",
+            "C": "fast movement",
+            "D": "a potential threat",
+            "E": "the power of colour",
+            "F": "the continuity of life",
+            "G": "protection of nature",
+            "H": "a confused attitude to nature"
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Falcon (Landseer)"
+            },
+            {
+              "n": 26,
+              "label": "Fish hawk (Audubon)"
+            },
+            {
+              "n": 27,
+              "label": "Kingfisher (van Gogh)"
+            },
+            {
+              "n": 28,
+              "label": "Portrait of William Wells"
+            },
+            {
+              "n": 29,
+              "label": "Vairumati (Gauguin)"
+            },
+            {
+              "n": 30,
+              "label": "Portrait of Giovanni de Medici"
+            }
+          ],
+          "answers": {
+            "25": "D",
+            "26": "C",
+            "27": "A",
+            "28": "H",
+            "29": "F",
+            "30": "G"
+          }
+        }
+      ]
+    }
+  ]
+}
