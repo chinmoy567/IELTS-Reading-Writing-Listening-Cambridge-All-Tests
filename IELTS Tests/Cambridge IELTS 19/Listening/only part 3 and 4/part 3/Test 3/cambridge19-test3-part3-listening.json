@@ -1,0 +1,119 @@
+{
+  "title": "Cambridge 19 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Science experiment for Year 12 students",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Science experiment for Year 12 students",
+          "questions": [
+            {
+              "n": 21,
+              "text": "How does Clare feel about the students in her Year 12 science class?",
+              "options": {
+                "A": "worried that they are not making progress",
+                "B": "challenged by their poor behaviour in class",
+                "C": "frustrated at their lack of interest in the subject"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 22,
+              "text": "How does Jake react to Clare’s suggestion about an experiment based on children’s diet?",
+              "options": {
+                "A": "He is concerned that the results might not be meaningful.",
+                "B": "He feels some of the data might be difficult to obtain.",
+                "C": "He suspects that the conclusions might be upsetting."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "What problem do they agree may be involved in an experiment involving animals?",
+              "options": {
+                "A": "Any results may not apply to humans.",
+                "B": "It may be complicated to get permission.",
+                "C": "Students may not be happy about animal experiments."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "What question do they decide the experiment should address?",
+              "options": {
+                "A": "Are mice capable of controlling their food intake?",
+                "B": "Does an increase in sugar lead to health problems?",
+                "C": "How much do supplements of different kinds affect health?"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "Clare might also consider doing another experiment involving",
+              "options": {
+                "A": "other types of food supplement.",
+                "B": "different genetic strains of mice.",
+                "C": "varying amounts of exercise."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the flowchart below.<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 26–30.",
+          "list": {
+            "A": "size",
+            "B": "escape",
+            "C": "age",
+            "D": "water",
+            "E": "cereal",
+            "F": "calculations",
+            "G": "changes",
+            "H": "colour"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "Choose mice which are all the same {26} ............."
+            },
+            {
+              "n": 27,
+              "label": "Divide the mice into two groups, each with a different {27} ............."
+            },
+            {
+              "n": 28,
+              "label": "Feed group B the same, but also sugar contained in {28} ............."
+            },
+            {
+              "n": 29,
+              "label": "Place them in a weighing chamber to prevent {29} ............."
+            },
+            {
+              "n": 30,
+              "label": "Do all necessary {30} ............."
+            }
+          ],
+          "answers": {
+            "26": "C",
+            "27": "H",
+            "28": "E",
+            "29": "B",
+            "30": "F"
+          }
+        }
+      ]
+    }
+  ]
+}

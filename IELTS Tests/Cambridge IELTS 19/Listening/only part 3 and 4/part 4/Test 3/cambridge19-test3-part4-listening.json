@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 19 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Microplastics",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Microplastics",
+          "text": "<b>Where microplastics come from</b><br>• fibres from some {31} ............... during washing<br>• the breakdown of large pieces of plastic<br>• waste from industry<br>• the action of vehicle tyres on roads<br><br><b>Effects of microplastics</b><br>• They cause injuries to the {32} ............... of wildlife and affect their digestive systems.<br>• They enter the food chain, e.g., in bottled and tap water, {33} ............... and seafood.<br>• They may not affect human health, but they are already banned in skin cleaning products and {34} ............... in some countries.<br>• Microplastics enter the soil through the air, rain and {35} ...............<br><br><b>Microplastics in the soil – a study by Anglia Ruskin University</b><br>• Earthworms are important because they add {36} ............... to the soil.<br>• The study aimed to find whether microplastics in earthworms affect the {37} ............... of plants.<br>• The study found that microplastics caused:<br>&nbsp;&nbsp;– {38} ............... loss in earthworms<br>&nbsp;&nbsp;– fewer seeds to germinate<br>&nbsp;&nbsp;– a rise in the level of {39} ............... in the soil.<br>The study concluded:<br>&nbsp;&nbsp;– soil should be seen as an important natural process.<br>&nbsp;&nbsp;– changes to soil damage both ecosystems and {40} ...............",
+          "answers": {
+            "31": "clothing",
+            "32": "mouths",
+            "33": "salt",
+            "34": "toothpaste",
+            "35": "fertilisers|fertilizers",
+            "36": "nutrients",
+            "37": "growth",
+            "38": "weight",
+            "39": "acid",
+            "40": "society"
+          }
+        }
+      ]
+    }
+  ]
+}
