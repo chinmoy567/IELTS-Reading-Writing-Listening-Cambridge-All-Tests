@@ -1,0 +1,119 @@
+{
+  "title": "Cambridge 18 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Talk on jobs in fashion design",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What problem did Chantal have at the start of the talk?",
+              "options": {
+                "A": "Her view of the speaker was blocked.",
+                "B": "She was unable to find an empty seat.",
+                "C": "The students next to her were talking."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "What were Hugo and Chantal surprised to hear about the job market?",
+              "options": {
+                "A": "It has become more competitive than it used to be.",
+                "B": "There is more variety in it than they had realised.",
+                "C": "Some areas of it are more exciting than others."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "Hugo and Chantal agree that the speaker’s message was",
+              "options": {
+                "A": "unfair to them at times.",
+                "B": "hard for them to follow.",
+                "C": "critical of the industry."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "What do Hugo and Chantal criticise about their school careers advice?",
+              "options": {
+                "A": "when they received the advice",
+                "B": "how much advice was given",
+                "C": "who gave the advice"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "When discussing their future, Hugo and Chantal disagree on",
+              "options": {
+                "A": "which is the best career in fashion.",
+                "B": "when to choose a career in fashion.",
+                "C": "why they would like a career in fashion."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 26,
+              "text": "How does Hugo feel about being an unpaid assistant?",
+              "options": {
+                "A": "He is realistic about the practice.",
+                "B": "He feels the practice is dishonest.",
+                "C": "He thinks others want to change the practice."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 27,
+          "to": 28,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> mistakes did the speaker admit she made in her first job?",
+          "options": {
+            "A": "being dishonest to her employer",
+            "B": "paying too much attention to how she looked",
+            "C": "expecting to become well known",
+            "D": "trying to earn a lot of money",
+            "E": "openly disliking her client"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> pieces of retail information do Hugo and Chantal agree would be useful?",
+          "options": {
+            "A": "the reasons people return fashion items",
+            "B": "how much time people have to shop for clothes",
+            "C": "fashion designs people want but can’t find",
+            "D": "the best time of year for fashion buying",
+            "E": "the most popular fashion sizes"
+          },
+          "answers": [
+            "A",
+            "C"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 18 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Elephant translocation",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Elephant translocation",
+          "text": "<b>Reasons for overpopulation at Majete National Park</b><br><br>• strict enforcement of anti-poaching laws<br>• successful breeding<br><br><b>Problems caused by elephant overpopulation</b><br><br>• greater competition, causing hunger for elephants<br>• damage to {31} in the park<br><br><b>The translocation process</b><br><br>• a suitable group of elephants from the same {32} was selected<br>• vets and park staff made use of {33} to help guide the elephants into an open plain<br>• elephants were immobilised with tranquillisers<br>  – this process had to be completed quickly to reduce {34}<br>  – elephants had to be turned on their {35} to avoid damage to their lungs<br>  – elephants’ {36} had to be monitored constantly<br>  – tracking devices were fitted to the matriarchs<br>  – data including the size of their tusks and {37} was taken<br>• elephants were taken by truck to their new reserve<br><br><b>Advantages of translocation at Nkhotakota Wildlife Park</b><br><br>• {38} opportunities<br>• a reduction in the number of poachers and {39}<br>• an example of conservation that other parks can follow<br>• an increase in {40} as a contributor to GDP",
+          "answers": {
+            "31": "fences",
+            "32": "family",
+            "33": "helicopters",
+            "34": "stress",
+            "35": "sides",
+            "36": "breathing",
+            "37": "feet",
+            "38": "employment",
+            "39": "weapons",
+            "40": "tourism"
+          }
+        }
+      ]
+    }
+  ]
+}
