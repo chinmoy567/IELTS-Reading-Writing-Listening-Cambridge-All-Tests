@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 20 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 12,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Developing food trends",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Developing food trends",
+          "text": "• The growth in interest in food fashions started with {31} of food being shared on social media.<br>• The UK food industry is constantly developing products which are new or different.<br>• Influencers on social media become ‘ambassadors’ for a brand.<br>&nbsp;&nbsp;- Sales of {32} food brands have grown rapidly this way.<br>• Supermarkets track demand for ingredients on social media.<br>&nbsp;&nbsp;- Famous {33} are influential.<br><br><b>Marketing campaigns</b><br>• The avocado:<br>&nbsp;&nbsp;- {34} were invited to visit growers in South Africa.<br>&nbsp;&nbsp;- Advertising focused on its {35} benefits.<br>• Oat milk:<br>&nbsp;&nbsp;- A Swedish brand’s media campaign received publicity by upsetting competitors.<br>&nbsp;&nbsp;- Promotion in the USA through {36} shops reduced the need for advertising.<br>&nbsp;&nbsp;- It appealed to consumers who are concerned about the {37}.<br>• Norwegian skrei:<br>&nbsp;&nbsp;- has helped strengthen the {38} of Norwegian seafood.<br><br><b>Ethical concerns</b><br>• Quinoa:<br>&nbsp;&nbsp;- Its success led to an increase in its {39}.<br>&nbsp;&nbsp;- Overuse of resources resulted in poor quality {40}.",
+          "answers": {
+            "31": "photos|photographs|pictures",
+            "32": "vegan",
+            "33": "chefs|cooks",
+            "34": "journalists|reporters",
+            "35": "health",
+            "36": "coffee",
+            "37": "environment",
+            "38": "reputation",
+            "39": "price|cost",
+            "40": "soil"
+          }
+        }
+      ]
+    }
+  ]
+}

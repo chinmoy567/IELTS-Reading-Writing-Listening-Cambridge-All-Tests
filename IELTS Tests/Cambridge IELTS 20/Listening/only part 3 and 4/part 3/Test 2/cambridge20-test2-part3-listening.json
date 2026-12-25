@@ -1,0 +1,118 @@
+{
+  "title": "Cambridge 20 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Human geography",
+      "groups": [
+        {
+          "type": "dnd",
+          "from": 21,
+          "to": 25,
+          "instructions": "What is Rosie and Colin’s opinion about each of the following aspects of human geography?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 21–25.",
+          "title": "Aspects of human geography",
+          "list": {
+            "A": "The information given about this was too vague.",
+            "B": "This may not be relevant to their course.",
+            "C": "This will involve only a small number of statistics.",
+            "D": "It will be easy to find facts about this.",
+            "E": "The facts about this may not be reliable.",
+            "F": "No useful research has been done on this.",
+            "G": "The information provided about this was interesting."
+          },
+          "items": [
+            {
+              "n": 21,
+              "label": "Population"
+            },
+            {
+              "n": 22,
+              "label": "Health"
+            },
+            {
+              "n": 23,
+              "label": "Economies"
+            },
+            {
+              "n": 24,
+              "label": "Culture"
+            },
+            {
+              "n": 25,
+              "label": "Poverty"
+            }
+          ],
+          "answers": {
+            "21": "D",
+            "22": "G",
+            "23": "B",
+            "24": "A",
+            "25": "E"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 26,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 26,
+              "text": "Rosie says that in her own city the main problem is",
+              "options": {
+                "A": "crime.",
+                "B": "housing.",
+                "C": "unemployment."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 27,
+              "text": "What recent additions to the outskirts of their cities are both students happy about?",
+              "options": {
+                "A": "conference centres",
+                "B": "sports centres",
+                "C": "retail centres"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 28,
+              "text": "The students agree that developing disused industrial sites may",
+              "options": {
+                "A": "have unexpected costs.",
+                "B": "damage the urban environment.",
+                "C": "destroy valuable historical buildings."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 29,
+              "text": "The students will mention Masdar City as an example of an attempt to achieve",
+              "options": {
+                "A": "daily collections for waste recycling.",
+                "B": "sustainable energy use.",
+                "C": "free transport for everyone."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 30,
+              "text": "When discussing the ecotown of Greenhill Abbots, Colin is uncertain about",
+              "options": {
+                "A": "what its objectives were.",
+                "B": "why there was opposition to it.",
+                "C": "how much of it has actually been built."
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
