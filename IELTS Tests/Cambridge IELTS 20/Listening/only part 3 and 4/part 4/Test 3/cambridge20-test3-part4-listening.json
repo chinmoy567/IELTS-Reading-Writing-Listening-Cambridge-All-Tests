@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 20 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Inclusive design",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Inclusive design",
+          "text": "<b>Definition</b><br>Designing products that can be accessed by a diverse range of people without the need for any {31}.<br>Not the same as universal design: that is design for everyone, including catering for people with {32} problems.<br><br><b>Examples of inclusive design</b><br>• {33} which are adjustable, avoiding back or neck problems<br>• {34} in public toilets which are easier to use<br>• To assist the elderly:<br>&nbsp;&nbsp;- designers avoid using {35} in interfaces<br>&nbsp;&nbsp;- people can make commands using a mouse, keyboard or their {36}<br><br><b>Impact of non-inclusive designs</b><br><i>Access</i><br>• Loss of independence for disabled people.<br><i>Safety</i><br>• Seatbelts are especially problematic for {37} women.<br>• PPE jackets are often unsuitable because of the size of women’s {38}.<br>• PPE for female {39} officers dealing with emergencies is the worst.<br><i>Comfort in the workplace</i><br>• The {40} in offices is often too low for women.",
+          "answers": {
+            "31": "adaptation",
+            "32": "cognitive",
+            "33": "desks",
+            "34": "taps",
+            "35": "blue",
+            "36": "voice",
+            "37": "pregnant",
+            "38": "shoulders",
+            "39": "police",
+            "40": "temperature"
+          }
+        }
+      ]
+    }
+  ]
+}

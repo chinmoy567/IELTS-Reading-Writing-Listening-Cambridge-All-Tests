@@ -1,0 +1,122 @@
+{
+  "title": "Cambridge 20 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Theatre programmes",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A, B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Finn was pleased to discover that their topic",
+              "options": {
+                "A": "was not familiar to their module leader.",
+                "B": "had not been chosen by other students.",
+                "C": "did not prove to be difficult to research."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "Maya says a mistaken belief about theatre programmes is that",
+              "options": {
+                "A": "theatres pay companies to produce them.",
+                "B": "few theatre-goers buy them nowadays.",
+                "C": "they contain far more adverts than previously."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "Finn was surprised that, in early British theatre, programmes",
+              "options": {
+                "A": "were difficult for audiences to obtain.",
+                "B": "were given out free of charge.",
+                "C": "were seen as a kind of contract."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "Maya feels their project should include an explanation of why companies of actors",
+              "options": {
+                "A": "promoted their own plays.",
+                "B": "performed plays outdoors.",
+                "C": "had to tour with their plays."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "Finn and Maya both think that, compared to nineteenth-century programmes, those from the eighteenth century",
+              "options": {
+                "A": "were more original.",
+                "B": "were more colourful.",
+                "C": "were more informative."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 26,
+              "text": "Maya doesn’t fully understand why, in the twentieth century,",
+              "options": {
+                "A": "very few theatre programmes were printed in the USA.",
+                "B": "British theatre programmes failed to develop for so long.",
+                "C": "theatre programmes in Britain copied fashions from the USA."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "What comment is made about the programme for each of the following shows?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to Questions 27–30.",
+          "title": "Comments about programme",
+          "list": {
+            "A": "Its origin is somewhat controversial.",
+            "B": "It is historically significant for a country.",
+            "C": "It was effective at attracting audiences.",
+            "D": "It is included in a recent project.",
+            "E": "It contains insights into the show.",
+            "F": "It resembles an artwork."
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "Ruy Blas"
+            },
+            {
+              "n": 28,
+              "label": "Man of La Mancha"
+            },
+            {
+              "n": 29,
+              "label": "The Tragedy of Jane Shore"
+            },
+            {
+              "n": 30,
+              "label": "The Sailors’ Festival"
+            }
+          ],
+          "answers": {
+            "27": "F",
+            "28": "E",
+            "29": "B",
+            "30": "D"
+          }
+        }
+      ]
+    }
+  ]
+}
