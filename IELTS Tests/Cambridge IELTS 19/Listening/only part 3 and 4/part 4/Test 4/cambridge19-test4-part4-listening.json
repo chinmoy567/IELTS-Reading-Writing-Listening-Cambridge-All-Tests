@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 19 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Tree planting",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Tree planting",
+          "text": "<b>Reforestation projects should:</b><br>• include a range of tree species<br>• not include invasive species because of possible {31} ............... with native species<br>• aim to capture carbon, protect the environment and provide sustainable sources of {32} ............... for local people<br>• use tree seeds with a high genetic diversity to increase resistance to {33} ............... and climate change<br>• plant trees on previously forested land which is in a bad condition, not select land which is being used for {34} ...............<br><br><b>Large-scale reforestation projects</b><br>• Base planning decisions on information from accurate {35} ...............<br>• Drones are useful for identifying areas in Brazil which are endangered by keeping {36} ............... and illegal logging.<br><br><b>Lampang Province, Northern Thailand</b><br>• A forest was restored in an area damaged by mining.<br>• A variety of native fig trees were planted, which are important for<br>&nbsp;&nbsp;– supporting many wildlife species<br>&nbsp;&nbsp;– increasing the {37} ............... of recovery by attracting animals and birds, e.g., {38} ............... were soon attracted to the area.<br><br><b>Involving local communities</b><br>• Destruction of mangrove forests in Madagascar made it difficult for people to make a living from {39} ...............<br>• The mangrove reforestation project:<br>&nbsp;&nbsp;– provided employment for local people<br>&nbsp;&nbsp;– restored a healthy ecosystem<br>&nbsp;&nbsp;– protects against the higher risk of {40} ...............",
+          "answers": {
+            "31": "competition",
+            "32": "food",
+            "33": "disease",
+            "34": "agriculture",
+            "35": "maps",
+            "36": "cattle",
+            "37": "speed",
+            "38": "monkeys",
+            "39": "fishing",
+            "40": "flooding"
+          }
+        }
+      ]
+    }
+  ]
+}

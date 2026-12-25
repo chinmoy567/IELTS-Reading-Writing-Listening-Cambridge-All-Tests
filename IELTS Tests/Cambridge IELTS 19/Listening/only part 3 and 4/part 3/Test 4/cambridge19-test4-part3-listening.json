@@ -1,0 +1,117 @@
+{
+  "title": "Cambridge 19 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Kieran thinks the packing advice given by Jane’s grandfather is",
+              "options": {
+                "A": "common sense.",
+                "B": "hard to follow.",
+                "C": "over-protective."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "How does Jane feel about the books her grandfather has given her?",
+              "options": {
+                "A": "They are not worth keeping.",
+                "B": "They should go to a collector.",
+                "C": "They have sentimental value for her."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "Jane and Kieran agree that hardback books should be",
+              "options": {
+                "A": "put out on display.",
+                "B": "given as gifts to visitors.",
+                "C": "more attractively designed."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "While talking about taking a book from a shelf, Jane",
+              "options": {
+                "A": "describes the mistakes other people make doing it.",
+                "B": "reflects on a significant childhood experience.",
+                "C": "explains why some books are easier to remove than others."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 25,
+              "text": "What do Jane and Kieran suggest about new books?",
+              "options": {
+                "A": "Their parents liked buying them as presents.",
+                "B": "They would like to buy more of them.",
+                "C": "Not everyone can afford them."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "Where does Jane’s grandfather keep each of the following types of books in his shop?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 26–30.",
+          "title": "Types of books",
+          "list": {
+            "A": "near the entrance",
+            "B": "in the attic",
+            "C": "at the back of the shop",
+            "D": "on a high shelf",
+            "E": "near the stairs",
+            "F": "in a specially designed space",
+            "G": "within the café"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "rare books"
+            },
+            {
+              "n": 27,
+              "label": "children’s books"
+            },
+            {
+              "n": 28,
+              "label": "unwanted books"
+            },
+            {
+              "n": 29,
+              "label": "requested books"
+            },
+            {
+              "n": 30,
+              "label": "coursebooks"
+            }
+          ],
+          "answers": {
+            "26": "D",
+            "27": "F",
+            "28": "A",
+            "29": "C",
+            "30": "G"
+          }
+        }
+      ]
+    }
+  ]
+}
