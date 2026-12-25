@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 21 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Challenges facing the cruise ship industry",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Challenges facing the cruise ship industry",
+          "text": "<b>Problems with overtourism</b><br>• {31} is one of the worst problems.<br>• A tourist {32} is being introduced in some cities to reduce numbers, e.g. Barcelona.<br>• Bruges: action was taken to limit day trips from the nearby port because the city was becoming a 'theme park' (e.g. many shops were only stocking {33} and souvenirs).<br>• Dubrovnik: limits the number of tourists by managing the {34} of cruise ship arrivals.<br><br><b>Problems of perception</b><br>• Cruises are generally associated with the elderly.<br>• There is an assumption about the {35} of cruises.<br>• People think there may be too many {36}.<br><br><b>Solutions</b><br>Cruise lines are attracting younger customers by:<br>• becoming more sustainable e.g. using hybrid engines.<br>• having a wide range of activities e.g. boxing, {37} and well-being programmes.<br>• offering a diverse selection of food including {38} options.<br>• providing reliable {39}.<br>• improving marketing on social media with high quality {40}.",
+          "answers": {
+            "31": "Pollution|pollution",
+            "32": "tax",
+            "33": "chocolate",
+            "34": "timing",
+            "35": "cost",
+            "36": "rules",
+            "37": "diving",
+            "38": "vegan",
+            "39": "wifi",
+            "40": "videos"
+          }
+        }
+      ]
+    }
+  ]
+}
