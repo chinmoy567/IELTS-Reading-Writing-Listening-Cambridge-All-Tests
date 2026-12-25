@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 19 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Tardigrades",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Tardigrades",
+          "text": "• more than 1,000 species, 0.05–1.2 millimetres long<br>• also known as water ‘bears’ (due to how they {31} ...............) and ‘moss piglets’<br><br><b>Physical appearance</b><br>• a {32} ............... round body and four pairs of legs<br>• claws or {33} ............... for gripping<br>• absence of respiratory organs<br>• body filled with a liquid that carries both {34} ............... and blood<br>• mouth shaped like a {35} ............... with teeth called stylets<br><br><b>Habitat</b><br>• often found at the bottom of a lake or on plants<br>• very resilient and can exist in very low or high {36} ...............<br><br><b>Cryptobiosis</b><br>• In dry conditions, they roll into a ball called a ‘tun’.<br>• They stay alive with a much lower metabolism than usual.<br>• A type of {37} ............... ensures their DNA is not damaged.<br>• Research is underway to find out how many days they can stay alive in {38} ...............<br><br><b>Feeding</b><br>• consume liquids, e.g., those found in moss or {39} ...............<br>• may eat other tardigrades<br><br><b>Conservation status</b><br>• They are not considered to be {40} ...............",
+          "answers": {
+            "31": "move",
+            "32": "short",
+            "33": "discs",
+            "34": "oxygen",
+            "35": "tube",
+            "36": "temperatures",
+            "37": "protein",
+            "38": "space",
+            "39": "seaweed",
+            "40": "endangered"
+          }
+        }
+      ]
+    }
+  ]
+}

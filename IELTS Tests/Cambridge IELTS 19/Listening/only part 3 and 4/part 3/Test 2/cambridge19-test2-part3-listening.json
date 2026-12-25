@@ -1,0 +1,129 @@
+{
+  "title": "Cambridge 19 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "At first, Don thought the topic of recycling footwear might be too",
+              "options": {
+                "A": "limited in scope.",
+                "B": "hard to research.",
+                "C": "boring for listeners."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "When discussing trainers, Bella and Don disagree about",
+              "options": {
+                "A": "how popular they are among young people.",
+                "B": "how suitable they are for school.",
+                "C": "how quickly they wear out."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "Bella says that she sometimes recycles shoes because",
+              "options": {
+                "A": "they no longer fit.",
+                "B": "she no longer likes them.",
+                "C": "they are no longer in fashion."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "What did the article say that confused Don?",
+              "options": {
+                "A": "Public consumption of footwear has risen.",
+                "B": "Less footwear is recycled now than in the past.",
+                "C": "People dispose of more footwear than they used to."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 28,
+          "instructions": "What reasons did the recycling manager give for rejecting footwear, according to the students?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to Questions 25–28.",
+          "title": "Footwear",
+          "list": {
+            "A": "one shoe was missing",
+            "B": "the colour of one shoe had faded",
+            "C": "one shoe had a hole in it",
+            "D": "the shoes were brand new",
+            "E": "the shoes were too dirty",
+            "F": "the stitching on the shoes was broken"
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "the high-heeled shoes"
+            },
+            {
+              "n": 26,
+              "label": "the ankle boots"
+            },
+            {
+              "n": 27,
+              "label": "the baby shoes"
+            },
+            {
+              "n": 28,
+              "label": "the trainers"
+            }
+          ],
+          "answers": {
+            "25": "E",
+            "26": "B",
+            "27": "A",
+            "28": "C"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 29,
+              "text": "Why did the project to make ‘new’ shoes out of old shoes fail?",
+              "options": {
+                "A": "People believed the ‘new’ pairs of shoes were unhygienic.",
+                "B": "There were not enough good parts to use in the old shoes.",
+                "C": "The shoes in the ‘new’ pairs were not completely alike."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 30,
+              "text": "Bella and Don agree that they can present their topic",
+              "options": {
+                "A": "from a new angle.",
+                "B": "with relevant images.",
+                "C": "in a straightforward way."
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
