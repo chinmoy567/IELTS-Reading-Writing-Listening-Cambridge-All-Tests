@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 15 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Early history of keeping clean",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Early history of keeping clean",
+          "text": "<b>Prehistoric times:</b><br>• water was used to wash off {31}<br><b>Ancient Babylon:</b><br>• soap-like material found in {32} cylinders<br><b>Ancient Greece:</b><br>• people cleaned themselves with sand and other substances<br>• used a strigil – scraper made of {33}<br>• washed clothes in streams<br><b>Ancient Germany and Gaul:</b><br>• used soap to colour their {34}<br><b>Ancient Rome:</b><br>• animal fat, ashes and clay mixed through action of rain, used for washing clothes<br>• from about 312 BC, water carried to Roman {35} by aqueducts<br><b>Europe in Middle Ages:</b><br>• decline in bathing contributed to occurrence of {36}<br>• {37} began to be added to soap<br><b>Europe from 17th century:</b><br>• 1600s: cleanliness and bathing started becoming usual<br>• 1791: Leblanc invented a way of making soda ash from {38}<br>• early 1800s: Chevreul turned soapmaking into a {39}<br>• from 1800s, there was no longer a {40} on soap",
+          "answers": {
+            "31": "mud",
+            "32": "clay",
+            "33": "metal",
+            "34": "hair",
+            "35": "bath|baths",
+            "36": "disease|diseases",
+            "37": "perfume",
+            "38": "salt",
+            "39": "science",
+            "40": "tax"
+          }
+        }
+      ]
+    }
+  ]
+}

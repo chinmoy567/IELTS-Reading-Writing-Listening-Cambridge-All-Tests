@@ -1,0 +1,66 @@
+{
+  "title": "Cambridge 15 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "What Hazel should analyse about items in newspapers:",
+          "text": "What Hazel should analyse about items in newspapers:<br>• what {21} the item is on<br>• the {22} of the item, including the headline<br>• any {23} accompanying the item<br>• the {24} of the item, e.g. what’s made prominent<br>• the writer’s main {25}<br>• the {26} the writer may make about the reader",
+          "answers": {
+            "21": "page",
+            "22": "size",
+            "23": "graphic|graphics",
+            "24": "structure",
+            "25": "purpose",
+            "26": "assumption|assumptions"
+          }
+        },
+        {
+          "type": "classify",
+          "from": 27,
+          "to": 30,
+          "instructions": "What does Hazel decide to do about each of the following types of articles?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to Questions 27–30.",
+          "title": "Types of articles",
+          "list": {
+            "A": "She will definitely look for a suitable article.",
+            "B": "She may look for a suitable article.",
+            "C": "She definitely won’t look for an article."
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "national news item"
+            },
+            {
+              "n": 28,
+              "label": "editorial"
+            },
+            {
+              "n": 29,
+              "label": "human interest"
+            },
+            {
+              "n": 30,
+              "label": "arts"
+            }
+          ],
+          "answers": {
+            "27": "A",
+            "28": "C",
+            "29": "C",
+            "30": "B"
+          }
+        }
+      ]
+    }
+  ]
+}
