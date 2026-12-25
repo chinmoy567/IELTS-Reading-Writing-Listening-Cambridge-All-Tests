@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 18 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Space Traffic Management",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Space Traffic Management",
+          "text": "<b>A Space Traffic Management system</b><br><br>• is a concept similar to Air Traffic Control, but for satellites rather than planes.<br>• would aim to set up legal and {31} ways of improving safety.<br>• does not actually exist at present.<br><br><b>Problems in developing effective Space Traffic Management</b><br><br>• Satellites are now quite {32} and therefore more widespread (e.g. there are constellations made up of {33} of satellites).<br>• At present, satellites are not required to transmit information to help with their {34}.<br>• There are few systems for {35} satellites.<br>• Small pieces of debris may be difficult to identify.<br>• Operators may be unwilling to share details of satellites used for {36} or commercial reasons.<br>• It may be hard to collect details of the object’s {37} at a given time.<br>• Scientists can only make a {38} about where the satellite will go.<br><br><b>Solutions</b><br><br>• Common standards should be agreed on for the presentation of information.<br>• The information should be combined in one {39}.<br>• A coordinated system must be designed to create {40} in its users.",
+          "answers": {
+            "31": "technical",
+            "32": "cheap",
+            "33": "thousands",
+            "34": "identification",
+            "35": "tracking",
+            "36": "military",
+            "37": "location",
+            "38": "prediction",
+            "39": "database",
+            "40": "trust"
+          }
+        }
+      ]
+    }
+  ]
+}

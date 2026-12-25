@@ -1,0 +1,100 @@
+{
+  "title": "Cambridge 18 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> opinions about the Luddites do the students express?",
+          "options": {
+            "A": "Their actions were ineffective.",
+            "B": "They are still influential today.",
+            "C": "They have received unfair criticism.",
+            "D": "They were proved right.",
+            "E": "Their attitude is understandable."
+          },
+          "answers": [
+            "A",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> predictions about the future of work are the students doubtful about?",
+          "options": {
+            "A": "Work will be more rewarding.",
+            "B": "Unemployment will fall.",
+            "C": "People will want to delay retiring.",
+            "D": "Working hours will be shorter.",
+            "E": "People will change jobs more frequently."
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What comment do the students make about each of the following jobs?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 25–30.",
+          "title": "Comments",
+          "list": {
+            "A": "These jobs are likely to be at risk.",
+            "B": "Their role has become more interesting in recent years.",
+            "C": "The number of people working in this sector has fallen dramatically.",
+            "D": "This job will require more qualifications.",
+            "E": "Higher disposable income has led to a huge increase in jobs.",
+            "F": "There is likely to be a significant rise in demand for this service.",
+            "G": "Both employment and productivity have risen."
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Accountants"
+            },
+            {
+              "n": 26,
+              "label": "Hairdressers"
+            },
+            {
+              "n": 27,
+              "label": "Administrative staff"
+            },
+            {
+              "n": 28,
+              "label": "Agricultural workers"
+            },
+            {
+              "n": 29,
+              "label": "Care workers"
+            },
+            {
+              "n": 30,
+              "label": "Bank clerks"
+            }
+          ],
+          "answers": {
+            "25": "G",
+            "26": "E",
+            "27": "B",
+            "28": "C",
+            "29": "F",
+            "30": "A"
+          }
+        }
+      ]
+    }
+  ]
+}
