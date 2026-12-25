@@ -1,0 +1,111 @@
+{
+  "title": "Cambridge 15 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "dnd",
+          "from": 21,
+          "to": 26,
+          "instructions": "What did findings of previous research claim about the personality traits a child is likely to have because of their position in the family?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 21–26.",
+          "title": "Personality Traits",
+          "list": {
+            "A": "outgoing",
+            "B": "selfish",
+            "C": "independent",
+            "D": "attention-seeking",
+            "E": "introverted",
+            "F": "co-operative",
+            "G": "caring",
+            "H": "competitive"
+          },
+          "items": [
+            {
+              "n": 21,
+              "label": "the eldest child"
+            },
+            {
+              "n": 22,
+              "label": "a middle child"
+            },
+            {
+              "n": 23,
+              "label": "the youngest child"
+            },
+            {
+              "n": 24,
+              "label": "a twin"
+            },
+            {
+              "n": 25,
+              "label": "an only child"
+            },
+            {
+              "n": 26,
+              "label": "a child with much older siblings"
+            }
+          ],
+          "answers": {
+            "21": "G",
+            "22": "F",
+            "23": "A",
+            "24": "E",
+            "25": "B",
+            "26": "C"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 27,
+          "to": 28,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 27,
+              "text": "What do the speakers say about the evidence relating to birth order and academic success?",
+              "options": {
+                "A": "There is conflicting evidence about whether oldest children perform best in intelligence tests.",
+                "B": "There is little doubt that birth order has less influence on academic achievement than socio-economic status.",
+                "C": "Some studies have neglected to include important factors such as family size."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 28,
+              "text": "What does Ruth think is surprising about the difference in oldest children’s academic performance?",
+              "options": {
+                "A": "It is mainly thanks to their roles as teachers for their younger siblings.",
+                "B": "The advantages they have only lead to a slightly higher level of achievement.",
+                "C": "The extra parental attention they receive at a young age makes little difference."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> experiences of sibling rivalry do the speakers agree has been valuable for them?",
+          "options": {
+            "A": "learning to share",
+            "B": "learning to stand up for oneself",
+            "C": "learning to be a good loser",
+            "D": "learning to be tolerant",
+            "E": "learning to say sorry"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        }
+      ]
+    }
+  ]
+}
