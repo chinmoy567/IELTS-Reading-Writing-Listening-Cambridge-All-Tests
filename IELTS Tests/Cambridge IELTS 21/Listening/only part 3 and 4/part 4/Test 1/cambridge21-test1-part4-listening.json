@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 21 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Sources of rubber",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Sources of rubber",
+          "text": "Three resources which are essential for industrial civilisation<br>• {31}<br>• fossil fuels<br>• rubber<br><br><b>Natural rubber</b><br>This mainly comes from the Pará rubber tree, now cultivated in South-East Asia.<br>The supply is limited because<br>• the growth of the tree is {32}<br>• production cannot easily be adjusted because of increasing or decreasing {33}<br>• the tree only grows near the {34}<br>• extracting the latex (rubber) is labour-intensive<br>• it is very difficult to {35} rubber after production.<br><br><b>New threats include</b><br>• lack of genetic diversity, leading to danger of disease caused by a {36}<br>• a shift to the cultivation of palm oil<br>• extreme {37} events.<br><br><b>Synthetic rubber</b><br>• may be used for engine parts and cooking utensils<br>• is less {38} than natural rubber<br>• is unsuitable for many purposes e.g. the tyres of aircraft.<br><br><b>An alternative source of natural rubber</b><br>• A wild flower (a type of dandelion) has rubber in its {39}.<br>• It can be grown in many locations and does not require good {40}.",
+          "answers": {
+            "31": "metal|metals|metal(s)",
+            "32": "slow",
+            "33": "demand",
+            "34": "equator",
+            "35": "recycle",
+            "36": "fungus",
+            "37": "weather",
+            "38": "strong",
+            "39": "roots",
+            "40": "soil"
+          }
+        }
+      ]
+    }
+  ]
+}

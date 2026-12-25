@@ -1,0 +1,101 @@
+{
+  "title": "Cambridge 21 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> features of the lecture on ocean biodiversity had the greatest impact on the students?",
+          "options": {
+            "A": "the references to local problems",
+            "B": "the broad focus of the examples",
+            "C": "the practical suggestions for solutions",
+            "D": "the type of issues discussed",
+            "E": "the implications for government policy"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> details about the research project particularly impressed the students?",
+          "options": {
+            "A": "the team's previous successes",
+            "B": "its wide geographical scale",
+            "C": "the use of new technology",
+            "D": "the extensive statistical evidence",
+            "E": "the large range of specialists involved"
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What is the students' opinion of each of the following resources related to ocean biodiversity?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Opinions",
+          "list": {
+            "A": "This is aimed at a very specialist audience.",
+            "B": "This is now rather outdated.",
+            "C": "This was an effective description of a new danger.",
+            "D": "This suggests possible ways to improve the situation.",
+            "E": "This does not give a balanced account.",
+            "F": "This is too predictable to be useful.",
+            "G": "This gives insufficient evidence for its claims.",
+            "H": "This gives a clear explanation of the problems."
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Article on invasive lionfish"
+            },
+            {
+              "n": 26,
+              "label": "Documentary on microplastics"
+            },
+            {
+              "n": 27,
+              "label": "Podcast on ocean pollution"
+            },
+            {
+              "n": 28,
+              "label": "Book on coastal ecosystems"
+            },
+            {
+              "n": 29,
+              "label": "Article on metal toxicity"
+            },
+            {
+              "n": 30,
+              "label": "Podcast on floating marine cities"
+            }
+          ],
+          "answers": {
+            "25": "G",
+            "26": "B",
+            "27": "F",
+            "28": "H",
+            "29": "A",
+            "30": "E"
+          }
+        }
+      ]
+    }
+  ]
+}
