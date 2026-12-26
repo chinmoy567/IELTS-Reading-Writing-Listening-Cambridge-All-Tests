@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 11 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "DESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "DESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL",
+          "text": "<b>Introduction</b><br>The designer of a public building may need to consider the building’s<br>• function<br>• physical and {31} context<br>• symbolic meaning<br><br><b>Location and concept of the Concert Hall</b><br>On the site of a disused {32}<br>Beside a {33}<br>The design is based on the concept of a mystery<br><br><b>Building design</b><br>It’s approached by a {34} for pedestrians<br>The building is the shape of a {35}<br>One exterior wall acts as a large {36}<br>In the auditorium:<br>• the floor is built on huge pads made of {37}<br>• the walls are made of local wood and are {38} in shape<br>• ceiling panels and {39} on walls allow adjustment of acoustics<br><br><b>Evaluation</b><br>Some critics say the {40} style of the building is inappropriate",
+          "answers": {
+            "31": "social",
+            "32": "factory",
+            "33": "canal",
+            "34": "bridge",
+            "35": "box",
+            "36": "screen",
+            "37": "rubber",
+            "38": "curved",
+            "39": "curtains",
+            "40": "international"
+          }
+        }
+      ]
+    }
+  ]
+}

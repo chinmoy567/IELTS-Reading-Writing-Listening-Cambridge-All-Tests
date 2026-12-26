@@ -1,0 +1,120 @@
+{
+  "title": "Cambridge 11 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Rocky Bay field trip",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Rocky Bay field trip",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What do the students agree should be included in their aims?",
+              "options": {
+                "A": "factors affecting where organisms live",
+                "B": "the need to preserve endangered species",
+                "C": "techniques for classifying different organisms"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "What equipment did they forget to take on the Field Trip?",
+              "options": {
+                "A": "string",
+                "B": "a compass",
+                "C": "a ruler"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "In Helen’s procedure section, Colin suggests a change in",
+              "options": {
+                "A": "the order in which information is given.",
+                "B": "the way the information is divided up.",
+                "C": "the amount of information provided."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "What do they say about the method they used to measure wave speed?",
+              "options": {
+                "A": "It provided accurate results.",
+                "B": "It was simple to carry out.",
+                "C": "It required special equipment."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 25,
+              "text": "What mistake did Helen make when first drawing the map?",
+              "options": {
+                "A": "She chose the wrong scale.",
+                "B": "She stood in the wrong place.",
+                "C": "She did it at the wrong time."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 26,
+              "text": "What do they decide to do next with their map?",
+              "options": {
+                "A": "scan it onto a computer",
+                "B": "check it using photographs",
+                "C": "add information from the internet"
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 27,
+          "to": 28,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> problems affecting organisms in the splash zone are mentioned?",
+          "options": {
+            "A": "lack of water",
+            "B": "strong winds",
+            "C": "lack of food",
+            "D": "high temperatures",
+            "E": "large waves"
+          },
+          "answers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> reasons for possible error will they include in their report?",
+          "options": {
+            "A": "inaccurate records of the habitat of organisms",
+            "B": "influence on behaviour of organisms by observer",
+            "C": "incorrect identification of some organisms",
+            "D": "making generalisations from a small sample",
+            "E": "missing some organisms when counting"
+          },
+          "answers": [
+            "C",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}

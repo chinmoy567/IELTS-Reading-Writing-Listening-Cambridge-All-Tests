@@ -1,0 +1,66 @@
+{
+  "title": "Cambridge 11 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "instructions": "Complete the table below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "<table><tr><th>Subject of drawing</th><th>Change to be made</th></tr><tr><td>A {21} surrounded by trees</td><td>Add Malcolm and a {22} noticing him</td></tr><tr><td>People who are {23} outside the forest</td><td>Add Malcolm sitting on a tree trunk and {24}</td></tr><tr><td>Ice-skaters on {25} covered with ice</td><td>Add a {26} for each person</td></tr></table>",
+          "answers": {
+            "21": "cave",
+            "22": "tiger",
+            "23": "dancing",
+            "24": "crying",
+            "25": "grass",
+            "26": "scarf"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "Who is going to write each of the following parts of the report?<br>Write the correct letter, <b>A–D</b>, next to Questions 27–30.",
+          "title": "Parts of the report",
+          "list": {
+            "A": "Helen only",
+            "B": "Jeremy only",
+            "C": "both Helen and Jeremy",
+            "D": "neither Helen nor Jeremy"
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "how they planned the project"
+            },
+            {
+              "n": 28,
+              "label": "how they had ideas for their stories"
+            },
+            {
+              "n": 29,
+              "label": "an interpretation of their stories"
+            },
+            {
+              "n": 30,
+              "label": "comments on the illustrations"
+            }
+          ],
+          "answers": {
+            "27": "A",
+            "28": "C",
+            "29": "D",
+            "30": "B"
+          }
+        }
+      ]
+    }
+  ]
+}

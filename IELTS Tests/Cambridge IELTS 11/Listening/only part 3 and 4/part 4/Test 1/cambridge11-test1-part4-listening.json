@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 11 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Ocean Biodiversity",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Ocean Biodiversity",
+          "text": "<b>Biodiversity hotspots</b><br>• areas containing many different species<br>• important for locating targets for {31}<br>• at first only identified on land<br><br><b>Boris Worm, 2005</b><br>• identified hotspots for large ocean predators, e.g. sharks<br>• found that ocean hotspots:<br>– were not always rich in {32}<br>– had higher temperatures at the {33}<br>– had sufficient {34} in the water<br><br><b>Lisa Ballance, 2007</b><br>• looked for hotspots for marine {35}<br>• found these were all located where ocean currents meet<br><br><b>Census of Marine Life</b><br>• found new ocean species living:<br>– under the {36}<br>– near volcanoes on the ocean floor<br><br><b>Global Marine Species Assessment</b><br>• want to list endangered ocean species, considering:<br>– population size<br>– geographical distribution<br>– rate of {37}<br>• Aim: to assess 20,000 species and make a distribution {38} for each one<br><br><b>Recommendations to retain ocean biodiversity</b><br>• increase the number of ocean reserves<br>• establish {39} corridors (e.g. for turtles)<br>• reduce fishing quotas<br>• catch fish only for the purpose of {40}",
+          "answers": {
+            "31": "conservation",
+            "32": "food|foods",
+            "33": "surface",
+            "34": "oxygen|O2",
+            "35": "mammals",
+            "36": "ice",
+            "37": "decline|declining|decrease",
+            "38": "map",
+            "39": "migration",
+            "40": "consumption"
+          }
+        }
+      ]
+    }
+  ]
+}

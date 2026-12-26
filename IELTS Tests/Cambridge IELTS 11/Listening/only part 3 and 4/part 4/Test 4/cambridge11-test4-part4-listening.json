@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 11 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The use of soil to reduce carbon dioxide (CO₂) in the atmosphere",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The use of soil to reduce carbon dioxide (CO₂) in the atmosphere",
+          "text": "<b>Rattan Lal:</b><br>• Claims that 13% of CO₂ in the atmosphere could be absorbed by agricultural soils<br>• Erosion is more likely in soil that is {31}<br>• Lal found soil in Africa that was very {32}<br>• It was suggested that carbon from soil was entering the atmosphere<br><br><b>Soil and carbon:</b><br>• plants turn CO₂ from the air into carbon-based substances such as {33}<br>• some CO₂ moves from the {34} of plants to microbes in the soil<br>• carbon was lost from the soil when agriculture was invented<br><br><b>Regenerative agriculture:</b><br>• uses established practices to make sure soil remains fertile and {35}<br>• e.g. through year-round planting and increasing the {36} of plants that are grown<br><br><b>California study:</b><br>• taking place on a big {37} farm<br>• uses compost made from waste from agriculture and {38}<br><br><b>Australia study:</b><br>• aims to increase soil carbon by using {39} that are always green<br><br><b>Future developments may include:</b><br>• reducing the amount of fertilizer used in farming<br>• giving farmers {40} for carbon storage, as well as their produce",
+          "answers": {
+            "31": "dry",
+            "32": "hard",
+            "33": "sugar|sugars",
+            "34": "roots",
+            "35": "moist|damp|wet",
+            "36": "variety",
+            "37": "cattle",
+            "38": "gardens|gardening",
+            "39": "grasses",
+            "40": "payment|payments|money"
+          }
+        }
+      ]
+    }
+  ]
+}

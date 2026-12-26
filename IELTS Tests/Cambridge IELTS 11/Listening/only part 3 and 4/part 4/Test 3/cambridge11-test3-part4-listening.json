@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 11 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "ETHNOGRAPHY IN BUSINESS",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "ETHNOGRAPHY IN BUSINESS",
+          "text": "Ethnography: research which explores human cultures<br><br>It can be used in business:<br>• to investigate customer needs and {31}<br>• to help companies develop new designs<br><br><b>Examples of ethnographic research in business</b><br><br>Kitchen equipment<br>• Researchers found that cooks could not easily see the {32} in measuring cups.<br><br>Cell phones<br>• In Uganda, customers paid to use the cell phones of entrepreneurs.<br>• These customers wanted to check the {33} used.<br><br>Computer companies<br>• There was a need to develop {34} to improve communication between system administrators and colleagues.<br><br>Hospitals<br>• Nurses needed to access information about {35} in different parts of the hospital.<br><br>Airlines<br>• Respondents recorded information about their {36} while travelling.<br><br><b>Principles of ethnographic research in business</b><br>• The researcher does not start off with a hypothesis.<br>• Participants may be selected by criteria such as age, {37} or product used.<br>• The participants must feel {38} about taking part in the research.<br>• There is usually direct {39} of the participants.<br>• The interview is guided by the participant.<br>• A lot of time is needed for the {40} of the data.<br>• Researchers look for a meaningful pattern in the data.",
+          "answers": {
+            "31": "attitude|attitudes",
+            "32": "numbers",
+            "33": "time|minutes",
+            "34": "software",
+            "35": "patients",
+            "36": "emotions|feelings",
+            "37": "income",
+            "38": "comfortable",
+            "39": "observation",
+            "40": "analysis"
+          }
+        }
+      ]
+    }
+  ]
+}

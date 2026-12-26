@@ -1,0 +1,116 @@
+{
+  "title": "Cambridge 11 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> characteristics were shared by the subjects of Joanna’s psychology study?",
+          "options": {
+            "A": "They had all won prizes for their music.",
+            "B": "They had all made music recordings.",
+            "C": "They were all under 27 years old.",
+            "D": "They had all toured internationally.",
+            "E": "They all played a string instrument."
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> points does Joanna make about her use of telephone interviews?",
+          "options": {
+            "A": "It meant rich data could be collected.",
+            "B": "It allowed the involvement of top performers.",
+            "C": "It led to a stressful atmosphere at times.",
+            "D": "It meant interview times had to be limited.",
+            "E": "It caused some technical problems."
+          },
+          "answers": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 25,
+          "to": 26,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> topics did Joanna originally intend to investigate in her research?",
+          "options": {
+            "A": "regulations concerning concert dress",
+            "B": "audience reactions to the dress of performers",
+            "C": "changes in performer attitudes to concert dress",
+            "D": "how choice of dress relates to performer roles",
+            "E": "links between musical instrument and dress choice"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 27,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 27,
+              "text": "Joanna concentrated on women performers because",
+              "options": {
+                "A": "women are more influenced by fashion.",
+                "B": "women’s dress has led to more controversy.",
+                "C": "women’s code of dress is less strict than men’s."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 28,
+              "text": "Mike Frost’s article suggests that in popular music, women’s dress is affected by",
+              "options": {
+                "A": "their wish to be taken seriously.",
+                "B": "their tendency to copy each other.",
+                "C": "their reaction to the masculine nature of the music."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 29,
+              "text": "What did Joanna’s subjects say about the audience at a performance?",
+              "options": {
+                "A": "The musicians’ choice of clothing is linked to respect for the audience.",
+                "B": "The clothing should not distract the audience from the music.",
+                "C": "The audience should make the effort to dress appropriately."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 30,
+              "text": "According to the speakers, musicians could learn from sports scientists about",
+              "options": {
+                "A": "the importance of clothing for physical freedom.",
+                "B": "the part played by clothing in improving performance.",
+                "C": "the way clothing may protect against physical injury."
+              },
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
