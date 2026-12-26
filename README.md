@@ -5,13 +5,12 @@ Computer-based Cambridge IELTS Reading, Writing and Listening tests you take in 
 ## Use it
 Open a test from `IELTS Tests/Cambridge IELTS NN/<Reading|Writing|Listening>/Test N/` (double-click the `.html`). A start screen asks how long the exam should go on: type the minutes and press Start. A countdown clock runs at the top. Reading and Listening are scored on Submit; Writing counts words live.
 
-**Listening Part 3 or Part 4 only (Cambridge 8-21):** open `IELTS Tests/Cambridge IELTS NN/Listening/only part 3 and 4/part 3/Test N/` or `.../part 4/Test N/`. Each exam has 10 questions (21-30 or 31-40) and only that part's audio.
+**Listening Part 3 or Part 4 only (Cambridge 1-21):** open `IELTS Tests/Cambridge IELTS NN/Listening/only part 3 and 4/part 3/Test N/` or `.../part 4/Test N/`. Each exam has 10 questions (21-30 or 31-40) and only that part's audio. Cambridge 1 keeps its own question numbers, so its exams have 9 to 12 questions.
 
 ## Coverage
 | Book | Reading | Writing | Listening |
 |---|---|---|---|
-| Cambridge IELTS 1-7 | built | built | built |
-| Cambridge IELTS 8-21 | built | built | built, plus separate Part 3 and Part 4 exams |
+| Cambridge IELTS 1-21 | built | built | built, plus separate Part 3 and Part 4 exams |
 | Cambridge IELTS Trainer 2 Academic, The Official Cambridge Guide to IELTS | built | built | - |
 
 ## Folders
