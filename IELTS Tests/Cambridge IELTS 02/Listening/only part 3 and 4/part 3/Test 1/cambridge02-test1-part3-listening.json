@@ -1,0 +1,43 @@
+{
+  "title": "Cambridge 02 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 7,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Tim and Jane",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th></th><th>TIM</th><th>JANE</th></tr><tr><td><b>Day of arrival</b></td><td>Sunday</td><td>{21}</td></tr><tr><td><b>Subject</b></td><td>History</td><td>{22}</td></tr><tr><td><b>Number of books to read</b></td><td>{23}</td><td>{24}</td></tr><tr><td><b>Day of first lecture</b></td><td>Tuesday</td><td>{25}</td></tr></table>",
+          "answers": {
+            "21": "Friday|on Friday",
+            "22": "Biology",
+            "23": "57|fifty-seven|57 books|fifty-seven books|fifty seven|fifty seven books",
+            "24": "43|forty-three|43 books|forty-three books|forty three|forty three books",
+            "25": "Wed|Wednesday"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "instructions": "Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "26. What is Jane's study strategy in lectures?<br>{26}<br><br>27. What is Tim's study strategy for reading?<br>{27}<br><br>28. What is the subject of Tim's first lecture?<br>{28}<br><br>29. What is the title of Tim's first essay?<br>{29}<br><br>30. What is the subject of Jane's first essay?<br>{30}",
+          "answers": {
+            "26": "record them|records them|record lectures|records lectures|she records them|she record them|recording them|recording lectures|recording|a recorder|use a recorder|uses a recorder|she uses a recorder|use a tape recorder|uses a tape recorder|use a cassette recorder|uses a cassette recorder|a tape recorder|a cassette recorder|tape recorder|cassette recorder|recorder|tape recording|cassette recording|a recording|use a recording|uses a recording|record|records",
+            "27": "skimming|skimming books|skimming a book|skimming the book|skims|skims books|skims a book|skims the book first|he skims|he skims books|skim|skim books|skim a book|skim the book first|skim reading|skimming books first|skim book|skim the book|skims book|skims the book",
+            "28": "French Revolution|The French Revolution",
+            "29": "Why study history|Why study history?",
+            "30": "animal language|language of animals|the language of animals"
+          }
+        }
+      ]
+    }
+  ]
+}

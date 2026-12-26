@@ -1,0 +1,70 @@
+{
+  "title": "Cambridge 02 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 7,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Media in the Classroom",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th>Forms of media</th><th>Examples</th></tr><tr><td>Print</td><td>• books<br>• {21}</td></tr><tr><td>Pictures</td><td>• {22}</td></tr><tr><td>Audio (listening)</td><td>• CDs<br>• {23}</td></tr><tr><td>Audio-visual</td><td>• film<br>• {24}<br>• videos</td></tr><tr><td>Electronic</td><td>{25}</td></tr></table>",
+          "answers": {
+            "21": "newspaper|newspapers",
+            "22": "map|maps",
+            "23": "radio|radios",
+            "24": "television|TV",
+            "25": "computer|computers"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "Write the appropriate letters <b>A – C</b> against questions 26 – 30.",
+          "title": "According to the speakers, in which situation are the following media most useful?",
+          "list": {
+            "A": "individual children",
+            "B": "five or six children",
+            "C": "whole class"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "tapes"
+            },
+            {
+              "n": 27,
+              "label": "computers"
+            },
+            {
+              "n": 28,
+              "label": "videos"
+            },
+            {
+              "n": 29,
+              "label": "books"
+            },
+            {
+              "n": 30,
+              "label": "wall maps"
+            }
+          ],
+          "answers": {
+            "26": "B",
+            "27": "B",
+            "28": "C",
+            "29": "A",
+            "30": "B"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Cambridge 02 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Sports Courses and Jobs",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th>Course</th><th>Type of course:<br>duration and level</th><th>Entry requirements</th></tr><tr><td>Physical Fitness Instructor</td><td><i>Example</i><br>Six-month certificate</td><td>None</td></tr><tr><td>Sports Administrator</td><td>{31}</td><td>{32}<br>in sports administration</td></tr><tr><td>Sports Psychologist</td><td>{33}</td><td>Degree in psychology</td></tr><tr><td>Physical Education Teacher</td><td>Four-year degree in education</td><td>{34}</td></tr><tr><td>Recreation Officer</td><td>{35}</td><td>None</td></tr></table>",
+          "answers": {
+            "31": "4-month certificate|four-month certificate|4 month certificate|four month certificate|4-month cert|four-month cert|4 month cert|four month cert|4-month certificate course|four-month certificate course|4-month cert course|four-month cert course|4 month certificate course|four month certificate course|4-month course|four-month course|4 month course|four month course",
+            "32": "current employment|employment|job|current job",
+            "33": "1-year diploma|one-year diploma|1 year diploma|one year diploma|1-year dyploma|one-year dyploma|1 year dyploma|one year dyploma",
+            "34": "none|no qualifications|no prior qualifications|no quals|no prior quals|no qualification|no prior qualification",
+            "35": "6-month certificate|six-month certificate|6 month certificate|six month certificate|6-month cert|six-month cert|6 month cert|six month cert|6-month certificate course|six-month certificate course|6-month cert course|six-month cert course|6 month certificate course|six month certificate course|6-month course|six-month course|6 month course|six month course"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 36,
+          "to": 40,
+          "instructions": "Complete the table below.<br>Write the appropriate letters <b>A – G</b> against Questions 36 – 40.",
+          "title": "Main role",
+          "list": {
+            "A": "the coaching of teams",
+            "B": "the support of elite athletes",
+            "C": "guidance of ordinary individuals",
+            "D": "community health",
+            "E": "the treatment of injuries",
+            "F": "arranging matches and venues",
+            "G": "the rounded development of children"
+          },
+          "items": [
+            {
+              "n": 36,
+              "label": "Physical Fitness Instructor"
+            },
+            {
+              "n": 37,
+              "label": "Sports Administrator"
+            },
+            {
+              "n": 38,
+              "label": "Sports Psychologist"
+            },
+            {
+              "n": 39,
+              "label": "Physical Education Teacher"
+            },
+            {
+              "n": 40,
+              "label": "Recreation Officer"
+            }
+          ],
+          "answers": {
+            "36": "C",
+            "37": "F",
+            "38": "B",
+            "39": "G",
+            "40": "D"
+          }
+        }
+      ]
+    }
+  ]
+}

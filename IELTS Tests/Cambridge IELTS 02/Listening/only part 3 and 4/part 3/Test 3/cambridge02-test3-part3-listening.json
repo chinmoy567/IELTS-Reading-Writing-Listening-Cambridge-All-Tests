@@ -1,0 +1,76 @@
+{
+  "title": "Cambridge 02 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Dissertation",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 23,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> or <b>A NUMBER</b> for each answer.",
+          "title": "DISSERTATION INFORMATION",
+          "text": "Hand-in date: {21}<br>Length: {22} words<br>Extra programme offered on: {23}",
+          "answers": {
+            "21": "21 May|21st May|May 21|May 21st|the 21st of May|21st of May",
+            "22": "18,000 to 20,000|18,000 - 20,000|18,000-20,000|18,000 – 20,000|18000 to 20000|18000-20000|18 000 to 20 000|eighteen thousand to twenty thousand",
+            "23": "research methods"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 26,
+          "instructions": "Complete the table below.",
+          "title": "DISSERTATION TIMETABLE",
+          "text": "<table><tr><th>Date</th><th>Action</th></tr><tr><td><i>31 January</i></td><td><i>Basic bibliography</i></td></tr><tr><td><i>7 February</i></td><td>{24}</td></tr><tr><td><i>February-March</i></td><td>{25}</td></tr><tr><td>{26}</td><td><i>Write up work</i></td></tr><tr><td><i>21 May</i></td><td><i>Hand in work</i></td></tr></table>",
+          "answers": {
+            "24": "plan|draft plan",
+            "25": "research|do research|carry out research|conduct research|doing research|carrying out research|conducting research",
+            "26": "March to May|March - May|March-May|March – May|March May"
+          }
+        },
+        {
+          "type": "classify",
+          "from": 27,
+          "to": 30,
+          "instructions": "What is Dr Simon's opinion on the following points?<br><i>Tick column A if he is in favour<br>Tick column B if he has no strong opinion either way<br>Tick column C if he is against</i>",
+          "list": {
+            "A": "in favour",
+            "B": "no strong opinion either way",
+            "C": "against"
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "Buying a computer"
+            },
+            {
+              "n": 28,
+              "label": "Reading previous year's dissertations"
+            },
+            {
+              "n": 29,
+              "label": "Using questionnaires as main research instrument"
+            },
+            {
+              "n": 30,
+              "label": "Interviewing tutors"
+            }
+          ],
+          "answers": {
+            "27": "A",
+            "28": "A",
+            "29": "C",
+            "30": "B"
+          }
+        }
+      ]
+    }
+  ]
+}

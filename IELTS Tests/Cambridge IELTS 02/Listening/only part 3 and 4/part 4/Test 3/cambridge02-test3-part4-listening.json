@@ -1,0 +1,112 @@
+{
+  "title": "Cambridge 02 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Water in Australia",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 37,
+          "instructions": "Circle the correct letters <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "The driest continents is ______",
+              "options": {
+                "A": "Australia.",
+                "B": "Africa.",
+                "C": "Antarctica."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 32,
+              "text": "The evaporation rate in Australia is ______",
+              "options": {
+                "A": "lower than Africa.",
+                "B": "higher than Africa.",
+                "C": "about the same as Africa."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "Rainfall in Australia hardly penetrates the soil because ______",
+              "options": {
+                "A": "the soil is too hard.",
+                "B": "the soil is too hot.",
+                "C": "plants use it up."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 34,
+              "text": "In sandy soils water can ______",
+              "options": {
+                "A": "evaporate quickly.",
+                "B": "seep down to rock.",
+                "C": "wash the soil away."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 35,
+              "text": "Water is mainly pumped up for ______",
+              "options": {
+                "A": "people to drink.",
+                "B": "animals to drink.",
+                "C": "watering crops."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 36,
+              "text": "Natural springs are located ______",
+              "options": {
+                "A": "in unexplored parts of Australia.",
+                "B": "quite commonly over all Australia.",
+                "C": "in a few areas of Australia."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 37,
+              "text": "Underground water supplies ______.",
+              "options": {
+                "A": "18% of Australia's water.",
+                "B": "48% of Australia's water.",
+                "C": "80% of Australia's water."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 38,
+          "to": 40,
+          "instructions": "Circle <b>THREE</b> letters <b>A – E</b>.",
+          "text": "Which <b>THREE</b> of the following uses of dam water are mentioned?",
+          "options": {
+            "A": "providing water for livestock",
+            "B": "watering farmland",
+            "C": "providing water for industry",
+            "D": "controlling flood water",
+            "E": "producing hydro-electric power"
+          },
+          "answers": [
+            "B",
+            "D",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}

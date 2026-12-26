@@ -1,0 +1,87 @@
+{
+  "title": "Cambridge 02 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Study Skills",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Circle the correct letters <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "These sessions with a counsellor are ______",
+              "options": {
+                "A": "compulsory for all students.",
+                "B": "available to any students.",
+                "C": "for science students only."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "The counsellor says that new students have to ______",
+              "options": {
+                "A": "spend more time on the college premises.",
+                "B": "get used to working independently.",
+                "C": "work harder than they did at school."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "John complains that the resource centre ______",
+              "options": {
+                "A": "has limited opening hours.",
+                "B": "has too few resources.",
+                "C": "gets too crowded."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "The counsellor suggests to John that ______",
+              "options": {
+                "A": "most other students can cope.",
+                "B": "he needs to study all the time.",
+                "C": "he should be able to fit in some leisure activities."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "Before being able to help John the counsellor needs to ______",
+              "options": {
+                "A": "talk with some of his lecturers.",
+                "B": "consult his tutor.",
+                "C": "get more information from him."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<b>WRITING</b><br>• Pay careful attention to the question<br>• Leave time to {26}<br><br><b>LISTENING</b><br>• Try to {27} lectures<br>• Check notes with {28}<br><br><b>READING</b><br>• Choose topics of {29}<br>• Buy a good {30}",
+          "answers": {
+            "26": "check|check over|check your work|check over your work|check work|check errors|check your errors|check over errors|check over your errors|revise|revise work|revise your work|check over work",
+            "27": "record",
+            "28": "friend|a friend",
+            "29": "general interest",
+            "30": "dictionary"
+          }
+        }
+      ]
+    }
+  ]
+}

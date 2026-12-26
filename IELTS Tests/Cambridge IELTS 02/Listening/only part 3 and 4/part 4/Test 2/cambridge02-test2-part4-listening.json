@@ -1,0 +1,78 @@
+{
+  "title": "Cambridge 02 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Agriculture",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 31,
+          "instructions": "Circle the correct letter <b>A – D</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "What percentage of the workforce were employed in agriculture in the mid 1900s?",
+              "options": {
+                "A": "30%",
+                "B": "10%",
+                "C": "20%",
+                "D": "50%"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 32,
+          "to": 33,
+          "instructions": "Complete the notes below:<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "Three factors contributing to the efficiency of the agricultural sector are...<br>• 50 – 60 years of intelligent state support<br>• the quality of {32} among those employed<br>• the farmers' investment in {33}",
+          "answers": {
+            "32": "training",
+            "33": "technology|teknology|tecknology"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 34,
+          "to": 39,
+          "instructions": "Complete the table below:<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th>Region</th><th>North</th><th>East</th><th>West</th></tr><tr><td><b>Land</b></td><td>hilly with thin soil</td><td>flat with {36}</td><td>rich soil</td></tr><tr><td><b>Climate</b></td><td>{34}</td><td>mixed</td><td>{38}</td></tr><tr><td><b>Farm type</b></td><td>small, family-run</td><td>commercial</td><td>average size {39} hectares</td></tr><tr><td><b>Produce</b></td><td>{35}</td><td>cereals and {37}</td><td>milk, cheese and meat</td></tr></table>",
+          "answers": {
+            "34": "cool and wet|cool wet|cool & wet|cool, wet",
+            "35": "wool and timber|wool timber|wool & timber|wool, timber",
+            "36": "fertile soil|fertile soils|fertile land|fertile earth|fertile ground",
+            "37": "vegetables|vegs|high quality vegetables|high quality vegs|high-quality vegetables|high-quality vegs",
+            "38": "warm and wet|warm wet|warm & wet|warm, wet",
+            "39": "800|eight hundred"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 40,
+          "to": 40,
+          "instructions": "Circle the correct letter <b>A – C</b>.",
+          "questions": [
+            {
+              "n": 40,
+              "text": "Farmers have a strong sense of solidarity because ______",
+              "options": {
+                "A": "the media supports them.",
+                "B": "they have a strong Union.",
+                "C": "they have countrywide interests."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
