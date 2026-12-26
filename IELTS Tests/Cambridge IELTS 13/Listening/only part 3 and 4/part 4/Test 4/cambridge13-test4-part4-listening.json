@@ -1,0 +1,34 @@
+{
+  "title": "Cambridge 13 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The history of coffee",
+          "text": "<b>Coffee in the Arab world</b><br>• There was small-scale trade in wild coffee from Ethiopia.<br>• 1522: Coffee was approved in the Ottoman court as a type of medicine.<br>• 1623: In Constantinople, the ruler ordered the {31} of every coffee house.<br><br><b>Coffee arrives in Europe (17th century)</b><br>• Coffee shops were compared to {32}.<br>• They played an important part in social and {33} changes.<br><br><b>Coffee and European colonisation</b><br>• European powers established coffee plantations in their colonies.<br>• Types of coffee were often named according to the {34} they came from.<br>• In Brazil and the Caribbean, most cultivation depended on {35}.<br>• In Java, coffee was used as a form of {36}.<br>• Coffee became almost as important as {37}.<br>• The move towards the consumption of {38} in Britain did not also take place in the USA.<br><br><b>Coffee in the 19th century</b><br>• Prices dropped because of improvements in {39}.<br>• Industrial workers found coffee helped them to work at {40}.",
+          "answers": {
+            "31": "destruction",
+            "32": "universities|university",
+            "33": "political",
+            "34": "port|ports",
+            "35": "slaves|slavery",
+            "36": "taxation",
+            "37": "sugar",
+            "38": "tea",
+            "39": "transportation",
+            "40": "night"
+          }
+        }
+      ]
+    }
+  ]
+}

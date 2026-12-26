@@ -1,0 +1,34 @@
+{
+  "title": "Cambridge 13 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Effects of urban environments on animals",
+          "text": "<b>Introduction</b><br>Recent urban developments represent massive environmental changes. It was previously thought that only a few animals were suitable for city life, e.g.<br>• the {31} – because of its general adaptability<br>• the pigeon – because walls of city buildings are similar to {32}<br>In fact, many urban animals are adapting with unusual {33}.<br><br><b>Recent research</b><br>• Emilie Snell-Rood studied small urbanised mammal specimens from museums in Minnesota.<br>– She found the size of their {34} had increased.<br>– She suggests this may be due to the need to locate new sources of {35} and to deal with new dangers.<br>• Catarina Miranda focused on the {36} of urban and rural blackbirds.<br>– She found urban birds were often braver, but were afraid of situations that were {37}.<br>• Jonathan Atwell studies how animals respond to urban environments.<br>– He found that some animals respond to {38} by producing lower levels of hormones.<br>• Sarah Partan’s team found urban squirrels use their {39} to help them communicate.<br><br><b>Long-term possibilities</b><br>Species of animals may develop which are unique to cities. However, some changes may not be {40}.",
+          "answers": {
+            "31": "crow",
+            "32": "cliffs",
+            "33": "speed",
+            "34": "brain|brains",
+            "35": "food",
+            "36": "behaviour|behaviours|behavior|behaviors",
+            "37": "new",
+            "38": "stress",
+            "39": "tail|tails",
+            "40": "permanent"
+          }
+        }
+      ]
+    }
+  ]
+}

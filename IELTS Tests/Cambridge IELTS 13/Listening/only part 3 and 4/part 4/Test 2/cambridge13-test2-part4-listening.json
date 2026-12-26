@@ -1,0 +1,34 @@
+{
+  "title": "Cambridge 13 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 12,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Episodic memory",
+          "text": "• the ability to recall details, e.g. the time and {31} of past events<br>• different to semantic memory – the ability to remember general information about the {32}, which does not involve recalling {33} information<br><br><b>Forming episodic memories involves three steps:</b><br><br><b>Encoding</b><br>• involves receiving and processing information<br>• the more {34} given to an event, the more successfully it can be encoded<br>• to remember a {35}, it is useful to have a strategy for encoding such information<br><br><b>Consolidation</b><br>• how memories are strengthened and stored<br>• most effective when memories can be added to a {36} of related information<br>• the {37} of retrieval affects the strength of memories<br><br><b>Retrieval</b><br>• memory retrieval often depends on using a prompt, e.g. the {38} of an object near to the place where you left your car<br><br><b>Episodic memory impairments</b><br>• these affect people with a wide range of medical conditions<br>• games which stimulate the {39} have been found to help people with schizophrenia<br>• children with autism may have difficulty forming episodic memories – possibly because their concept of the {40} may be absent<br>• memory training may help autistic children develop social skills",
+          "answers": {
+            "31": "location",
+            "32": "world",
+            "33": "personal",
+            "34": "attention",
+            "35": "name",
+            "36": "network",
+            "37": "frequency",
+            "38": "colour|color",
+            "39": "brain",
+            "40": "self"
+          }
+        }
+      ]
+    }
+  ]
+}

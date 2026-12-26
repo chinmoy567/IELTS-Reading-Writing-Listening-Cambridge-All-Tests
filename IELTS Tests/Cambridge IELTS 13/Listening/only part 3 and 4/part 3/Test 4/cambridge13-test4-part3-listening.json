@@ -1,0 +1,119 @@
+{
+  "title": "Cambridge 13 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Labels giving nutritional information on food packaging",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What was Jack’s attitude to nutritional food labels before this project?",
+              "options": {
+                "A": "He didn’t read everything on them.",
+                "B": "He didn’t think they were important.",
+                "C": "He thought they were too complicated."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "Alice says that before doing this project,",
+              "options": {
+                "A": "she was unaware of what certain foods contained.",
+                "B": "she was too lazy to read food labels.",
+                "C": "she was only interested in the number of calories."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "When discussing supermarket brands of pizza, Jack agrees with Alice that",
+              "options": {
+                "A": "the list of ingredients is shocking.",
+                "B": "he will hesitate before buying pizza again.",
+                "C": "the nutritional label is misleading."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "Jack prefers the daily value system to other labelling systems because it is",
+              "options": {
+                "A": "more accessible.",
+                "B": "more logical.",
+                "C": "more comprehensive."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "What surprised both students about one flavour of crisps?",
+              "options": {
+                "A": "The percentage of artificial additives given was incorrect.",
+                "B": "The products did not contain any meat.",
+                "C": "The labels did not list all the ingredients."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 26,
+              "text": "What do the students think about research into the impact of nutritional food labelling?",
+              "options": {
+                "A": "It did not produce clear results.",
+                "B": "It focused on the wrong people.",
+                "C": "It made unrealistic recommendations."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 27,
+          "to": 28,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things surprised the students about the traffic-light system for nutritional labels?",
+          "options": {
+            "A": "its widespread use",
+            "B": "the fact that it is voluntary for supermarkets",
+            "C": "how little research was done before its introduction",
+            "D": "its unpopularity with food manufacturers",
+            "E": "the way that certain colours are used"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> things are true about the participants in the study on the traffic-light system?",
+          "options": {
+            "A": "They had low literacy levels.",
+            "B": "They were regular consumers of packaged food.",
+            "C": "They were selected randomly.",
+            "D": "They were from all socio-economic groups.",
+            "E": "They were interviewed face-to-face."
+          },
+          "answers": [
+            "D",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}

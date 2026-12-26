@@ -1,0 +1,34 @@
+{
+  "title": "Cambridge 13 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The sleepy lizard (<i>tiliqua rugosa</i>)",
+          "text": "<b>Description</b><br>• They are common in Western and South Australia<br>• They are brown, but recognisable by their blue {31}<br>• They are relatively large<br>• Their diet consists mainly of {32}<br>• Their main predators are large birds and {33}<br><br><b>Navigation study</b><br>• One study found that lizards can use the {34} to help them navigate<br><br><b>Observations in the wild</b><br>• Observations show that these lizards keep the same {35} for several years<br><br><b>What people want</b><br>• Possible reasons:<br>– to improve the survival of their young (but little {36} has been noted between parents and children)<br>– to provide {37} for female lizards<br><br><b>Tracking study</b><br>– A study was carried out using GPS systems attached to the {38} of the lizards<br>– This provided information on the lizards’ location and even the number of {39} taken<br>– It appeared that the lizards were trying to avoid one another<br>– This may be in order to reduce chances of {40}",
+          "answers": {
+            "31": "tongue|tongues",
+            "32": "plants",
+            "33": "snakes",
+            "34": "sky",
+            "35": "partner|partners",
+            "36": "contact",
+            "37": "protection",
+            "38": "tail|tails",
+            "39": "steps",
+            "40": "injury|injuries"
+          }
+        }
+      ]
+    }
+  ]
+}

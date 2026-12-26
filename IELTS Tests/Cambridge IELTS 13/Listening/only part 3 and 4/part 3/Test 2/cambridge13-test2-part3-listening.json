@@ -1,0 +1,118 @@
+{
+  "title": "Cambridge 13 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Planning a presentation on nanotechnology",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Russ says that his difficulty in planning the presentation is due to",
+              "options": {
+                "A": "his lack of knowledge about the topic.",
+                "B": "his uncertainty about what he should try to achieve.",
+                "C": "the short time that he has for preparation."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "Russ and his tutor agree that his approach in the presentation will be",
+              "options": {
+                "A": "to concentrate on how nanotechnology is used in one field.",
+                "B": "to follow the chronological development of nanotechnology.",
+                "C": "to show the range of applications of nanotechnology."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "In connection with slides, the tutor advises Russ to",
+              "options": {
+                "A": "talk about things that he can find slides to illustrate.",
+                "B": "look for slides to illustrate the points he makes.",
+                "C": "consider omitting slides altogether."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "They both agree that the best way for Russ to start his presentation is",
+              "options": {
+                "A": "to encourage the audience to talk.",
+                "B": "to explain what Russ intends to do.",
+                "C": "to provide an example."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "What does the tutor advise Russ to do next while preparing his presentation?",
+              "options": {
+                "A": "summarise the main point he wants to make",
+                "B": "read the notes he has already made",
+                "C": "list the topics he wants to cover"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "What comments do the speakers make about each of the following aspects of Russ’s previous presentation?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 26–30.",
+          "title": "Aspects of Russ’s previous presentation",
+          "list": {
+            "A": "lacked a conclusion",
+            "B": "useful in the future",
+            "C": "not enough",
+            "D": "sometimes distracting",
+            "E": "showed originality",
+            "F": "covered a wide range",
+            "G": "not too technical"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "structure"
+            },
+            {
+              "n": 27,
+              "label": "eye contact"
+            },
+            {
+              "n": 28,
+              "label": "body language"
+            },
+            {
+              "n": 29,
+              "label": "choice of words"
+            },
+            {
+              "n": 30,
+              "label": "handouts"
+            }
+          ],
+          "answers": {
+            "26": "A",
+            "27": "C",
+            "28": "D",
+            "29": "G",
+            "30": "B"
+          }
+        }
+      ]
+    }
+  ]
+}

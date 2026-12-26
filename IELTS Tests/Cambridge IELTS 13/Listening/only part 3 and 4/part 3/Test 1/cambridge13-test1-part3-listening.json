@@ -1,0 +1,118 @@
+{
+  "title": "Cambridge 13 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Why is Jack interested in investigating seed germination?",
+              "options": {
+                "A": "He may do a module on a related topic later on.",
+                "B": "He wants to have a career in plant science.",
+                "C": "He is thinking of choosing this topic for his dissertation."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "Jack and Emma agree the main advantage of their present experiment is that it can be",
+              "options": {
+                "A": "described very easily.",
+                "B": "carried out inside the laboratory.",
+                "C": "completed in the time available."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "What do they decide to check with their tutor?",
+              "options": {
+                "A": "whether their aim is appropriate",
+                "B": "whether anyone else has chosen this topic",
+                "C": "whether the assignment contributes to their final grade"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "They agree that Graves’ book on seed germination is disappointing because",
+              "options": {
+                "A": "it fails to cover recent advances in seed science.",
+                "B": "the content is irrelevant for them.",
+                "C": "its focus is very theoretical."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "What does Jack say about the article on seed germination by Lee Hall?",
+              "options": {
+                "A": "The diagrams of plant development are useful.",
+                "B": "The analysis of seed germination statistics is thorough.",
+                "C": "The findings on seed germination after fires are surprising."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the flow-chart below.<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 26–30.",
+          "title": "Stages in the experiment",
+          "list": {
+            "A": "container",
+            "B": "soil",
+            "C": "weight",
+            "D": "condition",
+            "E": "height",
+            "F": "colour",
+            "G": "types",
+            "H": "depths"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "Select seeds of different {26} ............. and sizes."
+            },
+            {
+              "n": 27,
+              "label": "Measure and record the {27} ............. and size of each one."
+            },
+            {
+              "n": 28,
+              "label": "Decide on the {28} ............. to be used."
+            },
+            {
+              "n": 29,
+              "label": "Use a different {29} ............. for each seed and label it."
+            },
+            {
+              "n": 30,
+              "label": "After about 3 weeks, record the plant’s {30} ............."
+            }
+          ],
+          "answers": {
+            "26": "G",
+            "27": "C",
+            "28": "H",
+            "29": "A",
+            "30": "E"
+          }
+        }
+      ]
+    }
+  ]
+}
