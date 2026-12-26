@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 09 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Business Cultures",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Business Cultures",
+          "text": "<b>Power culture</b><br><i>Characteristics of organisation</i><br>• small<br>• {31} power source<br>• few rules and procedures<br>• communication by {32}<br><i>Advantage:</i><br>• can act quickly<br><i>Disadvantage:</i><br>• might not act {33}<br><i>Suitable employee:</i><br>• not afraid of {34}<br>• doesn’t need job security<br><br><b>Role culture</b><br><i>Characteristics of organisation:</i><br>• large, many {35}<br>• specialised departments<br>• rules and procedure, e.g. job {36} and rules for discipline<br><i>Advantages:</i><br>• economies of scale<br>• successful when {37} ability is important<br><i>Disadvantages:</i><br>• slow to see when {38} is needed<br>• slow to react<br><i>Suitable employee:</i><br>• values security<br>• doesn’t want {39}<br><br><b>Task culture</b><br><i>Characteristics of organisation:</i><br>• project orientated<br>• in competitive market or making product with short life<br>• a lot of delegation<br><i>Advantage:</i><br>• {40}<br><i>Disadvantages:</i><br>• no economies of scale or special expertise<br><i>Suitable employee:</i><br>• likes to work in groups",
+          "answers": {
+            "31": "central",
+            "32": "conversation|conversations",
+            "33": "effectively",
+            "34": "risk|risks",
+            "35": "levels",
+            "36": "description|descriptions",
+            "37": "technical",
+            "38": "change",
+            "39": "responsibility",
+            "40": "flexible"
+          }
+        }
+      ]
+    }
+  ]
+}

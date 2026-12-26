@@ -1,0 +1,61 @@
+{
+  "title": "Cambridge 09 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The Underground House",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 32,
+          "instructions": "Questions 31 and 32<br>Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "The owners of the underground house",
+              "options": {
+                "A": "had no experience of living in a rural area.",
+                "B": "were interested in environmental issues.",
+                "C": "wanted a professional project manager."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 32,
+              "text": "What does the speaker say about the site of the house?",
+              "options": {
+                "A": "The land was quite cheap.",
+                "B": "Stone was being extracted nearby.",
+                "C": "It was in a completely unspoilt area."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 40,
+          "instructions": "Questions 33–40<br>Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "The Underground House",
+          "text": "<b>Design</b><br>• Built in the earth, with two floors<br>• The south-facing side was constructed of two layers of {33}<br>• Photovoltaic tiles were attached<br>• A layer of foam was used to improve the {34} of the building<br><br><b>Special features</b><br>• To increase the light, the building has many internal mirrors and {35}<br>• In future, the house may produce more {36} than it needs<br>• Recycled wood was used for the {37} of the house<br>• The system for processing domestic {38} is organic<br><br><b>Environmental issues</b><br>• The use of large quantities of {39} in construction was environmentally harmful<br>• But the house will have paid its ‘environmental debt’ within {40}",
+          "answers": {
+            "33": "glass",
+            "34": "insulation",
+            "35": "windows",
+            "36": "electricity",
+            "37": "floor|floors",
+            "38": "waste",
+            "39": "concrete",
+            "40": "15 years|fifteen years"
+          }
+        }
+      ]
+    }
+  ]
+}

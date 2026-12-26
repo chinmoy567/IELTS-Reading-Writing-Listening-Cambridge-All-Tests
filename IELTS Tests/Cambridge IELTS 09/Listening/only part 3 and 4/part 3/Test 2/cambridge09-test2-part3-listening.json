@@ -1,0 +1,80 @@
+{
+  "title": "Cambridge 09 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Self-Access Centre",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Questions 21–24<br>Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Self-Access Centre",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Students want to keep the Self-Access Centre because",
+              "options": {
+                "A": "they enjoy the variety of equipment.",
+                "B": "they like being able to work on their own.",
+                "C": "it is an important part of their studies."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 22,
+              "text": "Some teachers would prefer to",
+              "options": {
+                "A": "close the Self-Access Centre.",
+                "B": "move the Self-Access Centre elsewhere.",
+                "C": "restrict access to the Self-Access Centre."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "The students’ main concern about using the library would be",
+              "options": {
+                "A": "the size of the library.",
+                "B": "difficulty in getting help.",
+                "C": "the lack of materials."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "The Director of Studies is concerned about",
+              "options": {
+                "A": "the cost of upgrading the centre.",
+                "B": "the lack of space in the centre.",
+                "C": "the difficulty in supervising the centre."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 30,
+          "instructions": "Questions 25–30<br>Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Necessary improvements to the existing Self-Access Centre",
+          "text": "<b>Equipment</b><br>Replace computers to create more space.<br><br><b>Resources</b><br>The level of the {25} materials, in particular, should be more clearly shown.<br>Update the {26} collection.<br>Buy some {27} and divide them up.<br><br><b>Use of the room</b><br>Speak to the teachers and organise a {28} for supervising the centre.<br>Install an {29}.<br>Restrict personal use of {30} on computers.",
+          "answers": {
+            "25": "reading",
+            "26": "CD",
+            "27": "workbooks",
+            "28": "timetable|schedule",
+            "29": "alarm",
+            "30": "email|emails"
+          }
+        }
+      ]
+    }
+  ]
+}

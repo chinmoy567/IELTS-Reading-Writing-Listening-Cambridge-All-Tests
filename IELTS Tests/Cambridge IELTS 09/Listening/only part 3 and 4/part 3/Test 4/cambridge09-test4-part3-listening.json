@@ -1,0 +1,69 @@
+{
+  "title": "Cambridge 09 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Kira’s course",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 22,
+          "instructions": "Questions 21 and 22<br>Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "In her home country, Kira had",
+              "options": {
+                "A": "completed a course.",
+                "B": "done two years of a course.",
+                "C": "found her course difficult."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "To succeed with assignments, Kira had to",
+              "options": {
+                "A": "read faster.",
+                "B": "write faster.",
+                "C": "change her way of thinking."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 23,
+          "to": 25,
+          "instructions": "Questions 23–25<br>Complete the sentences below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "23 Kira says that lecturers are easier to {23} than those in her home country.<br><br>24 Paul suggests that Kira may be more {24} than when she was studying before.<br><br>25 Kira says that students want to discuss things that worry them or that {25} them very much.",
+          "answers": {
+            "23": "approach",
+            "24": "mature",
+            "25": "interest"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "instructions": "Questions 26–30<br>Answer the questions below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "text": "26 How did the students do their practical sessions?<br>{26}<br><br>27 In the second semester how often did Kira work in a hospital?<br>{27}<br><br>28 How much full-time work did Kira do during the year?<br>{28}<br><br>29 Having completed the year, how does Kira feel?<br>{29}<br><br>30 In addition to the language, what do overseas students need to become familiar with?<br>{30}",
+          "answers": {
+            "26": "groups|in groups",
+            "27": "every 2 days|every two days",
+            "28": "2 weeks|two weeks",
+            "29": "confident",
+            "30": "education system"
+          }
+        }
+      ]
+    }
+  ]
+}

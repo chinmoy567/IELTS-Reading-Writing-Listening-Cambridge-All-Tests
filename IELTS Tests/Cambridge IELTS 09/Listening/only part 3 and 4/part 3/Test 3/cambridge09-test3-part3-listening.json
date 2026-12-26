@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 09 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Study Skills Tutorial – Caroline Benning",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 30,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Study Skills Tutorial – Caroline Benning",
+          "text": "<b>Dissertation topic:</b> the {21}<br><b>Strengths:</b><br>• {22}<br>• computer modelling<br><b>Weaknesses:</b><br>• lack of background information<br>• poor {23} skills<br><br><table><tr><th>Possible strategy</th><th>Benefits</th><th>Problems</th></tr><tr><td>peer group discussion</td><td>increases {24}</td><td>dissertations tend to contain the same {25}</td></tr><tr><td>use the {26} service</td><td>provides structured programme</td><td>limited {27}</td></tr><tr><td>consult study skills books</td><td>are a good source of reference</td><td>can be too {28}</td></tr></table><br><b>Recommendations:</b><br>• use a card index<br>• read all notes {29}<br><b>Next tutorial date:</b> {30} January",
+          "answers": {
+            "21": "fishing industry",
+            "22": "statistics",
+            "23": "note-taking|note taking|notetaking",
+            "24": "confidence",
+            "25": "ideas",
+            "26": "student support",
+            "27": "places",
+            "28": "general",
+            "29": "3 times|three times",
+            "30": "25|25th|twenty-five|twenty-fifth"
+          }
+        }
+      ]
+    }
+  ]
+}

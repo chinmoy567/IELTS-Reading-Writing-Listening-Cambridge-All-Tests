@@ -1,0 +1,124 @@
+{
+  "title": "Cambridge 09 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Course Feedback",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Course Feedback",
+          "questions": [
+            {
+              "n": 21,
+              "text": "One reason why Spiros felt happy about his marketing presentation was that",
+              "options": {
+                "A": "he was not nervous.",
+                "B": "his style was good.",
+                "C": "the presentation was the best in his group."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "What surprised Hiroko about the other students’ presentations?",
+              "options": {
+                "A": "Their presentations were not interesting.",
+                "B": "They found their presentations stressful.",
+                "C": "They didn’t look at the audience enough."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "After she gave her presentation, Hiroko felt",
+              "options": {
+                "A": "delighted.",
+                "B": "dissatisfied.",
+                "C": "embarrassed."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "How does Spiros feel about his performance in tutorials?",
+              "options": {
+                "A": "not very happy",
+                "B": "really pleased",
+                "C": "fairly confident"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "Why can the other students participate so easily in discussions?",
+              "options": {
+                "A": "They are polite to each other.",
+                "B": "They agree to take turns in speaking.",
+                "C": "They know each other well."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 26,
+              "text": "Why is Hiroko feeling more positive about tutorials now?",
+              "options": {
+                "A": "She finds the other students’ opinions more interesting.",
+                "B": "She is making more of a contribution.",
+                "C": "The tutor includes her in the discussion."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 27,
+              "text": "To help her understand lectures, Hiroko",
+              "options": {
+                "A": "consulted reference materials.",
+                "B": "had extra tutorials with her lecturers.",
+                "C": "borrowed lecture notes from other students."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 28,
+              "text": "What does Spiros think of his reading skills?",
+              "options": {
+                "A": "He reads faster than he used to.",
+                "B": "It still takes him a long time to read.",
+                "C": "He tends to struggle with new vocabulary."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 29,
+              "text": "What is Hiroko’s subject area?",
+              "options": {
+                "A": "environmental studies",
+                "B": "health education",
+                "C": "engineering"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 30,
+              "text": "Hiroko thinks that in the reading classes the students should",
+              "options": {
+                "A": "learn more vocabulary.",
+                "B": "read more in their own subject areas.",
+                "C": "develop better reading strategies."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 09 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Mass Strandings of Whales and Dolphins",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Mass Strandings of Whales and Dolphins",
+          "text": "Mass strandings: situations where groups of whales, dolphins, etc. swim onto the beach and die<br>Common in areas where the {31} can change quickly<br>Several other theories:<br><br><b>Parasites</b><br>e.g. some parasites can affect marine animals’ {32}, which they depend on for navigation<br><br><b>Toxins</b><br>Poisons from {33} (two answers, in either order) are commonly consumed by whales<br>e.g. Cape Cod (1988) – whales were killed by saxitoxin<br><br><b>Accidental Strandings</b><br>Animals may follow prey ashore, e.g. Thurston (1995)<br>Unlikely because the majority of animals were not {34} when they stranded<br><br><b>Human Activity</b><br>{35} from military tests are linked to some recent strandings<br>The Bahamas (2000) stranding was unusual because the whales<br>• were all {36}<br>• were not in a {37}<br><br><b>Group Behaviour</b><br>• More strandings in the most {38} species of whales<br>• 1994 dolphin stranding – only the {39} was ill<br><br><b>Further Reading</b><br><i>Marine Mammals Ashore</i> (Connor) – gives information about stranding {40}",
+          "answers": {
+            "31": "tide|tides",
+            "32": "hearing|ear|ears",
+            "33": "plants and animals|animals and plants|plants or animals|animals or plants|plants & animals|animals & plants|plants, animals|animals, plants|plants/animals|animals/plants|plants animals|animals plants|plants and fish|fish and plants|plants or fish|fish or plants|plants & fish|fish & plants|plants, fish|fish, plants|plants/fish|fish/plants|plants fish|fish plants|plants and fishes|fishes and plants|plants or fishes|fishes or plants|plants & fishes|fishes & plants|plants, fishes|fishes, plants|plants/fishes|fishes/plants|plants fishes|fishes plants",
+            "34": "feeding",
+            "35": "noise|noises",
+            "36": "healthy",
+            "37": "group",
+            "38": "social",
+            "39": "leader",
+            "40": "network|networks"
+          }
+        }
+      ]
+    }
+  ]
+}
