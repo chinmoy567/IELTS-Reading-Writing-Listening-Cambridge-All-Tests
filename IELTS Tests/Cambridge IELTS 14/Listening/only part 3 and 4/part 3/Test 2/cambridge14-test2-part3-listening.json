@@ -1,0 +1,114 @@
+{
+  "title": "Cambridge 14 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Woolly mammoths on St Paul’s Island",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "How will Rosie and Martin introduce their presentation?",
+              "options": {
+                "A": "with a drawing of woolly mammoths in their natural habitat",
+                "B": "with a timeline showing when woolly mammoths lived",
+                "C": "with a video clip about woolly mammoths"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "What was surprising about the mammoth tooth found by Russell Graham?",
+              "options": {
+                "A": "It was still embedded in the mammoth’s jawbone.",
+                "B": "It was from an unknown species of mammoth.",
+                "C": "It was not as old as mammoth remains from elsewhere."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "The students will use an animated diagram to demonstrate how the mammoths",
+              "options": {
+                "A": "became isolated on the island.",
+                "B": "spread from the island to other areas.",
+                "C": "coexisted with other animals on the island."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "According to Martin, what is unusual about the date of the mammoths’ extinction on the island?",
+              "options": {
+                "A": "how exact it is",
+                "B": "how early it is",
+                "C": "how it was established"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What action will the students take for each of the following sections of their presentation?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.",
+          "title": "Sections of presentation",
+          "list": {
+            "A": "make it more interactive",
+            "B": "reduce visual input",
+            "C": "add personal opinions",
+            "D": "contact one of the researchers",
+            "E": "make detailed notes",
+            "F": "find information online",
+            "G": "check timing",
+            "H": "organise the content more clearly"
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "Introduction"
+            },
+            {
+              "n": 26,
+              "label": "Discovery of the mammoth tooth"
+            },
+            {
+              "n": 27,
+              "label": "Initial questions asked by the researchers"
+            },
+            {
+              "n": 28,
+              "label": "Further research carried out on the island"
+            },
+            {
+              "n": 29,
+              "label": "Findings and possible explanations"
+            },
+            {
+              "n": 30,
+              "label": "Relevance to the present day"
+            }
+          ],
+          "answers": {
+            "25": "E",
+            "26": "D",
+            "27": "A",
+            "28": "H",
+            "29": "G",
+            "30": "C"
+          }
+        }
+      ]
+    }
+  ]
+}

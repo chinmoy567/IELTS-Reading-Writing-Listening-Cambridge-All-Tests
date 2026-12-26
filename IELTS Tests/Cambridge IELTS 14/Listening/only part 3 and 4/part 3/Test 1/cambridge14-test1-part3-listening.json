@@ -1,0 +1,118 @@
+{
+  "title": "Cambridge 14 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Cities built by the sea",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Carla and Rob were surprised to learn that coastal cities",
+              "options": {
+                "A": "contain nearly half the world’s population.",
+                "B": "include most of the world’s largest cities.",
+                "C": "are growing twice as fast as other cities."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "According to Rob, building coastal cities near to rivers",
+              "options": {
+                "A": "may bring pollution to the cities.",
+                "B": "may reduce the land available for agriculture.",
+                "C": "may mean the countryside is spoiled by industry."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "What mistake was made when building water drainage channels in Miami in the 1950s?",
+              "options": {
+                "A": "There were not enough of them.",
+                "B": "They were made of unsuitable materials.",
+                "C": "They did not allow for the effects of climate change."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "What do Rob and Carla think that the authorities in Miami should do immediately?",
+              "options": {
+                "A": "take measures to restore ecosystems",
+                "B": "pay for a new flood prevention system",
+                "C": "stop disposing of waste materials into the ocean"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 25,
+              "text": "What do they agree should be the priority for international action?",
+              "options": {
+                "A": "greater coordination of activities",
+                "B": "more sharing of information",
+                "C": "agreement on shared policies"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "What decision do the students make about each of the following parts of their presentation?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 26–30.",
+          "title": "Parts of the presentation",
+          "list": {
+            "A": "use visuals",
+            "B": "keep it short",
+            "C": "involve other students",
+            "D": "check the information is accurate",
+            "E": "provide a handout",
+            "F": "focus on one example",
+            "G": "do online research"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "Historical background"
+            },
+            {
+              "n": 27,
+              "label": "Geographical factors"
+            },
+            {
+              "n": 28,
+              "label": "Past mistakes"
+            },
+            {
+              "n": 29,
+              "label": "Future risks"
+            },
+            {
+              "n": 30,
+              "label": "International implications"
+            }
+          ],
+          "answers": {
+            "26": "B",
+            "27": "A",
+            "28": "F",
+            "29": "G",
+            "30": "C"
+          }
+        }
+      ]
+    }
+  ]
+}

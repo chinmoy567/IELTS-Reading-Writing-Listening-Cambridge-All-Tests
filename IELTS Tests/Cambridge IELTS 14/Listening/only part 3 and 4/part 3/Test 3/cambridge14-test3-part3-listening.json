@@ -1,0 +1,70 @@
+{
+  "title": "Cambridge 14 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Background on school marching band",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Background on school marching band",
+          "text": "It consists of around {21} students.<br>It is due to play in a {22} band competition.<br>It has been invited to play in the town’s {23}.<br>They have listened to a talk by a {24}.<br>Joe will discuss a {25} with the band.<br>Joe hopes the band will attend a {26} next month.",
+          "answers": {
+            "21": "50|fifty",
+            "22": "regional",
+            "23": "carnival",
+            "24": "drummer",
+            "25": "film",
+            "26": "parade"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "What problem does Joe mention in connection with each of the following band members?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to Questions 27–30.",
+          "title": "Band members",
+          "list": {
+            "A": "makes a lot of mistakes in rehearsals",
+            "B": "keeps making unhelpful suggestions",
+            "C": "has difficulty with rhythm",
+            "D": "misses too many rehearsals",
+            "E": "has a health problem",
+            "F": "doesn’t mix with other students"
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "flautist"
+            },
+            {
+              "n": 28,
+              "label": "trumpeter"
+            },
+            {
+              "n": 29,
+              "label": "trombonist"
+            },
+            {
+              "n": 30,
+              "label": "percussionist"
+            }
+          ],
+          "answers": {
+            "27": "D",
+            "28": "B",
+            "29": "E",
+            "30": "F"
+          }
+        }
+      ]
+    }
+  ]
+}

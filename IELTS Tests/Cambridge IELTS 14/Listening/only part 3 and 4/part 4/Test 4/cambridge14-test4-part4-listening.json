@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 14 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 12,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The hunt for sunken settlements and ancient shipwrecks",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The hunt for sunken settlements and ancient shipwrecks",
+          "text": "<b>ATLIT-YAM</b><br>• was a village on coast of eastern Mediterranean<br>• thrived until about 7,000 BC<br>• stone homes had a courtyard<br>• had a semicircle of large stones round a {31}<br>• cause of destruction unknown – now under the sea<br>• biggest settlement from the prehistoric period found on the seabed<br>• research carried out into structures, {32} and human remains<br><b>TRADITIONAL AUTONOMOUS UNDERWATER VEHICLES (AUVs)</b><br>• used in the oil industry, e.g. to make {33}<br>• problems: they were expensive and {34}<br><b>LATEST AUVs</b><br>• much easier to use, relatively cheap, sophisticated<br><b>Tests:</b><br>• Marzamemi, Sicily: found ancient Roman ships carrying architectural elements made of {35}<br><b>Underwater internet:</b><br>• {36} is used for short distance communication, acoustic waves for long distance<br>• plans for communication with researchers by satellite<br>• AUV can send data to another AUV that has better {37}, for example<br><b>Planned research in Gulf of Baratti:</b><br>• to find out more about wrecks of ancient Roman ships, including<br>– one carrying {38} supplies; tablets may have been used for cleaning the {39}<br>– others carrying containers of olive oil or {40}",
+          "answers": {
+            "31": "spring",
+            "32": "tools",
+            "33": "maps",
+            "34": "heavy",
+            "35": "marble",
+            "36": "light",
+            "37": "camera|cameras",
+            "38": "medical",
+            "39": "eyes",
+            "40": "wine"
+          }
+        }
+      ]
+    }
+  ]
+}

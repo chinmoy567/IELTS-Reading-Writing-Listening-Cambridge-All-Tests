@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 14 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Concerts in university arts festival",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "title": "Concerts in university arts festival",
+          "text": "<b>Concert 1</b><br>• Australian composer: Liza Lim<br>• studied piano and {31} before turning to composition<br>• performers and festivals around the world have given her a lot of commissions<br>• compositions show a great deal of {32} and are drawn from various cultural sources<br>• her music is very expressive and also {33}<br>• festival will include her {34} called <i>The Oresteia</i><br>• Lim described the sounds in <i>The Oresteia</i> as {35}<br>• British composers: Ralph Vaughan Williams, Frederick Delius<br><b>Concert 2</b><br>• British composers: Benjamin Britten, Judith Weir<br>• Australian composer: Ross Edwards<br>• festival will include <i>The Tower of Remoteness</i>, inspired by nature<br>• <i>The Tower of Remoteness</i> is performed by piano and {36}<br>• compositions include music for children<br>• celebrates Australia’s cultural {37}<br><b>Concert 3</b><br>• Australian composer: Carl Vine<br>• played cornet then piano<br>• studied {38} before studying music<br>• worked in Sydney as a pianist and composer<br>• became well known as composer of music for {39}<br>• festival will include his music for the 1996 {40}<br>• British composers: Edward Elgar, Thomas Adès",
+          "answers": {
+            "31": "violin",
+            "32": "energy",
+            "33": "complex",
+            "34": "opera",
+            "35": "disturbing",
+            "36": "clarinet",
+            "37": "diversity",
+            "38": "physics",
+            "39": "dance",
+            "40": "Olympics"
+          }
+        }
+      ]
+    }
+  ]
+}

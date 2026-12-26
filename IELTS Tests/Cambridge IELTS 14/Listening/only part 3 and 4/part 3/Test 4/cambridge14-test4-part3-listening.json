@@ -1,0 +1,117 @@
+{
+  "title": "Cambridge 14 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What does Trevor find interesting about the purpose of children’s literature?",
+              "options": {
+                "A": "the fact that authors may not realise what values they’re teaching",
+                "B": "the fact that literature can be entertaining and educational at the same time",
+                "C": "the fact that adults expect children to imitate characters in literature"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "Trevor says the module about the purpose of children’s literature made him",
+              "options": {
+                "A": "analyse some of the stories that his niece reads.",
+                "B": "wonder how far popularity reflects good quality.",
+                "C": "decide to start writing some children’s stories."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "Stephanie is interested in the Pictures module because",
+              "options": {
+                "A": "she intends to become an illustrator.",
+                "B": "she can remember beautiful illustrations from her childhood.",
+                "C": "she believes illustrations are more important than words."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "Trevor and Stephanie agree that comics",
+              "options": {
+                "A": "are inferior to books.",
+                "B": "have the potential for being useful.",
+                "C": "discourage children from using their imagination."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 25,
+              "text": "With regard to books aimed at only boys or only girls, Trevor was surprised",
+              "options": {
+                "A": "how long the distinction had gone unquestioned.",
+                "B": "how few books were aimed at both girls and boys.",
+                "C": "how many children enjoyed books intended for the opposite sex."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "What comment is made about each of these stories?<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 26–30.",
+          "title": "Stories",
+          "list": {
+            "A": "translated into many other languages",
+            "B": "hard to read",
+            "C": "inspired a work in a different area of art",
+            "D": "more popular than the author’s other works",
+            "E": "original title refers to another book",
+            "F": "started a new genre",
+            "G": "unlikely topic"
+          },
+          "items": [
+            {
+              "n": 26,
+              "label": "Perrault’s fairy tales"
+            },
+            {
+              "n": 27,
+              "label": "<i>The Swiss Family Robinson</i>"
+            },
+            {
+              "n": 28,
+              "label": "<i>The Nutcracker and The Mouse King</i>"
+            },
+            {
+              "n": 29,
+              "label": "<i>The Lord of the Rings</i>"
+            },
+            {
+              "n": 30,
+              "label": "<i>War Horse</i>"
+            }
+          ],
+          "answers": {
+            "26": "F",
+            "27": "E",
+            "28": "C",
+            "29": "B",
+            "30": "G"
+          }
+        }
+      ]
+    }
+  ]
+}

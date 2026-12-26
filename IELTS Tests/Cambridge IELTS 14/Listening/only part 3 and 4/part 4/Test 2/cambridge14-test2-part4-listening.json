@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 14 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The history of weather forecasting",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The history of weather forecasting",
+          "text": "<b>Ancient cultures</b><br>• many cultures believed that floods and other disasters were involved in the creation of the world<br>• many cultures invented {31} and other ceremonies to make the weather gods friendly<br>• people needed to observe and interpret the sky to ensure their {32}<br>• around 650 BC, Babylonians started forecasting, using weather phenomena such as {33}<br>• by 300 BC, the Chinese had a calendar made up of a number of {34} connected with the weather<br><b>Ancient Greeks</b><br>• a more scientific approach<br>• Aristotle tried to explain the formation of various weather phenomena<br>• Aristotle also described haloes and {35}<br><b>Middle Ages</b><br>• Aristotle’s work considered accurate<br>• many proverbs, e.g. about the significance of the colour of the {36}, passed on accurate information.<br><b>15th–19th centuries</b><br>• 15th century: scientists recognised value of {37} for the first time<br>• Galileo invented the {38}<br>• Pascal showed relationship between atmospheric pressure and altitude<br>• from the 17th century, scientists could measure atmospheric pressure and temperature<br>• 18th century: Franklin identified the movement of {39}<br>• 19th century: data from different locations could be sent to the same place by {40}",
+          "answers": {
+            "31": "dances",
+            "32": "survival",
+            "33": "clouds",
+            "34": "festivals",
+            "35": "comets",
+            "36": "sky",
+            "37": "instruments",
+            "38": "thermometer",
+            "39": "storms",
+            "40": "telegraph"
+          }
+        }
+      ]
+    }
+  ]
+}
