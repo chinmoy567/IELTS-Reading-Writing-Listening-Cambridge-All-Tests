@@ -1,0 +1,81 @@
+{
+  "title": "Cambridge 01 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Section 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 24,
+          "to": 27,
+          "instructions": "Click the correct answer.",
+          "questions": [
+            {
+              "n": 24,
+              "text": "Mark is going to talk briefly about",
+              "options": {
+                "A": "marketing new products.",
+                "B": "pricing strategies.",
+                "C": "managing large companies.",
+                "D": "setting sales targets."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 25,
+              "text": "According to Susan, air fares are lowest when they",
+              "options": {
+                "A": "include weekend travel.",
+                "B": "are booked well in advance.",
+                "C": "are non-refundable.",
+                "D": "are for business travel only."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 26,
+              "text": "Mark thinks revenue management is",
+              "options": {
+                "A": "interesting.",
+                "B": "complicated.",
+                "C": "time-consuming.",
+                "D": "reasonable."
+              },
+              "answer": "D"
+            },
+            {
+              "n": 27,
+              "text": "The airline companies want to",
+              "options": {
+                "A": "increase profits.",
+                "B": "benefit the passenger.",
+                "C": "sell cheap seats.",
+                "D": "improve the service."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 28,
+          "to": 32,
+          "instructions": "Complete the notes using <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "Two reasons for the new approach to pricing are:<br>{28} and<br>{29}.<br>In future people will be able to book airline tickets {30}.<br>Also being marketed in this way are {31} and<br>{32}.",
+          "answers": {
+            "28": "law has changed|law changes|changes in law",
+            "29": "computer programs|powerful computer programs",
+            "30": "from home|from home computer|from a home computer",
+            "31": "hotels|hotel beds|hotel rooms|rooms",
+            "32": "hire cars"
+          }
+        }
+      ]
+    }
+  ]
+}

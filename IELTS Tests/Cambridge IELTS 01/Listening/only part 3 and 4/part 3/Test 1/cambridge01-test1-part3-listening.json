@@ -1,0 +1,83 @@
+{
+  "title": "Cambridge 01 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Section 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 22,
+          "to": 25,
+          "instructions": "Circle the appropriate letter.<br><i>Example</i> The student is looking for the School of <b>A</b> Fine Arts. (B Economic History, C Economics, D Accountancy)",
+          "questions": [
+            {
+              "n": 22,
+              "text": "The orientation meeting",
+              "options": {
+                "A": "took place recently.",
+                "B": "took place last term.",
+                "C": "will take place tomorrow.",
+                "D": "will take place next week."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "Attendance at lectures is",
+              "options": {
+                "A": "optional after 4 pm.",
+                "B": "closely monitored.",
+                "C": "difficult to enforce.",
+                "D": "sometimes unnecessary."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "Tutorials take place",
+              "options": {
+                "A": "every morning.",
+                "B": "twice a week.",
+                "C": "three mornings a week.",
+                "D": "three afternoons a week."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 25,
+              "text": "The lecturer’s name is",
+              "options": {
+                "A": "Roberts.",
+                "B": "Rawson.",
+                "C": "Rogers.",
+                "D": "Robertson."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 31,
+          "instructions": "Complete the notes below using <b>NO MORE THAN THREE WORDS</b>.",
+          "title": "Course requirements:",
+          "text": "<b>Tutorial paper:</b><br>• A piece of work on a given topic. Students must:<br>• {26} for 25 minutes<br>• {27}<br>• give to lecturer for marking<br><br><b>Essay topic:</b><br>Usually {28}<br><br><b>Type of exam:</b><br>{29}<br><br><b>Library:</b><br>Important books are in {30}.<br><br><b>Focus of course:</b><br>Focus on {31}.",
+          "answers": {
+            "26": "talk|give a talk",
+            "27": "write up work",
+            "28": "can choose",
+            "29": "open book",
+            "30": "closed reserve",
+            "31": "vocational|vocational subjects|preparing for work|preparing for employment|work|employment"
+          }
+        }
+      ]
+    }
+  ]
+}

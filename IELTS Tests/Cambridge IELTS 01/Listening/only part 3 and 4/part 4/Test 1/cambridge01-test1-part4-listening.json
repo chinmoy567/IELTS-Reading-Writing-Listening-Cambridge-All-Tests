@@ -1,0 +1,120 @@
+{
+  "title": "Cambridge 01 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Section 4",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 32,
+          "to": 33,
+          "instructions": "Circle the appropriate letter.",
+          "questions": [
+            {
+              "n": 32,
+              "text": "The speaker works within the Faculty of",
+              "options": {
+                "A": "Science and Technology.",
+                "B": "Arts and Social Sciences.",
+                "C": "Architecture.",
+                "D": "Law."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "The Faculty consists firstly of",
+              "options": {
+                "A": "subjects.",
+                "B": "degrees.",
+                "C": "divisions.",
+                "D": "departments."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 34,
+          "to": 36,
+          "instructions": "Complete the notes in <b>NO MORE THAN THREE WORDS</b>.",
+          "text": "The subjects taken in the first semester in this course are psychology, sociology, {34}.<br><br>Students may have problems with {35} and {36}.",
+          "answers": {
+            "34": "history and economics",
+            "35": "deadlines|meeting deadlines|deadlines for essays|meeting deadlines for essays",
+            "36": "attendance"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 37,
+          "to": 41,
+          "instructions": "Circle the appropriate letter.",
+          "questions": [
+            {
+              "n": 37,
+              "text": "The speaker says students can visit her",
+              "options": {
+                "A": "every morning.",
+                "B": "some mornings.",
+                "C": "mornings only.",
+                "D": "Friday morning."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 38,
+              "text": "According to the speaker, a tutorial",
+              "options": {
+                "A": "is a type of lecture.",
+                "B": "is less important than a lecture.",
+                "C": "provides a chance to share views.",
+                "D": "provides an alternative to groupwork."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 39,
+              "text": "When writing essays, the speaker advises the students to",
+              "options": {
+                "A": "research their work well.",
+                "B": "name the books they have read.",
+                "C": "share work with their friends.",
+                "D": "avoid using other writers’ ideas."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 40,
+              "text": "The speaker thinks that plagiarism is",
+              "options": {
+                "A": "a common problem.",
+                "B": "an acceptable risk.",
+                "C": "a minor concern.",
+                "D": "a serious offence."
+              },
+              "answer": "D"
+            },
+            {
+              "n": 41,
+              "text": "The speaker’s aims are to",
+              "options": {
+                "A": "introduce students to university expectations.",
+                "B": "introduce students to the members of staff.",
+                "C": "warn students about the difficulties of studying.",
+                "D": "guide students round the university."
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

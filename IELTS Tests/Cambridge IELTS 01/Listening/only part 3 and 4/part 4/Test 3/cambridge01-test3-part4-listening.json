@@ -1,0 +1,45 @@
+{
+  "title": "Cambridge 01 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Section 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 37,
+          "instructions": "Complete the table. Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "SPACE MANAGEMENT",
+          "text": "<table><tr><th>RESEARCH METHOD</th><th>INFORMATION PROVIDED</th></tr><tr><td><b>Questionnaires</b></td><td>what customers think about {33}</td></tr><tr><td>{34}</td><td>how customers move around supermarket aisles</td></tr><tr><td><b>Eye movement</b> {35}</td><td>the most eye-catching areas of the shop</td></tr><tr><td><b>Computer programs</b> e.g. {36}</td><td>the best {37} for an article in the shop</td></tr></table>",
+          "answers": {
+            "33": "displays|products|displays and products",
+            "34": "hidden TV cameras|TV cameras",
+            "35": "recorder|recording",
+            "36": "Spaceman|“Spaceman”",
+            "37": "position|shelf|spot|place"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 38,
+          "to": 42,
+          "instructions": "Label the diagram. Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "A SUPERMARKET AISLE",
+          "text": "<table><tr><th>ENTRANCE</th><th>AISLE</th><th>EXIT</th></tr><tr><td>First shelves - customers usually {38} these.</td><td><b>Products placed here sell well particularly if they are placed {39}.</b><br><br>These areas are known as {40}.</td><td>Checkout - often used to sell {42}</td></tr><tr><td>Gondola end - prime position: used to launch new products</td><td></td><td>Gondola end — often find {41} displayed here.</td></tr></table>",
+          "answers": {
+            "38": "walk past|walk straight past|walk right past|ignore|pass",
+            "39": "at eye level|near customers’ eyes",
+            "40": "hotspots",
+            "41": "special offers",
+            "42": "chocolates"
+          }
+        }
+      ]
+    }
+  ]
+}

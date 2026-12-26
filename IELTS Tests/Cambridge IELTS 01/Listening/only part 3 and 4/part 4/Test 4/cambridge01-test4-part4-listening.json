@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 01 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Section 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 32,
+          "to": 42,
+          "instructions": "Complete the lecture notes. Use <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<b>Purpose of the mini lecture</b><br>To experience {32}<br>To find out about {33}<br><br><b>The three strands of Sports Studies are:</b><br>a Sports psychology<br>b Sports {34}<br>c Sports physiology<br><br>a The psychologists work with {35}<br>They want to discover what {36}<br><br>b Sports marketing looks at {37}<br>Sport now competes with {38}<br>Spectators want {39}<br><br>c Sports physiology is also known as {40}<br>Macro levels look at {41}<br>Micro level looks at {42}",
+          "answers": {
+            "32": "a university lecture|university lecture",
+            "33": "Sports Studies|Sports Studies programme",
+            "34": "management",
+            "35": "top athletes",
+            "36": "makes winners|makes them win|people win",
+            "37": "market forces",
+            "38": "leisure activities|other leisure activities",
+            "39": "entertainment|to be entertained",
+            "40": "exercise science",
+            "41": "fitness testing|body measurements",
+            "42": "cellular research|cellular change|body cells"
+          }
+        }
+      ]
+    }
+  ]
+}
