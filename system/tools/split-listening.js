@@ -1,5 +1,5 @@
 // Usage: node system/tools/split-listening.js <book> [--audio-dir <folder>] [--test N]
-// Makes separate Part 3 and Part 4 exams (10 questions each) from a book's finished Listening Tests 1-4.
+// Makes separate Part 3 and Part 4 exams (10 questions each, except Cambridge 01) from a book's finished Listening Tests 1-4.
 // The questions and the key are copied unchanged from the existing listening JSON files; nothing is retyped.
 // Audio: books/Cambridge IELTS NN/audio/Test N/Section P.mp3. For a book with one long file per test (Cambridge 21),
 // cut the parts first and give their folder with --audio-dir (files named testN-partP.mp3).
@@ -32,6 +32,10 @@ function mp3Seconds(b) {
   return s;
 }
 
+// Cambridge 01 does not have 10 questions in each part: [first, last] question of Part 3 and Part 4, as printed in the book.
+const BOOK01 = { 1: { 3: [22, 31], 4: [32, 41] }, 2: { 3: [21, 32], 4: [33, 41] }, 3: { 3: [24, 32], 4: [33, 42] }, 4: { 3: [22, 31], 4: [32, 42] } };
+// Cambridge 07 prints "Section 3" and "Section 4"; the label is copied unchanged.
+const LABEL = book === "07" ? "Section " : "Part ";
 const numbers = p => p.groups.flatMap(g => Array.from({ length: g.to - g.from + 1 }, (_, i) => g.from + i));
 
 for (const t of only ? [+only] : [1, 2, 3, 4]) {
@@ -39,9 +43,10 @@ for (const t of only ? [+only] : [1, 2, 3, 4]) {
   if (!fs.existsSync(srcFile)) die("not found: " + srcFile);
   const src = JSON.parse(fs.readFileSync(srcFile, "utf8"));
   for (const p of [3, 4]) {
-    const where = `Cambridge ${book} Test ${t} Part ${p}`, part = src.parts[p - 1], first = p * 10 - 9;
-    if (src.parts.length !== 4 || !part || part.label !== "Part " + p) die(where + ": the source test does not have this part where expected");
-    if (numbers(part).join() !== Array.from({ length: 10 }, (_, i) => first + i).join()) die(`${where}: expected questions ${first}-${first + 9}, found ${numbers(part)}`);
+    const where = `Cambridge ${book} Test ${t} Part ${p}`, part = src.parts[p - 1];
+    const [first, last] = book === "01" ? BOOK01[t][p] : [p * 10 - 9, p * 10];
+    if (src.parts.length !== 4 || !part || part.label !== LABEL + p) die(where + ": the source test does not have this part where expected");
+    if (numbers(part).join() !== Array.from({ length: last - first + 1 }, (_, i) => first + i).join()) die(`${where}: expected questions ${first}-${last}, found ${numbers(part)}`);
     const mp3 = audioDir ? path.join(audioDir, `test${t}-part${p}.mp3`) : path.join(root, "books", "Cambridge IELTS " + book, "audio", "Test " + t, `Section ${p}.mp3`);
     if (!fs.existsSync(mp3)) die(`${where}: audio not found: ${mp3}`);
     const sound = fs.readFileSync(mp3), seconds = mp3Seconds(sound);
