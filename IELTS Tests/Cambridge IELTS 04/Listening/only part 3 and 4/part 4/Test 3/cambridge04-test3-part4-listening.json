@@ -1,0 +1,97 @@
+{
+  "title": "Cambridge 04 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 32,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "New Union Building",
+          "text": "<b>Procedures to establish student opinion:</b><br>• students were asked to give written suggestions on the building’s design<br>• these points informed the design of a {31}<br>&nbsp;&nbsp;(there were {32} respondents)<br>• results collated and report produced by Union Committee",
+          "answers": {
+            "31": "questionnaire",
+            "32": "approximately 2,000|about 2,000|approximately 2000|about 2000"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 37,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "CHOICE OF SITE",
+          "text": "<table><tr><th></th><th>Site One</th><th>Site Two</th><th>Site Three</th></tr><tr><td><b>Location</b></td><td>City centre near Faculty of {33}</td><td>Outskirts near park</td><td>Out of town near the {34}</td></tr><tr><td><b>Advantages and/or disadvantages</b></td><td>Problems with {35}</td><td>Close to {36}</td><td>Access to living quarters. Larger site, so more {37}</td></tr></table>",
+          "answers": {
+            "33": "Education",
+            "34": "halls of residence|living quarters",
+            "35": "traffic and parking|traffic, parking|traffic|parking",
+            "36": "lecture rooms|lecture halls|lecture theatres|lecture theaters",
+            "37": "choice of facilities|room for facilities|facilities"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 38,
+          "to": 38,
+          "instructions": "Choose <b>TWO</b> letters <b>A–G</b>.",
+          "text": "Which <b>TWO</b> facilities did the students request in the new Union building?",
+          "options": {
+            "A": "a library",
+            "B": "a games room",
+            "C": "a student health centre",
+            "D": "a mini fitness centre",
+            "E": "a large swimming pool",
+            "F": "a travel agency",
+            "G": "a lecture theatre"
+          },
+          "answers": [
+            "D",
+            "F"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 39,
+          "to": 39,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 39,
+              "text": "Which argument was used <b>AGAINST</b> having a drama theatre?",
+              "options": {
+                "A": "It would be expensive and no students would use it.",
+                "B": "It would be a poor use of resources because only a minority would use it.",
+                "C": "It could not accommodate large productions of plays."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 40,
+          "to": 40,
+          "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+          "text": "Which <b>TWO</b> security measures have been requested?",
+          "options": {
+            "A": "closed-circuit TV",
+            "B": "show Union Card on entering the building",
+            "C": "show Union Card when asked",
+            "D": "spot searches of bags",
+            "E": "permanent Security Office on site"
+          },
+          "answers": [
+            "A",
+            "C"
+          ]
+        }
+      ]
+    }
+  ]
+}

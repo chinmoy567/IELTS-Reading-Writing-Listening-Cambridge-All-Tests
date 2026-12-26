@@ -1,0 +1,130 @@
+{
+  "title": "Cambridge 04 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "The man wants information on courses for",
+              "options": {
+                "A": "people going back to college.",
+                "B": "postgraduate students.",
+                "C": "business executives."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "The ‘Study for Success’ seminar lasts for",
+              "options": {
+                "A": "one day.",
+                "B": "two days.",
+                "C": "three days."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "In the seminar the work on writing aims to improve",
+              "options": {
+                "A": "confidence.",
+                "B": "speed.",
+                "C": "clarity."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "Reading sessions help students to read",
+              "options": {
+                "A": "analytically.",
+                "B": "as fast as possible.",
+                "C": "thoroughly."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "The seminar tries to",
+              "options": {
+                "A": "prepare learners physically.",
+                "B": "encourage interest in learning.",
+                "C": "develop literacy skills."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 26,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 26,
+              "text": "A key component of the course is learning how to",
+              "options": {
+                "A": "use time effectively.",
+                "B": "stay healthy.",
+                "C": "select appropriate materials."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 27,
+              "text": "Students who want to do the ‘Study for Success’ seminar should",
+              "options": {
+                "A": "register with the Faculty Office.",
+                "B": "contact their Course Convenor.",
+                "C": "reserve a place in advance."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 28,
+              "text": "The ‘Learning Skills for University Study’ course takes place on",
+              "options": {
+                "A": "Monday, Wednesday and Friday.",
+                "B": "Monday, Tuesday and Wednesday.",
+                "C": "Monday, Thursday and Friday."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 29,
+              "text": "A feature of this course is",
+              "options": {
+                "A": "a physical training component.",
+                "B": "advice on coping with stress.",
+                "C": "a detailed weekly planner."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 30,
+              "text": "The man chooses the ‘Study for Success’ seminar because",
+              "options": {
+                "A": "he is over forty.",
+                "B": "he wants to start at the beginning.",
+                "C": "he seeks to revise his skills."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

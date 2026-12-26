@@ -1,0 +1,70 @@
+{
+  "title": "Cambridge 04 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 26,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "text": "<table><tr><th>Experiment number</th><th>Equipment</th><th>Purpose</th></tr><tr><td><b>Experiment 1</b></td><td>{21} and a table</td><td>To show how things move on a cushion of air</td></tr><tr><td><b>Experiment 2</b></td><td>Lots of paperclips</td><td>To show why we need standard {22}</td></tr><tr><td><b>Experiment 3</b></td><td>{23} and a jar of water</td><td>To show how {24} grow</td></tr><tr><td><b>Experiment 4</b></td><td>Cardboard, coloured pens and a {25}</td><td>To teach children about how {26} is made up</td></tr><tr><td><b>Experiment 5</b></td><td>A drill, an old record, a pin/needle, paper, a bolt</td><td>To make a record player in order to learn about recording sound</td></tr></table>",
+          "answers": {
+            "21": "20 balloons|twenty balloons",
+            "22": "units of measurement|measurements|measurement units",
+            "23": "rock salt|salt",
+            "24": "crystals",
+            "25": "string|pieces of string",
+            "26": "ordinary light|white light|light"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 27,
+          "to": 30,
+          "instructions": "What problems do the speakers identify for each experiment?<br>Choose your answers from the box and write the letters <b>A–H</b> next to questions 27–30.<br><br><i>Example</i> &nbsp; Experiment 4: <b>F</b>",
+          "title": "Problems",
+          "list": {
+            "A": "too messy",
+            "B": "too boring",
+            "C": "too difficult",
+            "D": "too much equipment",
+            "E": "too long",
+            "F": "too easy",
+            "G": "too noisy",
+            "H": "too dangerous"
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "Experiment 1"
+            },
+            {
+              "n": 28,
+              "label": "Experiment 2"
+            },
+            {
+              "n": 29,
+              "label": "Experiment 3"
+            },
+            {
+              "n": 30,
+              "label": "Experiment 5"
+            }
+          ],
+          "answers": {
+            "27": "H",
+            "28": "B",
+            "29": "E",
+            "30": "C"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Cambridge 04 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 34,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Sharks in Australia",
+          "text": "<b>Length</b> &nbsp; largest caught: 16 metres<br><b>Weight</b> &nbsp; heaviest: {31} kg<br><b>Skeleton</b> &nbsp; cartilage<br><b>Skin texture</b> &nbsp; rough barbs<br><b>Swimming aids</b> &nbsp; fins and {32}<br><b>Food</b> &nbsp; gathered from the ocean {33}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sharks locate food by using their {34}",
+          "answers": {
+            "31": "795",
+            "32": "tail",
+            "33": "floor|bed|bottom",
+            "34": "sense of smell"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 35,
+          "to": 38,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 35,
+              "text": "Shark meshing uses nets laid",
+              "options": {
+                "A": "along the coastline.",
+                "B": "at an angle to the beach.",
+                "C": "from the beach to the sea."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 36,
+              "text": "Other places that have taken up shark meshing include",
+              "options": {
+                "A": "South Africa.",
+                "B": "New Zealand.",
+                "C": "Tahiti."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 37,
+              "text": "The average number of sharks caught in nets each year is",
+              "options": {
+                "A": "15.",
+                "B": "150.",
+                "C": "1,500."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 38,
+              "text": "Most sharks are caught in",
+              "options": {
+                "A": "spring.",
+                "B": "summer",
+                "C": "winter."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 39,
+          "to": 40,
+          "instructions": "Choose <b>TWO</b> letters <b>A–G</b>.",
+          "text": "Which <b>TWO</b> factors reduce the benefits of shark nets?",
+          "options": {
+            "A": "nets wrongly positioned",
+            "B": "strong waves and currents",
+            "C": "too many fish",
+            "D": "sharks eat holes in nets",
+            "E": "moving sands",
+            "F": "nets too short",
+            "G": "holes in nets scare sharks"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}

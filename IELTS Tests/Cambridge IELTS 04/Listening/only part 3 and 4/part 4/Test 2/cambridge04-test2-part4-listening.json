@@ -1,0 +1,76 @@
+{
+  "title": "Cambridge 04 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 32,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "Corporate crime is generally committed",
+              "options": {
+                "A": "against individuals.",
+                "B": "by groups.",
+                "C": "for companies."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 32,
+              "text": "Corporate crime does <b>NOT</b> include",
+              "options": {
+                "A": "employees stealing from their company.",
+                "B": "unintentional crime by employees.",
+                "C": "fraud resulting from company policy."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 33,
+          "to": 38,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "Corporate crime has been ignored by:<br>&nbsp;&nbsp;a) the {33} e.g. films<br>&nbsp;&nbsp;b) {34}<br><br>Reasons:<br>&nbsp;&nbsp;a) often more complex, and needing {35}<br>&nbsp;&nbsp;b) less human interest than conventional crime<br>&nbsp;&nbsp;c) victims often {36}<br><br>Effects:<br>&nbsp;&nbsp;a) Economic costs<br>&nbsp;&nbsp;&nbsp;&nbsp;• may appear unimportant to {37}<br>&nbsp;&nbsp;&nbsp;&nbsp;• can make large {38} for company<br>&nbsp;&nbsp;&nbsp;&nbsp;• cause more losses to individuals than conventional crimes<br>&nbsp;&nbsp;b) Social costs<br>&nbsp;&nbsp;&nbsp;&nbsp;• make people lose trust in business world<br>&nbsp;&nbsp;&nbsp;&nbsp;• affect poorer people most",
+          "answers": {
+            "33": "mass media|media",
+            "34": "academic circles|academics|researchers",
+            "35": "specialist knowledge|specialized knowledge",
+            "36": "unaware",
+            "37": "individual customers|individual consumers|individuals",
+            "38": "illegal profit|illegal profits"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 39,
+          "to": 40,
+          "instructions": "Choose <b>TWO</b> letters <b>A–F</b>.",
+          "text": "The oil tanker explosion was an example of a crime which",
+          "options": {
+            "A": "was no-one’s fault.",
+            "B": "was not a corporate crime.",
+            "C": "was intentional.",
+            "D": "was caused by indifference.",
+            "E": "had tragic results.",
+            "F": "made a large profit for the company."
+          },
+          "answers": [
+            "D",
+            "E"
+          ]
+        }
+      ]
+    }
+  ]
+}
