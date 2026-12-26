@@ -1,0 +1,52 @@
+{
+  "title": "Cambridge 06 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 37,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Social history of the East End of London",
+          "text": "<table><tr><th>Period</th><th>Situation</th></tr><tr><td>1st–4th centuries</td><td>Produce from the area was used to 31 {31} the people of London.</td></tr><tr><td>5th–10th centuries</td><td>New technology allowed the production of goods made of 32 {32}</td></tr><tr><td>11th century</td><td>Lack of 33 {33} in the East End encouraged the growth of businesses.</td></tr><tr><td>16th century</td><td>Construction of facilities for the building of 34 {34} stimulated international trade.<br><br>Agricultural workers came from other parts of 35 {35} to look for work.</td></tr><tr><td>17th century</td><td>Marshes were drained to provide land that could be 36 {36} on.</td></tr><tr><td>19th century</td><td>Inhabitants lived in conditions of great 37 {37} with very poor sanitation.</td></tr></table>",
+          "answers": {
+            "31": "feed",
+            "32": "metal and leather|leather and metal|metal, leather|leather, metal|metal leather|leather metal|metal & leather|leather & metal",
+            "33": "restrictions",
+            "34": "ships",
+            "35": "England",
+            "36": "built",
+            "37": "poverty"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 38,
+          "to": 40,
+          "instructions": "Choose <b>THREE</b> letters, <b>A–G</b>.",
+          "text": "Which <b>THREE</b> of the following problems are mentioned in connection with 20th century housing in the East End?",
+          "options": {
+            "A": "unsympathetic landlords",
+            "B": "unclean water",
+            "C": "heating problems",
+            "D": "high rents",
+            "E": "overcrowding",
+            "F": "poor standards of building",
+            "G": "houses catching fire"
+          },
+          "answers": [
+            "C",
+            "E",
+            "F"
+          ]
+        }
+      ]
+    }
+  ]
+}

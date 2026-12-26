@@ -1,0 +1,105 @@
+{
+  "title": "Cambridge 06 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 37,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "The history of moving pictures",
+          "questions": [
+            {
+              "n": 31,
+              "text": "Some photographs of a horse running showed",
+              "options": {
+                "A": "all feel off the ground.",
+                "B": "at least one foot on the ground.",
+                "C": "two feet off the ground."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 32,
+              "text": "The Scotsman employed by Edison",
+              "options": {
+                "A": "designed a system to use the technology Edison had invented.",
+                "B": "used available technology to make a new system.",
+                "C": "was already an expert in motion picture technology."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "One major problem with the first system was that",
+              "options": {
+                "A": "only one person could be filmed.",
+                "B": "people could only see very short films.",
+                "C": "the camera was very heavy."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 34,
+              "text": "Rival systems started to appear in Europe after people had",
+              "options": {
+                "A": "been told about the American system",
+                "B": "seen the American system.",
+                "C": "used the American system."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 35,
+              "text": "In 1895, a famous new system was developed by",
+              "options": {
+                "A": "a French team working alone.",
+                "B": "a French and German team working together.",
+                "C": "a German team who invented the word ‘cinema’."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 36,
+              "text": "Longer films were not made at the time bacause of problems involving",
+              "options": {
+                "A": "the subject matter.",
+                "B": "the camera.",
+                "C": "the film projector."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 37,
+              "text": "The ‘Lantham Loop’ invention relied on",
+              "options": {
+                "A": "removing tension between the film reels.",
+                "B": "adding three more film reels to the system.",
+                "C": "making one of the film reels more effective."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 38,
+          "to": 40,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "38 The first motion picture was called <i>The</i> {38}<br>39 {39} were used for the first time on film in 1926.<br>40 Subtitles were added to <i>The Lights of New York</i> because of its {40}",
+          "answers": {
+            "38": "Great Train Robbery|The Great Train Robbery",
+            "39": "Sound effects",
+            "40": "poor sound quality"
+          }
+        }
+      ]
+    }
+  ]
+}

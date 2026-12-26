@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge 06 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "MARKETING ASSIGNMENT",
+          "text": "21 For their assignment, the students must investigate one part of the {21}<br>22 The method the students must use to collect data is {22}<br>23 In total, the students must interview {23} people.<br>24 Jack thinks the music preferences of {24} listeners are similar.",
+          "answers": {
+            "21": "entertainment industry",
+            "22": "telephone interviews",
+            "23": "30|thirty",
+            "24": "male and female"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 30,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Marketing Survey: Music Preferences",
+          "text": "<b>Age group of interviewee</b><br>• <i>25</i> or under<br>• 45 or over<br><br><b>Music preferences</b><br>• Pop<br>• 25 {25}<br>• Folk<br>• Easy listening<br>• 26 {26}<br><br><b>Medium for listening to music</b><br>• Radio<br>• CD<br>• TV<br>• 27 {27}<br><br><b>Source of music</b><br>• Music shops<br>• 28 {28}<br>• Internet<br><br><b>Places for listening to music</b><br>• Disco<br>• Pub<br>• 29 {29}<br>• Concert hall<br>• 30 {30}",
+          "answers": {
+            "25": "jazz",
+            "26": "classical",
+            "27": "concerts",
+            "28": "department stores",
+            "29": "club",
+            "30": "opera house"
+          }
+        }
+      ]
+    }
+  ]
+}

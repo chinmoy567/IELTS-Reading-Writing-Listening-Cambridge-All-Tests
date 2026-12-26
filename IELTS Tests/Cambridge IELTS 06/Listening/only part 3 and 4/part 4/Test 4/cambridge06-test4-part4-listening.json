@@ -1,0 +1,78 @@
+{
+  "title": "Cambridge 06 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 34,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 31,
+              "text": "When did Asiatic lions develop as a separate sub-species?",
+              "options": {
+                "A": "about 10.000 years ago",
+                "B": "about 100.000 years ago",
+                "C": "about 1,000,000 years ago"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 32,
+              "text": "Pictures of Asiatic lions can be seen on ancient coins from",
+              "options": {
+                "A": "Greece.",
+                "B": "The Middle East.",
+                "C": "India."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 33,
+              "text": "Asiatic lions disappeared from Europe",
+              "options": {
+                "A": "2,500 years ago.",
+                "B": "2,000 years ago.",
+                "C": "1,900 years ago."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 34,
+              "text": "Very few African lions have",
+              "options": {
+                "A": "a long mane.",
+                "B": "a coat with varied colours.",
+                "C": "a fold of skin on their stomach."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 35,
+          "to": 40,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "THE GIR SANCTUARY",
+          "text": "35 The sanctuary has an area of approximately {35} square kilometers<br>36 One threat to the lions in the sanctuary is {36}<br>37 The ancestors of the Gir Sanctuary lions were protected by a {37}<br>38 A large part of the lions’ {38} consists of animals belonging to local farmers.<br>39 The lions sometimes {39} especially when water is short.<br>40 In ancient India a man would fight a lion as a test of {40}",
+          "answers": {
+            "35": "1,450|1450",
+            "36": "disease",
+            "37": "wealthy prince|prince",
+            "38": "diet",
+            "39": "attack humans",
+            "40": "leadership"
+          }
+        }
+      ]
+    }
+  ]
+}

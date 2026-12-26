@@ -1,0 +1,34 @@
+{
+  "title": "Cambridge 06 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 30,
+          "instructions": "Complete the tables below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Dissertation Tutorial Record (Education)",
+          "text": "<b>Name:</b> Sandy Gibbons<br><br><table><tr><th>Targets previously agreed</th><th>Work completed</th><th>Further action suggested</th></tr><tr><td>Investigate suitable data analysis software</td><td>Read IT 21 {21}<br>- Spoken to Jane Prince, Head of the 22 {22}</td><td>Sign up for some software practice sessions</td></tr><tr><td>Prepare a 23 {23} for survey</td><td>- Completed and sent for review</td><td>Add questions in section three on 24 {24}</td></tr><tr><td>Further reading about discipline</td><td>- Read Banerjee<br>- N.B. Couldn’t find Ericsson’s essays on managing the 25 {25}</td><td>Obtain from library through special loans service</td></tr></table><br><table><tr><th>New Targets</th><th>Specific suggestions</th><th>Timing</th></tr><tr><td>Do further work on Chapter 1<br>(Give the title: Context 26 {26} )</td><td>- Add statistics on the 27 {27}, in various zones<br>- Include more references to works dated after 28 {28}</td><td>By the 29 {29}</td></tr><tr><td>Prepare list of main sections for Chapter 2</td><td>- Use index cards to help in organisation</td><td>Before starting the 30 {30}</td></tr></table>",
+          "answers": {
+            "21": "catalogs|catalogues|catalog|catalogue",
+            "22": "computer centre|computer center",
+            "23": "checklist",
+            "24": "teaching experience",
+            "25": "classroom",
+            "26": "review",
+            "27": "schools",
+            "28": "2000|year 2000|the year 2000",
+            "29": "end of term",
+            "30": "research"
+          }
+        }
+      ]
+    }
+  ]
+}

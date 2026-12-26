@@ -1,0 +1,60 @@
+{
+  "title": "Cambridge 06 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 21,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What is Brian going to do before the course starts?",
+              "options": {
+                "A": "attend a class",
+                "B": "write a report",
+                "C": "read a book"
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 22,
+          "to": 25,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "text": "<table><tr><th>College Facility</th><th>Information</th></tr><tr><td>Refectory</td><td>inform them 22 {22} about special dietary requirements</td></tr><tr><td>23 {23}</td><td>long waiting list, apply now</td></tr><tr><td>Careers advice</td><td>drop-in centre for information</td></tr><tr><td>Fitness centre</td><td>reduced 24 {24} for students</td></tr><tr><td>Library</td><td>includes books, journals, equipment room containing audio-visual materials</td></tr><tr><td>Computers</td><td>ask your 25 {25} to arrange a password with the technical support team</td></tr></table>",
+          "answers": {
+            "22": "in advance",
+            "23": "nursery",
+            "24": "annual fee",
+            "25": "tutor"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the summary below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Business Centre",
+          "text": "The Business Resource Centre contains materials such as books and manuals to be used for training. It is possible to hire 26 {26} and 27 {27}. There are materials for working on study skills (e.g. 28 {28}) and other subjects include finance and 29 {29}.<br><br>30 {30} membership costs £50 per year.",
+          "answers": {
+            "26": "laptops|printers",
+            "27": "laptops|printers",
+            "28": "report writing",
+            "29": "marketing",
+            "30": "individual"
+          }
+        }
+      ]
+    }
+  ]
+}

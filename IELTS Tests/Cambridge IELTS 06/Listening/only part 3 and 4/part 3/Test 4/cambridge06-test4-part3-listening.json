@@ -1,0 +1,61 @@
+{
+  "title": "Cambridge 06 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 25,
+          "instructions": "Complete the summary below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The School of Education Libraries",
+          "text": "The libraries on both sites provide internet access and have a variety of 21 {21} materials on education.<br><br>The Castle Road library has books on sociology, together with 22 {22} and other resources relevant to the majority of 23 {23} school subjects.<br><br>The Fordham library includes resources for teaching in 24 {24} education and special needs.<br>Current issues of periodicals are available at both libraries, although 25 {25} issues are only available at Fordham.",
+          "answers": {
+            "21": "reference",
+            "22": "textbooks",
+            "23": "secondary",
+            "24": "primary",
+            "25": "back"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 27,
+          "instructions": "Answer the questions below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "text": "26 Which books cannot be renewed by telephone or email?<br>{26}<br><br>27 How much time is allowed to return recalled books?<br>{27}",
+          "answers": {
+            "26": "overdue books|overdue ones|overdue",
+            "27": "7 working days|seven working days|7 working day|7 days|seven days"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 28,
+          "to": 30,
+          "instructions": "Choose <b>THREE</b> letters, <b>A–G</b>.",
+          "text": "Which <b>THREE</b> topics do this term’s study skills workshops cover?",
+          "options": {
+            "A": "An introduction to the Internet",
+            "B": "How to carry out research for a dissertation",
+            "C": "Making good use of the whole range of library services",
+            "D": "Planning a dissertation",
+            "E": "Standard requirements when writing a dissertation",
+            "F": "Using the Internet when doing research",
+            "G": "What books and technical resources are available in the library services"
+          },
+          "answers": [
+            "C",
+            "E",
+            "F"
+          ]
+        }
+      ]
+    }
+  ]
+}
