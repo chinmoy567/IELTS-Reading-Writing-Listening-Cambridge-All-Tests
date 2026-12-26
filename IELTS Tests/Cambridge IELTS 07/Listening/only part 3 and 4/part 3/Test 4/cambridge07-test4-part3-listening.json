@@ -1,0 +1,74 @@
+{
+  "title": "Cambridge 07 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Section 3",
+      "title": "Questions 21–30",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 22,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "text": "The presentation will last 15 minutes.<br>There will be {21} minutes for questions.<br>The presentation will not be {22}.",
+          "answers": {
+            "21": "5|five",
+            "22": "assessed"
+          }
+        },
+        {
+          "type": "classify",
+          "from": 23,
+          "to": 26,
+          "instructions": "What do the students decide about each topic for the geography presentation?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to questions 23–26.",
+          "list": {
+            "A": "They will definitely include this topic.",
+            "B": "They might include this topic.",
+            "C": "They will not include this topic."
+          },
+          "items": [
+            {
+              "n": 23,
+              "label": "Geographical Location"
+            },
+            {
+              "n": 24,
+              "label": "Economy"
+            },
+            {
+              "n": 25,
+              "label": "Overview of Education System"
+            },
+            {
+              "n": 26,
+              "label": "Role of English Language"
+            }
+          ],
+          "answers": {
+            "23": "A",
+            "24": "B",
+            "25": "A",
+            "26": "C"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 30,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "text": "<table><tr><th>Information/visual aid</th><th>Where from?</th></tr><tr><td>Overhead projector</td><td>the {27}</td></tr><tr><td>Map of West Africa</td><td>the {28}</td></tr><tr><td>Map of the islands</td><td>a tourist brochure</td></tr><tr><td>Literacy figures</td><td>the {29}</td></tr><tr><td>{30} on school places</td><td>as above</td></tr></table>",
+          "answers": {
+            "27": "media room",
+            "28": "resources room",
+            "29": "embassy",
+            "30": "statistics|stats"
+          }
+        }
+      ]
+    }
+  ]
+}

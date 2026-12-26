@@ -1,0 +1,88 @@
+{
+  "title": "Cambridge 07 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Section 3",
+      "title": "Questions 21–30",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 23,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "DIFFERENCES BETWEEN INDIVIDUALS IN THE WORKPLACE",
+          "text": "Individuals bring different:<br>• ideas<br>• {21}<br>• learning experiences<br><br>Work behaviour differences are due to:<br>• personality<br>• {22}<br><br>Effects of diversity on companies:<br><i>Advantage:</i> diversity develops {23}<br><i>Disadvantage:</i> diversity can cause conflict",
+          "answers": {
+            "21": "attitude|attitudes",
+            "22": "gender|sex",
+            "23": "creativity|creativeness"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 24,
+          "to": 27,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 24,
+              "text": "Janice thinks that employers should encourage workers who are",
+              "options": {
+                "A": "potential leaders.",
+                "B": "open to new ideas.",
+                "C": "good at teamwork."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "Janice suggests that managers may find it difficult to",
+              "options": {
+                "A": "form successful groups.",
+                "B": "balance conflicting needs.",
+                "C": "deal with uncooperative workers."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 26,
+              "text": "Janice believes employers should look for job applicants who",
+              "options": {
+                "A": "can think independently.",
+                "B": "will obey the system.",
+                "C": "can solve problems."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 27,
+              "text": "Janice believes managers should",
+              "options": {
+                "A": "demonstrate good behaviour.",
+                "B": "encourage co-operation early on.",
+                "C": "increase financial incentives."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 28,
+          "to": 30,
+          "instructions": "Complete the sentences below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "All managers need to understand their employees and recognise their company’s {28}.<br><br>When managing change, increasing the company’s {29} may be more important than employee satisfaction.<br><br>During periods of change, managers may have to cope with increased amounts of {30}.",
+          "answers": {
+            "28": "culture",
+            "29": "profit|profits",
+            "30": "stress|strain"
+          }
+        }
+      ]
+    }
+  ]
+}

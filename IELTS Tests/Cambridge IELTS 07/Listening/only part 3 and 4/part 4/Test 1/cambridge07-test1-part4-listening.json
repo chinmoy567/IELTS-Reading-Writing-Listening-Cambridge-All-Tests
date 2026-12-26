@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge 07 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Section 4",
+      "title": "Questions 31–40",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "SEMINAR ON ROCK ART",
+          "text": "Preparation for fieldwork trip to Namibia in {31}<br><br>Rock art in Namibia may be<br>• paintings<br>• engravings<br><br><b>Earliest explanation of engravings of animal footprints</b><br>They were used to help {32} learn about tracking<br><br><b>But:</b><br>• Why are the tracks usually {33} ?<br>• Why are some engravings realistic and others unrealistic?<br>• Why are the unrealistic animals sometimes half {34} ?<br><br><b>More recent explanation:</b><br>Wise men may have been trying to control wild animals with {35}.<br><br><b>Comment:</b><br>Earlier explanation was due to scholars over-generalising from their experience of a different culture.",
+          "answers": {
+            "31": "April",
+            "32": "children",
+            "33": "repeated",
+            "34": "human",
+            "35": "magic"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "instructions": "Complete the sentences below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "If you look at a site from a {36}, you reduce visitor pressure.<br><br>To camp on a site may be disrespectful to people from that {37}.<br><br>Undiscovered material may be damaged by {38}.<br><br>You should avoid {39} or tracing rock art as it is so fragile.<br><br>In general, your aim is to leave the site {40}.",
+          "answers": {
+            "36": "distance",
+            "37": "culture",
+            "38": "fire|fires",
+            "39": "touching",
+            "40": "intact"
+          }
+        }
+      ]
+    }
+  ]
+}

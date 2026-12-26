@@ -1,0 +1,113 @@
+{
+  "title": "Cambridge 07 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Section 3",
+      "title": "Questions 21–30",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "The Antarctic Centre was established in Christchurch because",
+              "options": {
+                "A": "New Zealand is a member of the Antarctic Treaty.",
+                "B": "Christchurch is geographically well positioned.",
+                "C": "the climate of Christchurch is suitable."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "One role of the Antarctic Centre is to",
+              "options": {
+                "A": "provide expeditions with suitable equipment.",
+                "B": "provide researchers with financial assistance.",
+                "C": "ensure that research is internationally relevant."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "The purpose of the Visitors’ Centre is to",
+              "options": {
+                "A": "provide accommodation.",
+                "B": "run training sessions.",
+                "C": "show people what Antarctica is like."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "Dr Merrywhether says that Antarctica is",
+              "options": {
+                "A": "unlike any other country.",
+                "B": "extremely beautiful.",
+                "C": "too cold for tourists."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 25,
+              "text": "According to Dr Merrywhether, Antarctica is very cold because",
+              "options": {
+                "A": "of the shape of the continent.",
+                "B": "it is surrounded by a frozen sea.",
+                "C": "it is an extremely dry continent."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 26,
+              "text": "Dr Merrywhether thinks Antarctica was part of another continent because",
+              "options": {
+                "A": "he has done his own research in the area.",
+                "B": "there is geological evidence of this.",
+                "C": "it is very close to South America."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 28,
+          "instructions": "Complete the table below.<br>Write <b>ONE WORD AND/OR TWO NUMBERS</b> for each answer.",
+          "title": "ANTARCTIC TREATY",
+          "text": "<table><tr><th>Date</th><th>Event</th></tr><tr><td>1870</td><td><i>Polar Research meeting</i></td></tr><tr><td>{27}</td><td><i>1st International Polar Year</i></td></tr><tr><td>1957</td><td><i>Antarctic Treaty was proposed</i></td></tr><tr><td>1959</td><td><i>Antarctic Treaty was</i> {28}</td></tr></table>",
+          "answers": {
+            "27": "1882 to 1883|1882-1883|1882 - 1883|1882 to 83|1882-83|1882 - 83|1882–1883|1882–83",
+            "28": "signed"
+          }
+        },
+        {
+          "type": "mc-multi",
+          "from": 29,
+          "to": 30,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> achievements of the Antarctic Treaty are mentioned by the speakers?",
+          "options": {
+            "A": "no military use",
+            "B": "animals protected",
+            "C": "historic sites preserved",
+            "D": "no nuclear testing",
+            "E": "fishing rights protected"
+          },
+          "answers": [
+            "A",
+            "D"
+          ]
+        }
+      ]
+    }
+  ]
+}

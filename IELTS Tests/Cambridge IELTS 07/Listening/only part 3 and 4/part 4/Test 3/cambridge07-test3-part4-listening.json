@@ -1,0 +1,79 @@
+{
+  "title": "Cambridge 07 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Section 4",
+      "title": "Questions 31–40",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 34,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Hotels and the tourist industry",
+          "questions": [
+            {
+              "n": 31,
+              "text": "According to the speaker, how might a guest feel when staying in a luxury hotel?",
+              "options": {
+                "A": "impressed with the facilities",
+                "B": "depressed by the experience",
+                "C": "concerned at the high costs"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 32,
+              "text": "According to recent research, luxury hotels overlook the need to",
+              "options": {
+                "A": "provide for the demands of important guests.",
+                "B": "create a comfortable environment.",
+                "C": "offer an individual and personal welcome."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "The company focused their research on",
+              "options": {
+                "A": "a wide variety of hotels.",
+                "B": "large, luxury hotel chains.",
+                "C": "exotic holiday hotels."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 34,
+              "text": "What is the impact of the outside environment on a hotel guest?",
+              "options": {
+                "A": "It has a considerable effect.",
+                "B": "It has a very limited effect.",
+                "C": "It has no effect whatsoever."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 35,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "A company providing luxury serviced apartments aims to:<br>• cater specifically for {35} travellers<br>• provide a stylish {36} for guests to use<br>• set a trend throughout the {37} which becomes permanent<br><br>Traditional holiday hotels attract people by:<br>• offering the chance to {38} their ordinary routine life<br>• making sure that they are cared for in all respects – like a {39}<br>• leaving small treats in their rooms – e.g. cosmetics or {40}",
+          "answers": {
+            "35": "business",
+            "36": "kitchen",
+            "37": "world",
+            "38": "escape",
+            "39": "baby",
+            "40": "chocolate"
+          }
+        }
+      ]
+    }
+  ]
+}
