@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 12 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The effects of environmental change on birds",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "The effects of environmental change on birds",
+          "text": "<b>Mercury (Hg)</b><br>• Highly toxic<br>• Released into the atmosphere from coal<br>• In water it may be consumed by fish<br>• It has also recently been found to affect birds which feed on {31}<br><br><b>Research on effects of mercury on birds</b><br>• Claire Varian-Ramos is investigating:<br>– the effects on birds’ {32} or mental processes, e.g. memory<br>– the effects on bird song (usually learned from a bird’s {33})<br>• Findings:<br>– songs learned by birds exposed to mercury are less {34}<br>– this may have a negative effect on birds’ {35}<br>• Lab-based studies:<br>– allow more {36} for the experimenter<br><br><b>Implications for humans</b><br>• Migrating birds such as {37} containing mercury may be eaten by humans<br>• Mercury also causes problems in learning {38}<br>• Mercury in a mother’s body from {39} may affect the unborn child<br>• New regulations for mercury emissions will affect everyone’s energy {40}",
+          "answers": {
+            "31": "insects",
+            "32": "behaviour|behavior",
+            "33": "father",
+            "34": "complex|complicated",
+            "35": "reproduction|breeding",
+            "36": "control",
+            "37": "duck|ducks",
+            "38": "language",
+            "39": "food",
+            "40": "cost|costs|price|prices|bill|bills"
+          }
+        }
+      ]
+    }
+  ]
+}

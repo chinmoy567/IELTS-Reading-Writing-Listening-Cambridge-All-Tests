@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 12 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Conflict at work",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Conflict at work",
+          "text": "Conflict mostly consists of behaviour in the general category of {31}<br>Often a result of people wanting to prove their {32}<br>Also caused by differences in {33} between people<br>{34} ‘…’ conflicts: people more concerned about own team than about company<br>Conflict-related stress can cause {35} that may last for months<br><br><b>Chief Executives (CEOs)</b><br>Many have both {36} and anxiety<br>May not like to have their decisions questioned<br>There may be conflict between people who have different {37}<br><br><b>Other managers</b><br>A structure that is more {38} may create a feeling of uncertainty about who staff should report to.<br><br><b>Minimising conflict</b><br>Bosses need to try hard to gain {39}<br>Someone from outside the company may be given the role of {40} in order to resolve conflicts.",
+          "answers": {
+            "31": "bullying",
+            "32": "superiority",
+            "33": "personality",
+            "34": "structural",
+            "35": "absence",
+            "36": "confidence",
+            "37": "visions",
+            "38": "democratic",
+            "39": "respect",
+            "40": "mediator"
+          }
+        }
+      ]
+    }
+  ]
+}

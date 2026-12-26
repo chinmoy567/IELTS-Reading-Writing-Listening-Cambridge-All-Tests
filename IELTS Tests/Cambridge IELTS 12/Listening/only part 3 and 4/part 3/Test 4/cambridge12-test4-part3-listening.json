@@ -1,0 +1,54 @@
+{
+  "title": "Cambridge 12 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Presentation on film adaptations of Shakespeare’s plays",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "instructions": "Complete the table below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Presentation on film adaptations of Shakespeare’s plays",
+          "text": "<table><tr><th>Stages of presentation</th><th>Work still to be done</th></tr><tr><td>Introduce Giannetti’s book containing a {21} of adaptations</td><td>Organise notes</td></tr><tr><td>Ask class to suggest the {22} adaptations</td><td>No further work needed</td></tr><tr><td>Present Rachel Malchow’s ideas</td><td>Prepare some {23}</td></tr><tr><td>Discuss relationship between adaptations and {24} at the time of making the film</td><td>No further work needed</td></tr></table>",
+          "answers": {
+            "21": "classification",
+            "22": "worst",
+            "23": "slides",
+            "24": "issues"
+          }
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What do the speakers say about each of the following films?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to questions 25–30.<br><br><b>Comments</b>",
+          "title": "Films",
+          "list": {
+            "A": "clearly shows the historical period",
+            "B": "contains only parts of the play",
+            "C": "is too similar to another kind of film",
+            "D": "turned out to be unpopular with audiences",
+            "E": "presents the play in a different period from the original",
+            "F": "sets the original in a different country",
+            "G": "incorporates a variety of art forms"
+          },
+          "answers": {
+            "25": "F",
+            "26": "A",
+            "27": "E",
+            "28": "C",
+            "29": "G",
+            "30": "B"
+          },
+          "text": "<i>Ran</i> {25}<br><i>Much Ado About Nothing</i> {26}<br><i>Romeo & Juliet</i> {27}<br><i>Hamlet</i> {28}<br><i>Prospero’s Books</i> {29}<br><i>Looking for Richard</i> {30}"
+        }
+      ]
+    }
+  ]
+}

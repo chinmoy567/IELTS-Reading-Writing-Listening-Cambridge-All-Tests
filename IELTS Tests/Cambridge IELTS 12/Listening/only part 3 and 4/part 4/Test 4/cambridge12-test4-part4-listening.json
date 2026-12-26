@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 12 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Noise in Cities",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Noise in Cities",
+          "text": "Past research focused on noise level (measured in decibels) and people’s responses.<br><br><b>Noise ‘maps’</b><br>• show that the highest noise levels are usually found on roads<br>• do not show other sources of noise, e.g. when windows are open or people’s neighbours are in their {31}<br>• ignore variations in people’s perceptions of noise<br>• have made people realize that the noise is a {32} issue that must be dealt with<br><br><b>Problems caused by noise</b><br>• sleep disturbance<br>• increase in amount of stress<br>• effect on the {33} of schoolchildren<br><br><b>Different types of noise</b><br>Some noises can be considered pleasant e.g. the sound of a {34} in a town<br>To investigate this, researchers may use methods from {35} sciences e.g. questionnaires<br><br><b>What people want</b><br>Plenty of activity in urban environments which are {36}, but also allow people to relax<br>But architects and town planners<br>• do not get much {37} in acoustics<br>• regard sound as the responsibility of engineers<br><br><b>Understanding sound as an art form</b><br>We need to know<br>• how sound relates to {38}<br>• what can be learnt from psychology about the effects of sound<br>• whether physics can help us understand the {39} of sound<br>Virtual reality programs<br>• advantage: predict the effect of buildings<br>• current disadvantage: they are {40}",
+          "answers": {
+            "31": "garden|gardens",
+            "32": "political",
+            "33": "work|study",
+            "34": "fountain",
+            "35": "social",
+            "36": "lively",
+            "37": "training",
+            "38": "culture",
+            "39": "nature",
+            "40": "silent"
+          }
+        }
+      ]
+    }
+  ]
+}

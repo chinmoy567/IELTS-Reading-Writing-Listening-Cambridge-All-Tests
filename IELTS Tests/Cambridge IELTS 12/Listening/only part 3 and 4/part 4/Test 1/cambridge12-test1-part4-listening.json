@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 12 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Four business values",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Four business values",
+          "text": "Many business values can result in {31}.<br>Senior managers need to understand and deal with the potential {32} that may result.<br><br><b>Collaboration</b><br>During a training course, the speaker was in a team that had to build a {33}.<br>Other teams experienced {34} from trying to collaborate.<br>The speaker’s team won because they reduced collaboration.<br>Sales of a {35} were poor because of collaboration.<br><br><b>Industriousness</b><br>Hard work may be a bad use of various company {36}.<br>The word ‘lazy’ in this context refers to people who avoid doing tasks that are {37}.<br><br><b>Creativity</b><br>An advertising campaign for a {38} was memorable but failed to boost sales.<br>Creativity should be used as a response to a particular {39}.<br><br><b>Excellence</b><br>According to one study, on average, pioneers had a {40} that was far higher than that of followers.<br>Companies that always aim at excellence may miss opportunities.",
+          "answers": {
+            "31": "damage",
+            "32": "side effects",
+            "33": "bridge",
+            "34": "confusion",
+            "35": "smartphone",
+            "36": "resources",
+            "37": "unnecessary|not necessary",
+            "38": "chocolate bar",
+            "39": "problem",
+            "40": "market share"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Cambridge 12 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Paper on Public Libraries",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 23,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Paper on Public Libraries",
+          "questions": [
+            {
+              "n": 21,
+              "text": "What will be the main topic of Trudie and Stewart’s paper?",
+              "options": {
+                "A": "how public library services are organised in different countries",
+                "B": "how changes in society are reflected in public libraries",
+                "C": "how the funding of public libraries has changed"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "They agree that one disadvantage of free digitalised books is that",
+              "options": {
+                "A": "they may take a long time to read.",
+                "B": "they can be difficult to read.",
+                "C": "they are generally old."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "Stewart expects that in the future libraries will",
+              "options": {
+                "A": "maintain their traditional function.",
+                "B": "become centres for local communities.",
+                "C": "no longer contain any books."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 24,
+          "to": 30,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Study of local library: possible questions",
+          "text": "• whether it has a {24} of its own<br>• its policy regarding noise of various kinds<br>• how it’s affected by laws regarding all aspects of {25}<br>• how the design needs to take the {26} of customers into account<br>• what {27} is required in case of accidents<br>• why a famous person’s {28} is located in the library<br>• whether it has a {29} of local organisations<br>• how it’s different from a library in a {30}",
+          "answers": {
+            "24": "budget",
+            "25": "employment",
+            "26": "safety",
+            "27": "insurance",
+            "28": "diary",
+            "29": "database",
+            "30": "museum"
+          }
+        }
+      ]
+    }
+  ]
+}

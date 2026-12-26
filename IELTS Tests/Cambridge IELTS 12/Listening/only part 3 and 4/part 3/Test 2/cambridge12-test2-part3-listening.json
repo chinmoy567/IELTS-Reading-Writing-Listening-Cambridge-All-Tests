@@ -1,0 +1,98 @@
+{
+  "title": "Cambridge 12 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Scandinavian Studies",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Scandinavian Studies",
+          "questions": [
+            {
+              "n": 21,
+              "text": "James chose to take Scandinavian Studies because when he was a child",
+              "options": {
+                "A": "he was often taken to Denmark.",
+                "B": "his mother spoke to him in Danish.",
+                "C": "a number of Danish people visited his family."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 22,
+              "text": "When he graduates, James would like to",
+              "options": {
+                "A": "take a postgraduate course.",
+                "B": "work in the media.",
+                "C": "become a translator."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "Which course will end this term?",
+              "options": {
+                "A": "Swedish cinema",
+                "B": "Danish television programmes",
+                "C": "Scandinavian literature"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "They agree that James’s literature paper this term will be on",
+              "options": {
+                "A": "19th century playwrights.",
+                "B": "the Icelandic sagas.",
+                "C": "modern Scandinavian novels."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "Beth recommends that James’s paper should be",
+              "options": {
+                "A": "a historical overview of the genre.",
+                "B": "an in-depth analysis of a single writer.",
+                "C": "a study of the social background to the literature."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the flow-chart below.<br>Choose <b>FIVE</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 26–30.",
+          "title": "How James will write his paper on the Vikings",
+          "list": {
+            "A": "bullet points",
+            "B": "film",
+            "C": "notes",
+            "D": "structure",
+            "E": "student paper",
+            "F": "textbook",
+            "G": "documentary"
+          },
+          "answers": {
+            "26": "E",
+            "27": "G",
+            "28": "D",
+            "29": "C",
+            "30": "A"
+          },
+          "text": "<table><tr><td>He’ll read a {26} and choose his topic.</td></tr><tr><td>↓</td></tr><tr><td>He’ll borrow a {27} from Beth.</td></tr><tr><td>↓</td></tr><tr><td>He’ll plan the {28} of the paper.</td></tr><tr><td>↓</td></tr><tr><td>He’ll read some source material and write {29}.</td></tr><tr><td>↓</td></tr><tr><td>He’ll write the paper using {30}.</td></tr><tr><td>↓</td></tr><tr><td>He’ll write the complete paper.</td></tr></table>"
+        }
+      ]
+    }
+  ]
+}
