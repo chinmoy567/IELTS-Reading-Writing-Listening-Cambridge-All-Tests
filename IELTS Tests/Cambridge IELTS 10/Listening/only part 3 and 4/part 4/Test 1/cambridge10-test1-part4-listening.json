@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 10 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The spirit bear",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "THE SPIRIT BEAR",
+          "text": "<b>General facts</b><br>• It is a white bear belonging to the black bear family.<br>• Its colour comes from an uncommon {31} .<br>• Local people believe that it has unusual {32} .<br>• They protect the bear from {33} .<br><br><b>Habitat</b><br>• The bear’s relationship with the forest is complex.<br>• Tree roots stop {34} along salmon streams.<br>• The bears’ feeding habits provide nutrients for forest vegetation.<br>• It is currently found on a small number of {35} .<br><br><b>Threats</b><br>• Habitat is being lost due to deforestation and construction of {36} by logging companies.<br>• Unrestricted {37} is affecting the salmon supply.<br>• The bears’ existence is also threatened by their low rate of {38} .<br><br><b>Going forward</b><br>• Interested parties are working together.<br>• Logging companies must improve their {39} of logging.<br>• Maintenance and {40} of the spirit bears’ territory is needed.",
+          "answers": {
+            "31": "gene",
+            "32": "power|powers",
+            "33": "strangers",
+            "34": "erosion",
+            "35": "islands",
+            "36": "roads",
+            "37": "fishing",
+            "38": "reproduction",
+            "39": "method|methods",
+            "40": "expansion"
+          }
+        }
+      ]
+    }
+  ]
+}

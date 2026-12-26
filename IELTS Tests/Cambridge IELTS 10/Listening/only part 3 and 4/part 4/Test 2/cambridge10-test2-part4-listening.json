@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 10 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "The future of management",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "THE FUTURE OF MANAGEMENT",
+          "text": "<b>Business markets</b><br>• greater {31} among companies<br>• increase in power of large {32} companies<br>• rising {33} in certain countries<br><br><b>External influences on businesses</b><br>• more discussion with {34} before making business decisions<br>• environmental concerns which may lead to more {35}<br><br><b>Business structures</b><br>• more teams will be formed to work on a particular {36}<br>• businesses may need to offer hours that are {37} , or the chance to work remotely<br><br><b>Management styles</b><br>• increasing need for managers to provide good {38}<br>• changes influenced by {39} taking senior roles<br><br><b>Changes in the economy</b><br>• service sector continues to be important<br>• increasing value of intellectual property<br>• more and more {40} workers",
+          "answers": {
+            "31": "competition",
+            "32": "global",
+            "33": "demand",
+            "34": "customers",
+            "35": "regulation",
+            "36": "project",
+            "37": "flexible",
+            "38": "leadership",
+            "39": "women",
+            "40": "self-employed|self employed"
+          }
+        }
+      ]
+    }
+  ]
+}

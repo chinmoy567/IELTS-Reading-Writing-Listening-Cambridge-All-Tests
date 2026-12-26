@@ -1,0 +1,101 @@
+{
+  "title": "Cambridge 10 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Work placement",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> skills did Laura improve as a result of her work placement?",
+          "options": {
+            "A": "communication",
+            "B": "design",
+            "C": "IT",
+            "D": "marketing",
+            "E": "organisation"
+          },
+          "answers": [
+            "A",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> immediate benefits did the company get from Laura’s work placement?",
+          "options": {
+            "A": "updates for its software",
+            "B": "cost savings",
+            "C": "an improved image",
+            "D": "new clients",
+            "E": "a growth in sales"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 25,
+          "to": 30,
+          "instructions": "What source of information should Tim use at each of the following stages of the work placement?<br>Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–G</b>, next to questions 25–30.",
+          "title": "Stages of the work placement procedure",
+          "list": {
+            "A": "company manager",
+            "B": "company’s personnel department",
+            "C": "personal tutor",
+            "D": "psychology department",
+            "E": "mentor",
+            "F": "university careers officer",
+            "G": "internet"
+          },
+          "items": [
+            {
+              "n": 25,
+              "label": "obtaining booklet"
+            },
+            {
+              "n": 26,
+              "label": "discussing options"
+            },
+            {
+              "n": 27,
+              "label": "getting updates"
+            },
+            {
+              "n": 28,
+              "label": "responding to invitation for interview"
+            },
+            {
+              "n": 29,
+              "label": "informing about outcome of interview"
+            },
+            {
+              "n": 30,
+              "label": "requesting a reference"
+            }
+          ],
+          "answers": {
+            "25": "D",
+            "26": "F",
+            "27": "G",
+            "28": "B",
+            "29": "E",
+            "30": "C"
+          }
+        }
+      ]
+    }
+  ]
+}

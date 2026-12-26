@@ -1,0 +1,120 @@
+{
+  "title": "Cambridge 10 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Thor Heyerdahl",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> hobbies was Thor Heyerdahl very interested in as a youth?",
+          "options": {
+            "A": "camping",
+            "B": "climbing",
+            "C": "collecting",
+            "D": "hunting",
+            "E": "reading"
+          },
+          "answers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which do the speakers say are the <b>TWO</b> reasons why Heyerdahl went to live on an island?",
+          "options": {
+            "A": "to examine ancient carvings",
+            "B": "to experience an isolated place",
+            "C": "to formulate a new theory",
+            "D": "to learn survival skills",
+            "E": "to study the impact of an extreme environment"
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 25,
+          "to": 30,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "The later life of Thor Heyerdahl",
+          "questions": [
+            {
+              "n": 25,
+              "text": "According to Victor and Olivia, academics thought that Polynesian migration from the east was impossible due to",
+              "options": {
+                "A": "the fact that Eastern countries were far away.",
+                "B": "the lack of materials for boat building.",
+                "C": "the direction of the winds and currents."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 26,
+              "text": "Which do the speakers agree was the main reason for Heyerdahl’s raft journey?",
+              "options": {
+                "A": "to overcome a research setback",
+                "B": "to demonstrate a personal quality",
+                "C": "to test a new theory"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 27,
+              "text": "What was most important to Heyerdahl about his raft journey?",
+              "options": {
+                "A": "the fact that he was the first person to do it",
+                "B": "the speed of crossing the Pacific",
+                "C": "the use of authentic construction methods"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 28,
+              "text": "Why did Heyerdahl go to Easter Island?",
+              "options": {
+                "A": "to build a stone statue",
+                "B": "to sail a reed boat",
+                "C": "to learn the local language"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 29,
+              "text": "In Olivia’s opinion, Heyerdahl’s greatest influence was on",
+              "options": {
+                "A": "theories about Polynesian origins.",
+                "B": "the development of archaeological methodology.",
+                "C": "establishing archaeology as an academic subject."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 30,
+              "text": "Which criticism do the speakers make of William Oliver’s textbook?",
+              "options": {
+                "A": "Its style is out of date.",
+                "B": "Its content is over-simplified.",
+                "C": "Its methodology is flawed."
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

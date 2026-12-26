@@ -1,0 +1,88 @@
+{
+  "title": "Cambridge 10 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Global Design Competition",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 25,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Global Design Competition",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Students entering the design competition have to",
+              "options": {
+                "A": "produce an energy-efficient design.",
+                "B": "adapt an existing energy-saving appliance.",
+                "C": "develop a new use for current technology."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 22,
+              "text": "John chose a dishwasher because he wanted to make dishwashers",
+              "options": {
+                "A": "more appealing.",
+                "B": "more common.",
+                "C": "more economical."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "The stone in John’s ‘Rockpool’ design is used",
+              "options": {
+                "A": "for decoration.",
+                "B": "to switch it on.",
+                "C": "to stop water escaping."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 24,
+              "text": "In the holding chamber, the carbon dioxide",
+              "options": {
+                "A": "changes back to a gas.",
+                "B": "dries the dishes.",
+                "C": "is allowed to cool."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 25,
+              "text": "At the end of the cleaning process, the carbon dioxide",
+              "options": {
+                "A": "is released into the air.",
+                "B": "is disposed of with the waste.",
+                "C": "is collected ready to be re-used."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "text": "• John needs help preparing for his {26} .<br>• The professor advises John to make a {27} of his design.<br>• John’s main problem is getting good quality {28} .<br>• The professor suggests John apply for a {29} .<br>• The professor will check the {30} information in John’s written report.",
+          "answers": {
+            "26": "presentation",
+            "27": "model",
+            "28": "material|materials",
+            "29": "grant",
+            "30": "technical"
+          }
+        }
+      ]
+    }
+  ]
+}

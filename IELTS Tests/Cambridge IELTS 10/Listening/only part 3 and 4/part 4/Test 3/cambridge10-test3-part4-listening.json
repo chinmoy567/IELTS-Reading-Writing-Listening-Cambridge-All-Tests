@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 10 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "‘Self-regulatory focus theory’ and leadership",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "‘Self-regulatory focus theory’ and leadership",
+          "text": "<b>Self-regulatory focus theory</b><br>People’s focus is to approach pleasure or avoid pain<br>Promotion goals focus on {31}<br>Prevention goals emphasise avoiding punishment<br><br><b>Factors that affect people’s focus</b><br>The Chronic Factor<br>• comes from one’s {32}<br>The {33} Factor<br>• we are more likely to focus on promotion goals when with a {34}<br>• we are more likely to focus on prevention goals with our boss<br><br><b>How people’s focus affects them</b><br>Promotion Focus: People think about an ideal version of themselves, their {35} and their gains.<br>Prevention Focus: People think about their ‘ought’ self and their obligations<br><br><b>Leaders</b><br>Leadership behaviour and {36} affects people’s focus<br><i>Transformational Leaders:</i><br>• pay special attention to the {37} of their followers<br>• passionately communicate a clear {38}<br>• inspire promotion focus in followers<br><i>Transactional Leaders:</i><br>• create {39} to make expectations clear<br>• emphasise the results of a mistake<br>• inspire prevention focus in followers<br><br><b>Conclusion</b><br>Promotion Focus is good for jobs requiring {40}<br>Prevention Focus is good for work such as a surgeon<br>Leaders’ actions affect which focus people use",
+          "answers": {
+            "31": "achievement|achievements",
+            "32": "personality|character",
+            "33": "Situational",
+            "34": "friend",
+            "35": "aspirations|ambitions",
+            "36": "style",
+            "37": "development",
+            "38": "vision",
+            "39": "structures",
+            "40": "innovation|innovations"
+          }
+        }
+      ]
+    }
+  ]
+}

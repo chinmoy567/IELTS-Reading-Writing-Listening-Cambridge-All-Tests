@@ -1,0 +1,71 @@
+{
+  "title": "Cambridge 10 Test 4 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test4-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Nanotechnology: technology on a small scale",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 33,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Nanotechnology: technology on a small scale",
+          "questions": [
+            {
+              "n": 31,
+              "text": "The speaker says that one problem with nanotechnology is that",
+              "options": {
+                "A": "it could threaten our way of life.",
+                "B": "it could be used to spy on people.",
+                "C": "it is misunderstood by the public."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 32,
+              "text": "According to the speaker, some scientists believe that nano-particles",
+              "options": {
+                "A": "should be restricted to secure environments.",
+                "B": "should be used with more caution.",
+                "C": "should only be developed for essential products."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "In the speaker’s opinion, research into nanotechnology",
+              "options": {
+                "A": "has yet to win popular support.",
+                "B": "could be seen as unethical.",
+                "C": "ought to be continued."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 34,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Uses of Nanotechnology",
+          "text": "<b>Transport</b><br>• Nanotechnology could allow the development of stronger {34} .<br>• Planes would be much lighter in weight.<br>• {35} travel will be made available to the masses.<br><br><b>Technology</b><br>• Computers will be even smaller, faster, and will have a greater {36} .<br>• {37} energy will become more affordable.<br><br><b>The Environment</b><br>• Nano-robots could rebuild the ozone layer.<br>• Pollutants such as {38} could be removed from water more easily.<br>• There will be no {39} from manufacturing.<br><br><b>Health and Medicine</b><br>• New methods of food production could eradicate famine.<br>• Analysis of medical {40} will be speeded up.<br>• Life expectancy could be increased.",
+          "answers": {
+            "34": "metal|metals",
+            "35": "space",
+            "36": "memory",
+            "37": "solar",
+            "38": "oil",
+            "39": "waste",
+            "40": "tests"
+          }
+        }
+      ]
+    }
+  ]
+}
