@@ -2,13 +2,18 @@
 
 ```json
 {
-  "title": "Reading Passage 3 – The persistence and peril of misinformation",
+  "title": "Cambridge 21 Test 1 Reading",
   "module": "academic",            // "academic" | "general"
   "durationMinutes": 20,           // OPTIONAL: suggested default in the start-screen time box (the user types the real time on the page)
   "answerKey": "official",         // "official" (from the book's answer key) | "unofficial"
   "parts": [ Part, ... ]
 }
 ```
+
+## Title (must be unique)
+Use the short form `Cambridge 21 Test 1 Reading` (other books: `Trainer 2 Test 1 Reading`, `Official Guide Test 1 Reading`): book number with two digits, then test number, then skill. The player saves progress under the first 40 characters of the title, so two tests of one skill must never share them. After any new or changed title run `node system/tools/check-titles.js`; it must print `OK`.
+
+Most older Cambridge Reading tests have a longer title that is already unique; leave those as they are.
 
 ## Part
 ```json

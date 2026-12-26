@@ -2,7 +2,7 @@
 
 ```json
 {
-  "title": "Cambridge IELTS 21 Academic Listening Test 1",
+  "title": "Cambridge 21 Test 1 Listening",
   "module": "academic",            // "academic" | "general"
   "durationMinutes": 30,           // OPTIONAL: suggested default in the start-screen time box (the user types the real time on the page)
   "answerKey": "official",         // "official" (from the book) | "unofficial"
@@ -10,6 +10,9 @@
   "parts": [ Part, ... ]
 }
 ```
+
+## Title (must be unique)
+Use the short form `Cambridge 21 Test 1 Listening` (separate part exams: `Cambridge 21 Test 1 Part 3 Listening`): book number with two digits, then test number, then skill. The player saves progress under the first 40 characters of the title, so two tests of one skill must never share them. After any new or changed title run `node system/tools/check-titles.js`; it must print `OK`.
 
 ## Part
 ```json

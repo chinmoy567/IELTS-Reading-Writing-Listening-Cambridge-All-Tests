@@ -29,5 +29,6 @@ node system/tools/validate-test.js <json>       node system/tools/build-exam.js 
 node system/tools/validate-writing.js <json>    node system/tools/build-writing.js <json>
 node system/tools/validate-listening.js <json>  node system/tools/build-listening.js <json>
 node system/tools/split-listening.js <book>     (separate Part 3 and Part 4 exams from finished listening tests)
+node system/tools/check-titles.js               (fails if two tests would share one saved progress)
 ```
 Everything runs in your browser. Nothing is uploaded.

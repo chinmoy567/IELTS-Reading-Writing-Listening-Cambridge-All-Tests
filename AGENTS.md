@@ -17,6 +17,9 @@ The user must never see a mistake. Be exact, never guess or invent, re-check eve
 ## MANDATORY: take the test locally
 The browser tool cannot open `file://` URLs. Serve the exam folder with `python -m http.server <port>` (run in background), take the test at `http://localhost:<port>/<name>.html`, then stop that server by its own process ID only. Never kill all python processes.
 
+## MANDATORY: unique test titles
+The exam page saves progress under the first 40 characters of the title, so two tests of the same skill must never start with the same 40 characters. Title form: `Cambridge NN Test N <Reading|Writing|Listening>` (two-digit book number; also `Trainer 2 Test N ...`, `Official Guide Test N ...`, and `Cambridge NN Test N Part P Listening` for the part exams). After adding a test or changing a title, run `node system/tools/check-titles.js`; it must print `OK` before you commit. Changing a title makes unfinished tests start again, so do not rename without a reason.
+
 ## MANDATORY: Cambridge book PDFs (Reading)
 When the user gives a whole Cambridge book PDF, follow `.claude/skills/cambridge-book-reading/SKILL.md`: OCR it locally with `system/tools/book-ocr.js`, build one exam per test into `IELTS Tests/<Book>/Reading/Test N/`, then verify with `system/tools/verify-test.js` and the `ielts-book-verifier` agent. JSON format: `system/ai/test-schema.md`. Never edit `system/player/player.html`.
 

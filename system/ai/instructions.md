@@ -12,5 +12,6 @@ Read `system/ai/exam-time-rules.md` (timer, key) and `system/ai/test-schema.md` 
 - Transcribe word for word from the book (OCR text checked against the page); never invent text. Unreadable: say so.
 - The book key is the official key (`"answerKey": "official"`).
 - Validate with `node system/tools/validate-test.js <json>`, build with `node system/tools/build-exam.js <json>`, verify with `verify-test.js` and the `ielts-book-verifier` agent.
+- Title: `Cambridge NN Test N Reading` (two-digit book number), unique in its first 40 characters because progress is saved under them. Check with `node system/tools/check-titles.js`.
 - The countdown timer must always work (mm:ss, auto-submit at 00:00). Band score only for a full 40-question test.
 - Commit and push after every change (`system/ai/git-rules.md`). No mistakes (`system/ai/quality-rules.md`).

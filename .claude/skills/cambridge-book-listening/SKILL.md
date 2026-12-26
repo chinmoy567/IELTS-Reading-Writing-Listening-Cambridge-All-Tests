@@ -62,6 +62,7 @@ Write `cambridge<NN>-test<N>-listening.json` following `system/ai/listening-sche
 - For `gap` type: use `|` for alternative answers (e.g., `"250|two hundred and fifty"`)
 - For "IN EITHER ORDER" pairs: use `mc-multi` type
 - Table completion: put HTML `<table>` in the `text` field with `{n}` gaps
+- Title: `Cambridge <NN> Test <N> Listening` (two-digit book number), unique in its first 40 characters because progress is saved under them. Check with `node system/tools/check-titles.js`.
 - Set `"answerKey": "official"`, `"audio": "audio/testN.mp3"`
 
 ### 6. Validate

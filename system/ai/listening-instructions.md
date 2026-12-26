@@ -49,6 +49,7 @@ For table-completion questions, put an HTML `<table>` inside the `text` field wi
 
 ## Naming convention
 
+- Title: `Cambridge NN Test N Listening` (two-digit book number), unique in its first 40 characters because progress is saved under them. Check with `node system/tools/check-titles.js`.
 - JSON: `cambridge21-test1-listening.json`
 - HTML: `cambridge21-test1-listening.html` (built by the tool)
 - Audio: `audio/test1.mp3`

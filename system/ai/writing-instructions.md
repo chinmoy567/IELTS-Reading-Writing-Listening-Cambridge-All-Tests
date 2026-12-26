@@ -19,5 +19,6 @@ Writing is a sibling of Reading. A fixed player (`system/player/writing-player.h
 
 ## Rules
 - Never invent text. Prompts are word for word, with curly quotes and en dashes as printed.
+- Title: `Cambridge NN Test N Writing` (two-digit book number), unique in its first 40 characters because progress is saved under them. Check with `node system/tools/check-titles.js`.
 - Exam time is typed on the start screen; `durationMinutes` (default 60) is only a suggestion.
 - No scoring in the page. Essay feedback, if wanted, is a separate chat request.
