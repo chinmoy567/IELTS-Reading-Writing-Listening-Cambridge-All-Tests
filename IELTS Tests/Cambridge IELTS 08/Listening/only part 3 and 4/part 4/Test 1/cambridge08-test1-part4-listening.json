@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 08 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Geography",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Geography",
+          "text": "<b>Studying geography helps us to understand:</b><br>• the effects of different processes on the {31} of the Earth<br>• the dynamic between {32} and population<br><br><b>Two main branches of study:</b><br>• physical features<br>• human lifestyles and their {33}<br><br><b>Specific study areas:</b> biophysical, topographic, political, social, economic, historical and {34} geography, and also cartography<br><br><b>Key point:</b> geography helps us to understand our surroundings and the associated {35}<br><br><b>What do geographers do?</b><br>• find data – e.g. conduct censuses, collect information in the form of {36} using computer and satellite technology<br>• analyse data – identify {37}, e.g. cause and effect<br>• publish findings in form of:<br>a) maps<br>– easy to carry<br>– can show physical features of large and small areas<br>– BUT a two-dimensional map will always have some {38}<br>b) aerial photos<br>– can show vegetation problems, {39} density, ocean floor etc.<br>c) Landsat pictures sent to receiving stations<br>– used for monitoring {40} conditions etc.",
+          "answers": {
+            "31": "surface",
+            "32": "environment",
+            "33": "impact|impacts|effect|effects",
+            "34": "urban",
+            "35": "problems",
+            "36": "images",
+            "37": "patterns",
+            "38": "distortion|distortions",
+            "39": "traffic",
+            "40": "weather"
+          }
+        }
+      ]
+    }
+  ]
+}

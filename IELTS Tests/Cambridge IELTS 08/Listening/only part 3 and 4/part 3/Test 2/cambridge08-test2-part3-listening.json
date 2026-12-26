@@ -1,0 +1,80 @@
+{
+  "title": "Cambridge 08 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Honey Bees in Australia",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Honey Bees in Australia",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Where in Australia have Asian honey bees been found in the past?",
+              "options": {
+                "A": "Queensland",
+                "B": "New South Wales",
+                "C": "several states"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "A problem with Asian honey bees is that they",
+              "options": {
+                "A": "attack native bees.",
+                "B": "carry parasites.",
+                "C": "damage crops."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 23,
+              "text": "What point is made about Australian bees?",
+              "options": {
+                "A": "Their honey varies in quality.",
+                "B": "Their size stops them from pollinating some flowers.",
+                "C": "They are sold to customers abroad."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 24,
+              "text": "Grant Freeman says that if Asian honey bees got into Australia,",
+              "options": {
+                "A": "the country’s economy would be affected.",
+                "B": "they could be used in the study of allergies.",
+                "C": "certain areas of agriculture would benefit."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 30,
+          "instructions": "Complete the summary below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Looking for Asian honey bees",
+          "text": "Birds called Rainbow Bee Eaters eat only {25}, and cough up small bits of skeleton and other products in a pellet.<br><br>Researchers go to the locations the bee eaters like to use for {26}. They collect the pellets and take them to a {27} for analysis. Here {28} is used to soften them, and the researchers look for the {29} of Asian bees in the pellets.<br><br>The benefit of this research is that the result is more {30} than searching for live Asian bees.",
+          "answers": {
+            "25": "insects",
+            "26": "feeding|eating",
+            "27": "laboratory",
+            "28": "water",
+            "29": "wings",
+            "30": "reliable|accurate"
+          }
+        }
+      ]
+    }
+  ]
+}

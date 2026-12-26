@@ -1,0 +1,80 @@
+{
+  "title": "Cambridge 08 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Trying to repeat success",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 34,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Trying to repeat success",
+          "questions": [
+            {
+              "n": 31,
+              "text": "Compared to introducing new business processes, attempts to copy existing processes are",
+              "options": {
+                "A": "more attractive.",
+                "B": "more frequent.",
+                "C": "more straightforward."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 32,
+              "text": "Most research into the repetition of success in business has",
+              "options": {
+                "A": "been done outside the United States.",
+                "B": "produced consistent findings.",
+                "C": "related to only a few contexts."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "What does the speaker say about consulting experts?",
+              "options": {
+                "A": "Too few managers ever do it.",
+                "B": "It can be useful in certain circumstances.",
+                "C": "Experts are sometimes unwilling to give advice."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 34,
+              "text": "An expert’s knowledge about a business system may be incomplete because",
+              "options": {
+                "A": "some details are difficult for workers to explain.",
+                "B": "workers choose not to mention certain details.",
+                "C": "details are sometimes altered by workers."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 35,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+          "title": "Setting up systems based on an existing process",
+          "text": "<b>Two mistakes</b><br>Manager tries to:<br>• improve on the original process<br>• create an ideal {35} from the best parts of several processes<br><br><b>Cause of problems</b><br>• information was inaccurate<br>• comparison between the business settings was invalid<br>• disadvantages were overlooked, e.g. effect of changes on {36}<br><br><b>Solution</b><br>• change {37}<br>• impose rigorous {38}<br>• copy original very closely:<br>– physical features of the {39}<br>– the {40} of original employees",
+          "answers": {
+            "35": "combination|system",
+            "36": "safety",
+            "37": "attitude|attitudes",
+            "38": "control|controls",
+            "39": "factory|factories",
+            "40": "skills"
+          }
+        }
+      ]
+    }
+  ]
+}

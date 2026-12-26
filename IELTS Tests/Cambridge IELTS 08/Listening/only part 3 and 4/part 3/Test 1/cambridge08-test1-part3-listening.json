@@ -1,0 +1,97 @@
+{
+  "title": "Cambridge 08 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 11,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Field Trip Proposal",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Field Trip Proposal",
+          "questions": [
+            {
+              "n": 21,
+              "text": "The tutor thinks that Sandra’s proposal",
+              "options": {
+                "A": "should be re-ordered in some parts.",
+                "B": "needs a contents page.",
+                "C": "ought to include more information."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 22,
+              "text": "The proposal would be easier to follow if Sandra",
+              "options": {
+                "A": "inserted subheadings.",
+                "B": "used more paragraphs.",
+                "C": "shortened her sentences."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "What was the problem with the formatting on Sandra’s proposal?",
+              "options": {
+                "A": "Separate points were not clearly identified.",
+                "B": "The headings were not always clear.",
+                "C": "Page numbering was not used in an appropriate way."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "Sandra became interested in visiting the Navajo National Park through",
+              "options": {
+                "A": "articles she read.",
+                "B": "movies she saw as a child.",
+                "C": "photographs she found on the internet."
+              },
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 25,
+          "to": 27,
+          "instructions": "Choose <b>THREE</b> letters, <b>A–G</b>.",
+          "text": "Which <b>THREE</b> topics does Sandra agree to include in the proposal?",
+          "options": {
+            "A": "climate change",
+            "B": "field trip activities",
+            "C": "geographical features",
+            "D": "impact of tourism",
+            "E": "myths and legends",
+            "F": "plant and animal life",
+            "G": "social history"
+          },
+          "answers": [
+            "B",
+            "C",
+            "F"
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 28,
+          "to": 30,
+          "instructions": "Complete the sentences below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+          "text": "The tribal park covers {28} hectares.<br>Sandra suggests that they share the {29} for transport.<br>She says they could also explore the local {30}.",
+          "answers": {
+            "28": "12,000|12000|twelve thousand",
+            "29": "horses",
+            "30": "caves"
+          }
+        }
+      ]
+    }
+  ]
+}

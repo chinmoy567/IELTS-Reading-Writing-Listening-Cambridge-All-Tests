@@ -1,0 +1,123 @@
+{
+  "title": "Cambridge 08 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Research on questions about doctors",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 31,
+          "to": 36,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Research on questions about doctors",
+          "questions": [
+            {
+              "n": 31,
+              "text": "In order to set up her research programme, Shona got",
+              "options": {
+                "A": "advice from personal friends in other countries.",
+                "B": "help from students in other countries.",
+                "C": "information from her tutor’s contacts in other countries."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 32,
+              "text": "What types of people were included in the research?",
+              "options": {
+                "A": "young people in their first job",
+                "B": "men who were working",
+                "C": "women who were unemployed"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 33,
+              "text": "Shona says that in her questionnaire her aim was",
+              "options": {
+                "A": "to get a wide range of data.",
+                "B": "to limit people’s responses.",
+                "C": "to guide people through interviews."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 34,
+              "text": "What do Shona’s initial results show about medical services in Britain?",
+              "options": {
+                "A": "Current concerns are misrepresented by the press.",
+                "B": "Financial issues are critical to the government.",
+                "C": "Reforms within hospitals have been unsuccessful."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 35,
+              "text": "Shona needs to do further research in order to",
+              "options": {
+                "A": "present the government with her findings.",
+                "B": "decide the level of extra funding needed.",
+                "C": "identify the preferences of the public."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 36,
+              "text": "Shona has learnt from the research project that",
+              "options": {
+                "A": "it is important to plan projects carefully.",
+                "B": "people do not like answering questions.",
+                "C": "colleagues do not always agree."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 37,
+          "to": 40,
+          "instructions": "Which statement applies to each of the following people who were interviewed by Shona?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–F</b>, next to questions 37–40.",
+          "title": "People interviewed by Shona",
+          "list": {
+            "A": "gave false data",
+            "B": "decided to stop participating",
+            "C": "refused to tell Shona about their job",
+            "D": "kept changing their mind about participating",
+            "E": "became very angry with Shona",
+            "F": "was worried about confidentiality"
+          },
+          "items": [
+            {
+              "n": 37,
+              "label": "a person interviewed in the street"
+            },
+            {
+              "n": 38,
+              "label": "an undergraduate at the university"
+            },
+            {
+              "n": 39,
+              "label": "a colleague in her department"
+            },
+            {
+              "n": 40,
+              "label": "a tutor in a foreign university"
+            }
+          ],
+          "answers": {
+            "37": "B",
+            "38": "F",
+            "39": "D",
+            "40": "C"
+          }
+        }
+      ]
+    }
+  ]
+}

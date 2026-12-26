@@ -1,0 +1,92 @@
+{
+  "title": "Cambridge 08 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc-multi",
+          "from": 21,
+          "to": 22,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "In which <b>TWO</b> ways is Dan financing his course?",
+          "options": {
+            "A": "He is receiving money from the government.",
+            "B": "His family are willing to help him.",
+            "C": "The college is giving him a small grant.",
+            "D": "His local council is supporting him for a limited period.",
+            "E": "A former employer is providing partial funding."
+          },
+          "answers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 23,
+          "to": 24,
+          "instructions": "Choose <b>TWO</b> letters, <b>A–E</b>.",
+          "text": "Which <b>TWO</b> reasons does Jeannie give for deciding to leave some college clubs?",
+          "options": {
+            "A": "She is not sufficiently challenged.",
+            "B": "The activity interferes with her studies.",
+            "C": "She does not have enough time.",
+            "D": "The activity is too demanding physically.",
+            "E": "She does not think she is any good at the activity."
+          },
+          "answers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "type": "mc",
+          "from": 25,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 25,
+              "text": "What does Dan say about the seminars on the course?",
+              "options": {
+                "A": "The other students do not give him a chance to speak.",
+                "B": "The seminars make him feel inferior to the other students.",
+                "C": "The preparation for seminars takes too much time."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 26,
+              "text": "What does Jeannie say about the tutorials on the course?",
+              "options": {
+                "A": "They are an inefficient way of providing guidance.",
+                "B": "They are more challenging than she had expected.",
+                "C": "They are helping her to develop her study skills."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 30,
+          "instructions": "Complete the flow-chart below.<br>Choose <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Advice on exam preparation",
+          "text": "<table><tr><td>Make sure you know the exam requirements<br>↓</td></tr><tr><td>Find some past papers<br>↓</td></tr><tr><td>Work out your {27} for revision and write them on a card<br>↓</td></tr><tr><td>Make a {28} and keep it in view<br>↓</td></tr><tr><td>Divide revision into {29} for each day<br>↓</td></tr><tr><td>Write one {30} about each topic<br>↓</td></tr><tr><td>Practise writing some exam answers</td></tr></table>",
+          "answers": {
+            "27": "priorities",
+            "28": "timetable",
+            "29": "tasks|small tasks",
+            "30": "paragraph|single paragraph"
+          }
+        }
+      ]
+    }
+  ]
+}

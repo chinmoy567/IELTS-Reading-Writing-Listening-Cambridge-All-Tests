@@ -1,0 +1,120 @@
+{
+  "title": "Cambridge 08 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Latin American studies",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 26,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "title": "Latin American studies",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Paul decided to get work experience in South America because he wanted",
+              "options": {
+                "A": "to teach English there.",
+                "B": "to improve his Spanish.",
+                "C": "to learn about Latin American life."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 22,
+              "text": "What project work did Paul originally intend to get involved in?",
+              "options": {
+                "A": "construction",
+                "B": "agriculture",
+                "C": "tourism"
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "Why did Paul change from one project to another?",
+              "options": {
+                "A": "His first job was not well organised.",
+                "B": "He found doing the routine work very boring.",
+                "C": "The work was too physically demanding."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "In the village community, he learnt how important it was to",
+              "options": {
+                "A": "respect family life.",
+                "B": "develop trust.",
+                "C": "use money wisely."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 25,
+              "text": "What does Paul say about his project manager?",
+              "options": {
+                "A": "He let Paul do most of the work.",
+                "B": "His plans were too ambitious.",
+                "C": "He was very supportive of Paul."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 26,
+              "text": "Paul was surprised to be given",
+              "options": {
+                "A": "a computer to use.",
+                "B": "so little money to live on.",
+                "C": "an extension to his contract."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "classify",
+          "from": 27,
+          "to": 30,
+          "instructions": "What does Paul decide about each of the following modules?<br>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, next to questions 27–30.",
+          "title": "Module",
+          "list": {
+            "A": "He will do this.",
+            "B": "He might do this.",
+            "C": "He won’t do this."
+          },
+          "items": [
+            {
+              "n": 27,
+              "label": "Gender Studies in Latin America"
+            },
+            {
+              "n": 28,
+              "label": "Second Language Acquisition"
+            },
+            {
+              "n": 29,
+              "label": "Indigenous Women’s Lives"
+            },
+            {
+              "n": 30,
+              "label": "Portuguese Language Studies"
+            }
+          ],
+          "answers": {
+            "27": "C",
+            "28": "A",
+            "29": "B",
+            "30": "C"
+          }
+        }
+      ]
+    }
+  ]
+}
