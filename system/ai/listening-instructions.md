@@ -70,7 +70,7 @@ The map letters are only the answer labels: the picture plus the letters must bo
 
 ## Separate Part 3 and Part 4 exams
 
-Cambridge 15-21 also have Part 3 and Part 4 as their own exams: 10 questions each (21-30 or 31-40, the book's numbers), not 40.
+Cambridge 8-21 also have Part 3 and Part 4 as their own exams: 10 questions each (21-30 or 31-40, the book's numbers), not 40.
 
 ```
 IELTS Tests/Cambridge IELTS NN/Listening/only part 3 and 4/
@@ -84,5 +84,9 @@ Make them from the finished full test: `node system/tools/split-listening.js <bo
 - **Title:** `Cambridge NN Test N Part P Listening`. The player saves progress under the first 40 characters of the title, so the title must be unique within them.
 - **`durationMinutes`:** the audio length rounded up to a whole minute, plus 2. The tool works it out.
 - **Audio, one file per section** (most books): copied from `books/Cambridge IELTS NN/audio/Test N/Section 3.mp3` and `Section 4.mp3`.
+- **Audio folders with other test numbers** (Cambridge 12 and 08): the folder number is not the exam's test number, so the plain command would stop (12) or use the wrong recording (08). Copy the 8 files to a temporary folder outside the project as `test1-part3.mp3` ... `test4-part4.mp3`, then run the tool with `--audio-dir <folder>`. Never rename anything in `books/`, and keep the names Test 1-4 in the exams.
+  - **Cambridge 12:** Test 1 = audio `Test 5`, Test 2 = `Test 6`, Test 3 = `Test 7`, Test 4 = `Test 8`.
+  - **Cambridge 08:** Test 1 = audio `Test 3`, Test 2 = `Test 4`, Test 3 = `Test 1`, Test 4 = `Test 2`. The book's question order is right; only the audio folders are misnumbered.
+  - For every book, check with a local transcript that the audio matches the questions; a folder number alone is not proof.
 - **Audio, one long file per test** (Cambridge 21): first cut `testN-part3.mp3` and `testN-part4.mp3` into a temporary folder outside the project, then run the tool with `--audio-dir <folder>`. Find the cut points with ffmpeg `silencedetect` and a local transcript, cut inside a silence with `ffmpeg -ss <start> -to <end> -i <in> -c copy <out>` (no re-encoding), and keep each part's introduction and last answer. Transcribe the cut files again to check them. Never upload the audio.
 - **Test each exam** in Chrome: start screen, timer, audio play and seek, 10/10 with the right answers, 0/10 with wrong ones, and progress kept after a reload.
