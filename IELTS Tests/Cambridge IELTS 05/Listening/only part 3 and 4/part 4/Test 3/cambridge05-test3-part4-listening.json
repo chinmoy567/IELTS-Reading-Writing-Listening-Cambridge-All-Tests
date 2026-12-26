@@ -1,0 +1,45 @@
+{
+  "title": "Cambridge 05 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Household waste recycling",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "HOUSEHOLD WASTE RECYCLING",
+          "text": "31 By 2008, carbon dioxide emissions need to be {31} lower than in 1990.<br>32 Recycling saves energy and reduces emissions from landfill sites and {32}.<br>33 People say that one problem is a lack of ‘{33}’ sites for household waste.<br>• At the ‘bring banks’, household waste is sorted and unsuitable items removed.<br>34 Glass designed to be utilised for {34} cannot be recycled with other types of glass.<br>35 In the UK, {35} tons of glass is recycled each year.",
+          "answers": {
+            "31": "12.5%|12.5 %",
+            "32": "incineration plants",
+            "33": "drop-off",
+            "34": "cooking",
+            "35": "500,000"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "title": "Companies working with recycled materials",
+          "text": "<table><tr><th>Material</th><th>Company</th><th>Product that the company manufactures</th></tr><tr><td>glass</td><td>CLF Aggregates</td><td><i>material used for making</i> {36}</td></tr><tr><td>paper</td><td>Martin’s</td><td><i>office stationery</i></td></tr><tr><td></td><td>Papersave</td><td>{37} <i>for use on farms</i></td></tr><tr><td>plastic</td><td>Pacrite</td><td>{38} <i>for collecting waste</i></td></tr><tr><td></td><td>Waterford</td><td>{39}</td></tr><tr><td></td><td>Johnson &amp; Jones</td><td>{40}</td></tr></table>",
+          "answers": {
+            "36": "roads",
+            "37": "soil conditioner",
+            "38": "containers",
+            "39": "pencils",
+            "40": "business cards"
+          }
+        }
+      ]
+    }
+  ]
+}

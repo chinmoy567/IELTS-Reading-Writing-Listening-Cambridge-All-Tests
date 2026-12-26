@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 05 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "‘Student Life’ video project",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 30,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "‘Student Life’ video project",
+          "text": "<table><tr><th></th><th>Cristina</th><th>Ibrahim</th></tr><tr><td><b>Enjoyed:</b></td><td>• using the camera<br>• going to a British {21}</td><td>contact with students doing other courses (has asked some to {22} with him)</td></tr><tr><td><b>Most useful language practice:</b></td><td>• listening to instructions<br>• learning {23} vocabulary</td><td>listening to British students’ language because of:<br>– normal speed<br>– large amount of {24}</td></tr><tr><td><b>General usefulness:</b></td><td>• operating video camera<br>• working with other people:<br>– learning about {25}<br>– compromising<br>– {26} people who have different views</td><td>the importance of {27}</td></tr><tr><td><b>Things to do differently in future:</b></td><td>• decide when to {28} each stage at the beginning<br>• make more effort to {29} with the camera</td><td>don’t make the film too {30}</td></tr></table>",
+          "answers": {
+            "21": "home|student’s home|student's home",
+            "22": "have dinner|dinner|come to dinner|go to dinner",
+            "23": "technical",
+            "24": "slang",
+            "25": "cooperating|cooperation",
+            "26": "persuading",
+            "27": "editing",
+            "28": "complete",
+            "29": "experiment",
+            "30": "long"
+          }
+        }
+      ]
+    }
+  ]
+}

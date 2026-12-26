@@ -1,0 +1,100 @@
+{
+  "title": "Cambridge 05 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Box Telecom",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 24,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "title": "Box Telecom",
+          "text": "<b>Problems:</b> been affected by<br>• drop in {21}<br>• growing {22}<br>• delays due to a strike<br><b>Causes of problems:</b><br>• high {23}<br>• lack of good {24}",
+          "answers": {
+            "21": "sales",
+            "22": "competition",
+            "23": "interest rates|rates of interest",
+            "24": "training"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 25,
+          "to": 27,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 25,
+              "text": "What does Karin think the company will do?",
+              "options": {
+                "A": "look for private investors",
+                "B": "accept a takeover offer",
+                "C": "issue some new shares"
+              },
+              "answer": "A"
+            },
+            {
+              "n": 26,
+              "text": "How does the tutor suggest the company can recover?",
+              "options": {
+                "A": "by appointing a new managing director",
+                "B": "by changing the way it is organised",
+                "C": "by closing some of its retail outlets"
+              },
+              "answer": "B"
+            },
+            {
+              "n": 27,
+              "text": "The tutor wants Jason and Karin to produce a report which",
+              "options": {
+                "A": "offers solutions to Box Telecom’s problems.",
+                "B": "analyses the UK market.",
+                "C": "compares different companies."
+              },
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "type": "dnd",
+          "from": 28,
+          "to": 30,
+          "instructions": "Which opinion does each person express about Box Telecom?<br>Choose your answers from the box and write the letters <b>A–F</b> next to questions 28–30.",
+          "list": {
+            "A": "its workers are motivated",
+            "B": "it has too little investment",
+            "C": "it will overcome its problems",
+            "D": "its marketing campaign needs improvement",
+            "E": "it is old-fashioned",
+            "F": "it has strong managers"
+          },
+          "items": [
+            {
+              "n": 28,
+              "label": "Karin"
+            },
+            {
+              "n": 29,
+              "label": "Jason"
+            },
+            {
+              "n": 30,
+              "label": "the tutor"
+            }
+          ],
+          "answers": {
+            "28": "C",
+            "29": "B",
+            "30": "D"
+          }
+        }
+      ]
+    }
+  ]
+}

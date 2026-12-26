@@ -1,0 +1,44 @@
+{
+  "title": "Cambridge 05 Test 1 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Saving for the future",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 35,
+          "instructions": "Complete the sentences below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "31 According to George Bernard Shaw, men are supposed to understand {31}, economics and finance.<br>32 However, women are more prepared to {32} about them.<br>33 Women tend to save for {33} and a house.<br>34 Men tend to save for {34} and for retirement.<br>35 Women who are left alone may have to pay for {35} when they are old.",
+          "answers": {
+            "31": "politics",
+            "32": "learn",
+            "33": "children’s education|their children’s education",
+            "34": "a car",
+            "35": "nursing care"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 36,
+          "to": 40,
+          "instructions": "Complete the summary below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Saving for the future",
+          "text": "Research indicates that many women only think about their financial future when a {36} occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their {37}. A good way for women to develop their {38} in dealing with financial affairs would be to attend classes in {39}. When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in {40}. In such ways, women can have a comfortable, independent retirement.",
+          "answers": {
+            "36": "crisis",
+            "37": "early twenties",
+            "38": "confidence",
+            "39": "money management",
+            "40": "low-risk investments"
+          }
+        }
+      ]
+    }
+  ]
+}

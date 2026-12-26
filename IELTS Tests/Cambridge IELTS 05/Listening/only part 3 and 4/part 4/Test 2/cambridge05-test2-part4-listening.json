@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 05 Test 2 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 10,
+  "answerKey": "official",
+  "audio": "audio/test2-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "title": "Antarctica",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 40,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "ANTARCTICA",
+          "text": "<b>GEOGRAPHY</b><br>• world’s highest, coldest and windiest continent<br>• more than {31} times as big as the UK<br>• most of the area is classified as {32}<br><br><b>RESEARCH STATIONS</b><br>• international teams work together<br>• {33} is integrated with technical support<br>• stations contain accommodation, work areas, a kitchen, a {34} and a gym<br>• supplies were brought to Zero One station by sledge from a {35} at the edge of the ice 15 km away<br>• problem of snow build-ups solved by building stations on {36} with adjustable legs<br><br><b>FOOD AND DIET</b><br>• average daily requirement for an adult in Antarctica is approximately {37} kilocalories<br>• rations for field work prepared by process of freeze-drying<br><br><b>RESEARCH</b><br>The most important research focuses on climate change, including<br>– measuring changes in the ice-cap (because of effects on sea levels and {38})<br>– monitoring the hole in the ozone layer<br>– analysing air from bubbles in ice to measure {39} caused by human activity<br><br><b>WORK OPPORTUNITIES</b><br>Many openings for {40} people including<br>– research assistants<br>– administrative and technical positions",
+          "answers": {
+            "31": "58",
+            "32": "desert",
+            "33": "science",
+            "34": "hospital|small hospital",
+            "35": "ship",
+            "36": "platforms",
+            "37": "3,500|3500",
+            "38": "currents|ocean currents",
+            "39": "pollution|the pollution",
+            "40": "young"
+          }
+        }
+      ]
+    }
+  ]
+}

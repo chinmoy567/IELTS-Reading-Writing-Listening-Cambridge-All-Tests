@@ -1,0 +1,85 @@
+{
+  "title": "Cambridge 05 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 23,
+          "instructions": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Andrew has worked at the hospital for",
+              "options": {
+                "A": "two years.",
+                "B": "three years.",
+                "C": "five years."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "During the course Andrew’s employers will pay",
+              "options": {
+                "A": "his fees.",
+                "B": "his living costs.",
+                "C": "his salary."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 23,
+              "text": "The part-time course lasts for",
+              "options": {
+                "A": "one whole year.",
+                "B": "18 months.",
+                "C": "two years."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "mc-multi",
+          "from": 24,
+          "to": 25,
+          "instructions": "Choose <b>TWO</b> letters <b>A–E</b>.",
+          "text": "What <b>TWO</b> types of coursework are required <b>each month</b> on the part-time course?",
+          "options": {
+            "A": "a case study",
+            "B": "an essay",
+            "C": "a survey",
+            "D": "a short report",
+            "E": "a study diary"
+          },
+          "answers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 26,
+          "to": 30,
+          "instructions": "Complete the summary below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Modular Courses",
+          "text": "Students study {26} during each module. A module takes {27} and the work is very {28}. To get a Diploma each student has to study {29} and then work on {30} in depth.",
+          "answers": {
+            "26": "full-time",
+            "27": "a term|one term",
+            "28": "intensive",
+            "29": "two modules|for two terms|two terms",
+            "30": "a topic|one topic"
+          }
+        }
+      ]
+    }
+  ]
+}

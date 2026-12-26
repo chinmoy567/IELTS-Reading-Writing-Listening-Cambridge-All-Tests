@@ -1,0 +1,35 @@
+{
+  "title": "Cambridge 05 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "title": "Feedback Form",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 30,
+          "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "title": "Feedback Form",
+          "text": "Course: <i>Communication in Business</i><br>Course code: <i>CB162</i><br>Dates: From {21} to {22}<br>Please give your comments on the following aspects of the course:<br><table><tr><th></th><th>Good Points</th><th>Suggestions for Improvement</th></tr><tr><td>Course organisation</td><td>• {23}<br>• <i>useful to have</i> {24} <i>at beginning of course</i></td><td>• <i>too much work in</i> {25} <i>of the course – could be more evenly balanced</i></td></tr><tr><td>Course delivery</td><td>• <i>good</i> {26}</td><td>• <i>some</i> {27} <i>sessions went on too long</i></td></tr><tr><td>Materials and equipment</td><td>• <i>good</i> {28}</td><td>• <i>not enough copies of key texts available</i><br>• <i>need more computers</i></td></tr><tr><td>Testing and evaluation</td><td>• <i>quick feedback from oral presentations</i><br>• <i>marking criteria for oral presentations known in advance</i></td><td>• <i>too much</i> {29}<br>• <i>can we know criteria for marking final exams?</i></td></tr><tr><td>Other comments</td><td>• <i>excellent</i> {30}</td><td></td></tr></table>",
+          "answers": {
+            "21": "5th May",
+            "22": "16th July|Friday 16th July",
+            "23": "clear|was clear",
+            "24": "outline|an outline|the outline|course outline|a course outline|the course outline",
+            "25": "2nd half|the 2nd half",
+            "26": "standard of teaching|teaching|standard of teachers|teachers",
+            "27": "discussion|group discussion",
+            "28": "handouts",
+            "29": "written work",
+            "30": "student support|support for students"
+          }
+        }
+      ]
+    }
+  ]
+}
