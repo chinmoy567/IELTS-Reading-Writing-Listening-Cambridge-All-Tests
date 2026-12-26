@@ -1,0 +1,33 @@
+{
+  "title": "Cambridge 03 Test 1 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test1-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 30,
+          "instructions": "Complete the notes below.<br>Write <b>NUMBERS AND/OR NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<b>NOTES ON APPLICATION</b><br><b>Name:</b> <i>Jonathan Briggs</i><br><b>Degree:</b> <i>Economics and</i> {21}<br><b>Teaching experience:</b> <i>Volunteer Teacher</i><br><b>Location:</b> {22}<br><b>Dates:</b> {23}<br><b>Volunteer Organisation:</b> {24}<br><b>Type of school:</b> {25}<br><b>Subjects taught:</b> {26} <i>Forms 1, 2 and 3</i><br>• <i>English</i> &nbsp; <i>Form</i> {27}<br>• <i>Agricultural Science</i> &nbsp; <i>Form 6</i><br><b>Other responsibilities:</b> <i>ran school farm</i><br><br><b>NOTES (continued)</b><br><b>Reasons for wanting to leave in first year:</b><br>• {28}<br>• <i>few teaching resources</i><br><b>Reasons for wanting to extend tour:</b><br>• <i>success of cattle breeding project</i><br>• <i>obtained funds for farm buildings</i><br><b>Reasons for wanting to train to teach Geography:</b><br>• <i>It is his</i> {29}<br>• <i>It has many</i> {30}",
+          "answers": {
+            "21": "Politics",
+            "22": "West Africa|Africa",
+            "23": "1990 to 1992",
+            "24": "Teach South",
+            "25": "rural co-operative|rural cooperative|rural co operative",
+            "26": "Geography",
+            "27": "5|five|V|form 5|form five|form V",
+            "28": "homesick|very homesick|missed my family|missed his family|missed family|homesickness",
+            "29": "favourite subject|favorite subject",
+            "30": "applications|many applications|useful applications|many useful applications"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Cambridge 03 Test 3 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test3-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 21,
+          "to": 30,
+          "instructions": "Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR NUMBER</b> for each answer.",
+          "text": "<b>YOUNG ELECTRONIC ENGINEER COMPETITION</b><br>Name(s) of designer(s): John Brown<br>{21}<br>Age: {22}<br>Name of design: {23}<br>Dimensions of equipment (Width / Length / Depth, in cm): {24}<br>Power: Battery<br>Special features: {25}<br>{26}<br>{27}<br>Cost: parts $5<br>{28} $9.50<br>Other comments: need help to make {29}<br>would like to develop range of sizes<br>Send by: {30}",
+          "answers": {
+            "21": "Anne Rea",
+            "22": "16|16 years old|both 16|both 16 years old",
+            "23": "Blind Puzzle|Blind Jigsaw Puzzle",
+            "24": "20 50 2.5|20, 50, 2.5|20 cm 50 cm 2.5 cm|20 cm, 50 cm, 2.5 cm|20cm 50cm 2.5cm|20 50 2 and a half|20 cm 50 cm 2 and a half cm|20 by 50 by 2.5",
+            "25": "safe for children|safe for children's|safe for children’s|it's safe for children|it’s safe for children|educational|price is good|price good|is good price|inexpensive|not expensive|cheap|cheap price|good price",
+            "26": "safe for children|safe for children's|safe for children’s|it's safe for children|it’s safe for children|educational|price is good|price good|is good price|inexpensive|not expensive|cheap|cheap price|good price",
+            "27": "safe for children|safe for children's|safe for children’s|it's safe for children|it’s safe for children|educational|price is good|price good|is good price|inexpensive|not expensive|cheap|cheap price|good price",
+            "28": "electrics",
+            "29": "plastic pieces|in plastic",
+            "30": "1 July|1st July|July 1|July 1st"
+          }
+        }
+      ]
+    }
+  ]
+}

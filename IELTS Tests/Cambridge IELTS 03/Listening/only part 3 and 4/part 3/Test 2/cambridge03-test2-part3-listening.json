@@ -1,0 +1,94 @@
+{
+  "title": "Cambridge 03 Test 2 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test2-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 24,
+          "instructions": "Choose the correct letters <b>A–C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "At the start of the tutorial, the tutor emphasises the importance of",
+              "options": {
+                "A": "interviews.",
+                "B": "staff selection.",
+                "C": "question techniques."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "An example of a person who doesn’t ‘fit in’ is someone who",
+              "options": {
+                "A": "is over-qualified for the job.",
+                "B": "lacks experience of the tasks set.",
+                "C": "disagrees with the rest of the group."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "An important part of teamwork is having trust in your",
+              "options": {
+                "A": "colleagues’ ability.",
+                "B": "employer’s directions.",
+                "C": "company training."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 24,
+              "text": "The tutor says that finding out personal information is",
+              "options": {
+                "A": "a skill that needs practice.",
+                "B": "avoided by many interviewers.",
+                "C": "already a part of job interviews."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "from": 25,
+          "to": 29,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<b>Personality Questionnaires</b><br>• completed during {25}<br>• used in the past by the {26}<br>&nbsp; and the {27}<br>• nowadays used by {28} of large employers<br>• questions about things like: working under pressure or keeping deadlines<br>• written by {29} who say candidates tend to be truthful",
+          "answers": {
+            "25": "selection|selection procedure",
+            "26": "the Chinese|Chinese|the ancient Chinese|ancient Chinese|the military|military|the army|army",
+            "27": "the Chinese|Chinese|the ancient Chinese|ancient Chinese|the military|military|the army|army",
+            "28": "almost two thirds|two thirds|almost 2/3|2/3",
+            "29": "experts"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 30,
+          "to": 30,
+          "instructions": "Choose the correct letter <b>A–C</b>.",
+          "questions": [
+            {
+              "n": 30,
+              "text": "What is the tutor trying to do in the tutorial?",
+              "options": {
+                "A": "describe one selection technique",
+                "B": "criticise traditional approaches to interviews",
+                "C": "illustrate how she uses personality questionnaires"
+              },
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

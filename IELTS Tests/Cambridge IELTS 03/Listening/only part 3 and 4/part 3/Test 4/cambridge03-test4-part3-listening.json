@@ -1,0 +1,96 @@
+{
+  "title": "Cambridge 03 Test 4 Part 3 Listening",
+  "module": "academic",
+  "durationMinutes": 8,
+  "answerKey": "official",
+  "audio": "audio/test4-part3.mp3",
+  "parts": [
+    {
+      "label": "Part 3",
+      "groups": [
+        {
+          "type": "mc",
+          "from": 21,
+          "to": 23,
+          "instructions": "Choose the correct letters <b>A–C</b>.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Amina’s project is about a local",
+              "options": {
+                "A": "school.",
+                "B": "hospital.",
+                "C": "factory."
+              },
+              "answer": "B"
+            },
+            {
+              "n": 22,
+              "text": "Dr Bryson particularly liked",
+              "options": {
+                "A": "the introduction.",
+                "B": "the first chapter.",
+                "C": "the middle section."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 23,
+              "text": "Amina was surprised because she",
+              "options": {
+                "A": "thought it was bad.",
+                "B": "wrote it quickly.",
+                "C": "found it difficult to do."
+              },
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "type": "classify",
+          "from": 24,
+          "to": 26,
+          "instructions": "What suggestions does Dr Bryson make? <i>Complete the table as follows.</i><br><i>Write</i> <b>A</b> <i>if he says</i> <b>KEEP UNCHANGED</b><br><i>Write</i> <b>B</b> <i>if he says</i> <b>REWRITE</b><br><i>Write</i> <b>C</b> <i>if he says</i> <b>REMOVE COMPLETELY</b>",
+          "list": {
+            "A": "KEEP UNCHANGED",
+            "B": "REWRITE",
+            "C": "REMOVE COMPLETELY"
+          },
+          "items": [
+            {
+              "n": 24,
+              "label": "Information on housing"
+            },
+            {
+              "n": 25,
+              "label": "Interview data"
+            },
+            {
+              "n": 26,
+              "label": "Chronology"
+            }
+          ],
+          "answers": {
+            "24": "C",
+            "25": "B",
+            "26": "C"
+          },
+          "text": "<i>Example:</i> Section headings — Answer <b>B</b>"
+        },
+        {
+          "type": "gap",
+          "from": 27,
+          "to": 30,
+          "instructions": "Complete the notes below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+          "text": "<b>SCHEDULE OF ACTION</b><br>• Read ‘Approaches to Local History’ by John Mervis.<br>• Read ‘{27}’ by Kate Oakwell.<br>• Make changes and show to {28}.<br>• Do {29} by 29 June.<br>• Laser print before {30}.<br>• Hand in to Faculty Office.",
+          "answers": {
+            "27": "Sight and Sound",
+            "28": "Support Tutor",
+            "29": "proof reading|proof read|proofreading|proofread",
+            "30": "10 July|July 10|10th July|July 10th"
+          }
+        }
+      ]
+    }
+  ]
+}

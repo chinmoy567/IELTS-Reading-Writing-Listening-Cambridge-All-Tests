@@ -1,0 +1,86 @@
+{
+  "title": "Cambridge 03 Test 3 Part 4 Listening",
+  "module": "academic",
+  "durationMinutes": 9,
+  "answerKey": "official",
+  "audio": "audio/test3-part4.mp3",
+  "parts": [
+    {
+      "label": "Part 4",
+      "groups": [
+        {
+          "type": "gap",
+          "from": 31,
+          "to": 33,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+          "text": "<table><tr><th>\"NEW\" MEAT</th><th>CAN BE COMPARED TO</th><th>PROBLEM</th></tr><tr><td>kangaroo</td><td>{31}</td><td>{32}</td></tr><tr><td>crocodile</td><td>chicken</td><td>fatty</td></tr><tr><td>ostrich</td><td>{33}</td><td></td></tr></table>",
+          "answers": {
+            "31": "rabbit|rabbit meat",
+            "32": "tough|rather tough",
+            "33": "beef"
+          }
+        },
+        {
+          "type": "gap",
+          "from": 34,
+          "to": 36,
+          "instructions": "Complete the table below.<br>Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+          "text": "<table><tr><th>OSTRICH PRODUCT</th><th>USE</th></tr><tr><td>Ostrich feathers</td><td>• tribal ceremonial dress<br>• {34}<br>• decorated hats</td></tr><tr><td>Ostrich hide</td><td>• {35}</td></tr><tr><td>Ostrich {36}</td><td>• ‘biltong’</td></tr></table>",
+          "answers": {
+            "34": "fans|ladies fans|ladies' fans|ladies’ fans|feather fans|ladies feather fans|ladies' feather fans|ladies’ feather fans",
+            "35": "leather|delicate leather|fine leather|good quality leather|delicate fine leather|delicate good quality leather|fine good quality leather|delicate fine good quality leather",
+            "36": "meat"
+          }
+        },
+        {
+          "type": "mc",
+          "from": 37,
+          "to": 40,
+          "instructions": "Choose the correct letters <b>A–C</b>.",
+          "questions": [
+            {
+              "n": 37,
+              "text": "Ostrich meat",
+              "options": {
+                "A": "has more protein than beef.",
+                "B": "tastes nearly as good as beef.",
+                "C": "is very filling."
+              },
+              "answer": "A"
+            },
+            {
+              "n": 38,
+              "text": "One problem with ostrich fanning in Britain is",
+              "options": {
+                "A": "the climate.",
+                "B": "the cost of transporting birds.",
+                "C": "the price of ostrich eggs."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 39,
+              "text": "Ostrich chicks reared on farms",
+              "options": {
+                "A": "must be kept in incubators until mature.",
+                "B": "are very independent.",
+                "C": "need looking after carefully."
+              },
+              "answer": "C"
+            },
+            {
+              "n": 40,
+              "text": "The speaker suggests ostrich farms are profitable because",
+              "options": {
+                "A": "little initial outlay is required.",
+                "B": "farmed birds are very productive.",
+                "C": "there is a good market for the meat."
+              },
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
